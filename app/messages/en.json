@@ -2,6 +2,7 @@
   "$schema": "https://inlang.com/schema/inlang-message-format",
   "a11y": {
     "externalLink": "{text} (new window)",
+    "newWindow": "(new window)",
     "skiplinks": {
       "content": "Skip to content",
       "footer": "Skip to footer",

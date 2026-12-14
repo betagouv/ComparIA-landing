@@ -133,7 +133,7 @@
       org: 'Qwen',
       model: 'Qwen 3.8 27B',
       license: m['home.illus.openWeight'](),
-      licenseClass: 'bg-yellow-200 text-yellow-600',
+      licenseClass: 'bg-yellow-200 text-yellow-900',
       size: `${m['home.illus.size']()} S`,
       energy: '1200',
       tokens: '840',
@@ -148,7 +148,7 @@
       org: 'Open AI',
       model: 'GPT 6.1 Sol',
       license: m['home.illus.proprietary'](),
-      licenseClass: 'bg-red-100 text-red-500',
+      licenseClass: 'bg-red-100 text-red-800',
       size: `${m['home.illus.size']()} XL (${m['home.illus.est']()})`,
       energy: '5800',
       tokens: '1310',
@@ -203,8 +203,8 @@
       'px-4 py-1.5 text-xs font-semibold inline-block rounded-full',
       {
         primary: 'bg-primary-50 text-primary',
-        orange: 'bg-orange-50 text-orange-500',
-        yellow: 'bg-yellow-50 text-yellow-700'
+        orange: 'bg-orange-50 text-orange-800',
+        yellow: 'bg-yellow-50 text-yellow-800'
       }[variant]
     ]}
   >
@@ -214,7 +214,7 @@
   <p class="mt-3 text-base text-grey-900 max-w-[490px] leading-snug">{desc}</p>
 {/snippet}
 
-<main id="content" class="border-grey-300 mx-auto w-full max-w-[1240px] lg:border-x">
+<main id="content" tabindex="-1" class="border-grey-300 mx-auto w-full max-w-[1240px] lg:border-x">
   <!-- HERO -->
   <section
     class="px-4 pt-[78px] pb-[136px] relative overflow-hidden text-center"
@@ -249,7 +249,7 @@
           bind:value={prompt}
           onkeydown={onPromptKeydown}
           placeholder={m['home.hero.placeholder']()}
-          class="text-sm placeholder:text-grey-600 grow resize-none bg-transparent outline-none"
+          class="text-sm placeholder:text-grey-700 grow resize-none bg-transparent outline-none"
         ></textarea>
         <button
           type="submit"
@@ -270,7 +270,7 @@
   >
     <p
       id="models-title"
-      class="px-8 py-6 text-[15px] text-grey-600 md:w-[240px] md:border-e border-grey-300 [&_strong]:text-grey-950 [&_strong]:font-medium leading-tight shrink-0 md:py-[30px]"
+      class="px-8 py-6 text-[15px] text-grey-700 md:w-[240px] md:border-e border-grey-300 [&_strong]:text-grey-950 [&_strong]:font-medium leading-tight shrink-0 md:py-[30px]"
     >
       {@html sanitize(m['home.models.title']())}
     </p>
@@ -314,7 +314,7 @@
     >
       <!-- The cards keep their mockup sizes: on phones and small laptops the whole illustration is scaled down -->
       <div
-        class="gap-x-[10px] grid w-full max-w-[505px] grid-cols-[1fr_auto_1fr] max-[559px]:(min-w-[505px] [zoom:0.64]) lg:max-xl:[zoom:0.92]"
+        class="gap-x-[10px] grid w-full max-w-[505px] grid-cols-[1fr_auto_1fr] max-[559px]:(min-w-[505px] [zoom:0.64]) max-[359px]:![zoom:0.56] lg:max-xl:[zoom:0.92]"
       >
         {#each duel as model, i (i)}
           <div class={[card, 'p-3.5 pb-10 relative', i === 0 ? 'col-1' : 'col-3']}>
@@ -345,7 +345,7 @@
             </div>
           </div>
           {#if i === 0}
-            <span class="text-[11px] text-grey-500 col-2 row-1 self-center">VS</span>
+            <span class="text-[11px] text-grey-700 col-2 row-1 self-center">VS</span>
           {/if}
         {/each}
         {#each duel as _model, i (i)}
@@ -378,7 +378,7 @@
               {#each [[model.energy, 'mWh'], [model.tokens, 'tokens']] as [value, unit] (unit)}
                 <p class="leading-tight whitespace-nowrap">
                   <span class="text-xl font-bold text-black">{value}</span>
-                  <span class="text-xs text-grey-600">{unit}</span>
+                  <span class="text-xs text-grey-700">{unit}</span>
                 </p>
               {/each}
             </div>
@@ -390,7 +390,7 @@
             >
               {model.score}
             </div>
-            <p class="mt-0.5 text-[10px] text-grey-500 leading-tight">{m['home.illus.score']()}</p>
+            <p class="mt-0.5 text-[10px] text-grey-700 leading-tight">{m['home.illus.score']()}</p>
           </div>
         {/each}
       </div>

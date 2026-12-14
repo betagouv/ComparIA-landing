@@ -78,7 +78,7 @@
   </div>
 </section>
 
-<footer id="main-footer" class="border-grey-300 bg-white border-t">
+<footer id="main-footer" tabindex="-1" class="border-grey-300 bg-white border-t">
   <div
     class="gap-10 px-4 pt-[31px] pb-[75px] lg:px-14 lg:grid-cols-[3fr_2fr_2fr_2fr] xl:grid-cols-[360px_199px_199px_minmax(0,1fr)] lg:gap-8 mx-auto grid max-w-[1240px]"
   >
@@ -97,6 +97,7 @@
             alt="Digital Public Goods Alliance"
             class="max-h-[47px]"
           />
+          <span class="sr-only">{m['a11y.newWindow']()}</span>
         </a>
         <p class="mt-2 text-sm text-grey-900 max-w-[300px]">{m['footer.dpg']()}</p>
       </div>
@@ -130,14 +131,14 @@
                 {...link.external
                   ? {
                       target: '_blank',
-                      rel: 'noopener external',
-                      title: m['a11y.externalLink']({ text: link.text })
+                      rel: 'noopener external'
                     }
                   : {}}
               >
                 {link.text}
                 {#if link.external}
                   <span class="i-lu-external-link size-4" aria-hidden="true"></span>
+                  <span class="sr-only">{m['a11y.newWindow']()}</span>
                 {/if}
               </a>
               <!-- eslint-enable svelte/no-navigation-without-resolve -->

@@ -20,7 +20,7 @@
 
 <SEOHead title={m['seo.titles.sitemap']()} />
 
-<main id="content" class="py-12 mx-auto w-full max-w-[1100px] px-4 lg:px-6">
+<main id="content" tabindex="-1" class="py-12 mx-auto w-full max-w-[1100px] px-4 lg:px-6">
   <h1 class="mb-4 font-serif text-4xl font-bold">{m['sitemap.title']()}</h1>
   <p class="mb-6 text-base text-grey-800">{m['sitemap.desc']()}</p>
 

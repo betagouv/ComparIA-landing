@@ -148,16 +148,12 @@
 
 <SeoHead title={m['seo.titles.news']()} />
 
-<main id="content">
+<main id="content" tabindex="-1">
   <div class="px-4 py-12 lg:px-6 mx-auto w-full max-w-[1100px]">
     <h1 class="mb-7 font-serif text-3xl font-bold">{m['news.title']()}</h1>
 
     <div class="md:flex md:flex-row md:gap-8">
-      <aside
-        class="mb-5 md:mb-0 md:basis-1/3 md:shrink-0"
-        role="navigation"
-        aria-label={m['news.filters.show']()}
-      >
+      <section class="mb-5 md:mb-0 md:basis-1/3 md:shrink-0" aria-label={m['news.filters.show']()}>
         <div class="h-full">
           <button
             id="results-count"
@@ -210,7 +206,7 @@
             </form>
           </div>
         </div>
-      </aside>
+      </section>
 
       <div class="basis-full">
         <p class="mb-4 text-lg font-semibold" role="status">
@@ -233,7 +229,9 @@
 
         <div class="gap-6 md:grid-cols-2 xl:grid-cols-3 grid">
           {#each filteredNews as news (news.title)}
+            <!-- News items are only written in French -->
             <div
+              lang="fr"
               class="border-grey-300 bg-white shadow-xs focusable-has relative flex flex-col overflow-hidden rounded-2xl border"
             >
               <div class="gap-3 px-5 pt-5 pb-5 md:px-4 md:pt-4 flex grow flex-col">

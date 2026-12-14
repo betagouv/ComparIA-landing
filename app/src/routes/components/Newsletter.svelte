@@ -53,7 +53,7 @@
         placeholder={m['home.newsletter.placeholder']()}
         aria-invalid={result?.newsletter === 'invalid' || undefined}
         aria-describedby={message ? 'newsletter-message' : undefined}
-        class="mt-1 px-2.5 h-9 text-sm border-grey-300 bg-white placeholder:text-grey-600 focusable w-full rounded-lg border"
+        class="mt-1 px-2.5 h-9 text-sm border-grey-300 bg-white placeholder:text-grey-700 focusable w-full rounded-lg border"
       />
 
       <!-- Spam trap: hidden from people and screen readers, bots fill it in -->

@@ -38,7 +38,7 @@
 
 <SEOHead title={m['seo.titles.duel']()} />
 
-<main id="content">
+<main id="content" tabindex="-1">
   <section class="bg-grey-50 py-15">
     <div class="mx-auto w-full max-w-[1100px] px-4 lg:px-6">
       <div class="gap-10 md:grid-cols-2 lg:px-20 grid">

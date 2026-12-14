@@ -40,7 +40,7 @@
 
 <SEOHead title={m['seo.titles.faq']()} />
 
-<main id="content" class={pageFrame}>
+<main id="content" tabindex="-1" class={pageFrame}>
   <section
     class="border-grey-300 px-6 pt-16 pb-12 lg:px-14 border-b text-center"
     style="background: radial-gradient(ellipse 700px 360px at 50% 0%, color-mix(in srgb, var(--color-grey-100) 60%, var(--color-white)), var(--color-white))"

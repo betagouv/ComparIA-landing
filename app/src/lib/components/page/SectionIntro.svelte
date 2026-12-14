@@ -17,8 +17,8 @@
       'px-4 py-1.5 text-xs font-semibold inline-block rounded-full',
       {
         primary: 'bg-primary-50 text-primary',
-        orange: 'bg-orange-50 text-orange-500',
-        yellow: 'bg-yellow-50 text-yellow-700'
+        orange: 'bg-orange-50 text-orange-800',
+        yellow: 'bg-yellow-50 text-yellow-800'
       }[variant]
     ]}
   >

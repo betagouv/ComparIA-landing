@@ -12,7 +12,7 @@
 
 <SEOHead title={m[`errors.${key}.title`]()} />
 
-<main id="content">
+<main id="content" tabindex="-1">
   <div class="mx-auto w-full max-w-[1100px] px-4 lg:px-6">
     <div
       class="my-14 md:mt-24 md:mb-20 gap-10 md:grid-cols-[1fr_auto] grid items-center justify-center md:max-w-[800px] mx-auto"

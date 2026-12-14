@@ -170,7 +170,7 @@
 
 <SeoHead title={m['seo.titles.bnf']()} />
 
-<main id="content">
+<main id="content" tabindex="-1">
   <section class="bg-grey-50 pb-16 pt-8 md:pt-16">
     <div class="mx-auto w-full max-w-[1100px] px-4 lg:px-6 gap-16 md:grid-cols-2 grid items-center">
       <div class="mx-auto max-w-[470px]">

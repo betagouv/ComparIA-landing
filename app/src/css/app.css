@@ -27,3 +27,14 @@ body {
     font-size: 0.9em;
   }
 }
+
+/* Skip links move focus to these: no ring on a whole region */
+main[tabindex='-1']:focus,
+footer[tabindex='-1']:focus {
+  outline: none;
+}
+
+/* The base blue is too dark to read as text on dark backgrounds: use the lighter shade there */
+.dark .text-primary {
+  color: var(--color-primary-700);
+}

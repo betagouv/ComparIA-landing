@@ -66,7 +66,7 @@
 
 <SEOHead title={m['seo.titles.product']()} />
 
-<main id="content" class={pageFrame}>
+<main id="content" tabindex="-1" class={pageFrame}>
   <!-- INTRO -->
   <section
     class="border-grey-300 px-6 pt-16 pb-12 lg:px-14 border-b text-center"
@@ -138,7 +138,6 @@
           <p class="text-sm text-grey-900">{arena.partners}</p>
           <Link
             href={arena.href as ExternalHref}
-            target="_blank"
             text={m['about.partners.open']()}
             class="mt-auto text-sm"
           />
@@ -208,7 +207,6 @@
         <CheckList items={altedicBrings} class="mt-5" />
         <Link
           href={GITHUB_URL}
-          target="_blank"
           text={m['about.deploy.github']()}
           icon="i-lu-github"
           class="mt-6 text-sm"

@@ -63,6 +63,14 @@
   })
 </script>
 
+<svelte:window
+  onkeydown={(event) => {
+    if (event.key !== 'Escape' || !menuOpen) return
+    menuOpen = false
+    document.querySelector<HTMLElement>('[aria-controls="mobile-menu"]')?.focus()
+  }}
+/>
+
 <header id="main-header" class="bg-white sticky top-0 z-50 shadow-[0_1px_6px_rgb(0_0_0/0.06)]">
   <div
     class="gap-4 px-4 lg:gap-3 xl:ps-2.5 xl:pe-0 py-[17px] mx-auto flex max-w-[1240px] items-center justify-between xl:grid xl:grid-cols-[1fr_auto_1fr]"
@@ -96,6 +104,7 @@
         <span class="i-ai-huggingface-color size-5" aria-hidden="true"></span>
         {rowsLabel}
         <span class="i-lu-arrow-up-right size-4 text-primary" aria-hidden="true"></span>
+        <span class="sr-only">{m['a11y.newWindow']()}</span>
       </a>
       <!-- eslint-enable svelte/no-navigation-without-resolve -->
     </div>

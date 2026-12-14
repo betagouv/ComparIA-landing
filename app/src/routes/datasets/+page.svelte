@@ -61,7 +61,7 @@
 
 <SEOHead title={m['seo.titles.datasets']()} />
 
-<main id="content" class={pageFrame}>
+<main id="content" tabindex="-1" class={pageFrame}>
   <section
     class="border-grey-300 px-6 pt-16 pb-12 lg:px-14 border-b text-center"
     style="background: radial-gradient(ellipse 700px 360px at 50% 0%, color-mix(in srgb, var(--color-grey-100) 60%, var(--color-white)), var(--color-white))"
@@ -91,12 +91,12 @@
           </p>
           <p class="mt-3 text-sm font-semibold">{dataset.rows}</p>
           <p class="text-sm text-grey-700">{dataset.updated}</p>
-          <Link href={dataset.href} target="_blank" text="Hugging Face" class="mt-6 text-sm" />
+          <Link href={dataset.href} text="Hugging Face" class="mt-6 text-sm" />
           {#if dataset.earlier.length}
             <p class="mt-6 text-xs text-grey-700">{m['datasets.list.earlier']()}</p>
             <ul class="mt-1 gap-x-3 gap-y-1 text-xs flex flex-wrap">
               {#each dataset.earlier as item (item.name)}
-                <li><Link href={item.href} target="_blank" text={item.name} /></li>
+                <li><Link href={item.href} text={item.name} /></li>
               {/each}
             </ul>
           {/if}
