@@ -17,7 +17,11 @@ export const ALL_LOCALES = [
   { code: 'da', short: 'DA', long: 'DA - Dansk', name: 'Dansk' }
 ] satisfies LocaleOption[]
 // Internal links keep the visitor's language: `/about` becomes `/en/about` on English pages
-export const localHref = <T extends string>(path: T) => localizeHref(path) as T
+// Always a bare path: behind a proxy Paraglide can return a full URL, which links treat as external (new tab)
+export function localHref<T extends string>(path: T): T {
+  const url = new URL(localizeHref(path), 'http://localhost')
+  return (url.pathname + url.search + url.hash) as T
+}
 
 export const CONTACT_URL = 'contact@comparia.beta.gouv.fr'
 export const LEADERBOARD_URL = `${ARENA_URL}/ranking`
