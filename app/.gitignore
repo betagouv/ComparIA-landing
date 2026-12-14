@@ -26,3 +26,6 @@ test-results
 # Paraglide
 src/lib/i18n
 project.inlang/cache/
+
+# Amphi DS web fonts, downloaded at build time
+static/assets/fonts

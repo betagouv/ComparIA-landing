@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Badge, Icon, Link } from '$components/dsfr'
+  import { Badge, Icon, Link } from '$ads'
   import SeoHead from '$components/SEOHead.svelte'
   import { m } from '$lib/i18n/messages'
   import { sanitize } from '$lib/utils'
@@ -154,7 +154,7 @@
         name: 'Lucie Termignon',
         img: '/news/bnf/lucie-termignon.webp',
         logos: [
-          { src: '/orgs/comparia.svg', invert: false, alt: 'compar:IA', width: 80 },
+          { src: '/orgs/comparia.svg', invert: false, alt: 'Amphitheatre', width: 80 },
           { src: '/orgs/minicult.svg', invert: false, alt: 'Ministère de la Culture', width: 110 }
         ]
       },
@@ -171,8 +171,8 @@
 <SeoHead title={m['seo.titles.bnf']()} />
 
 <main id="content">
-  <section class="fr-container--fluid bg-very-light-grey pb-16 pt-8 md:pt-16">
-    <div class="fr-container gap-16 md:grid-cols-2 grid items-center">
+  <section class="bg-grey-50 pb-16 pt-8 md:pt-16">
+    <div class="mx-auto w-full max-w-[1100px] px-4 lg:px-6 gap-16 md:grid-cols-2 grid items-center">
       <div class="mx-auto max-w-[470px]">
         <img
           class="mb-4"
@@ -180,16 +180,16 @@
           alt={m['news.bnf.logoAlt']()}
           title={m['news.bnf.logoAlt']()}
         />
-        <h1>
+        <h1 class="mb-4 font-serif text-4xl font-bold">
           {@html sanitize(m['news.bnf.title']({ props: 'class="text-primary"' }))}
         </h1>
-        <p class="mb-8!">{m['news.bnf.desc']()}</p>
+        <p class="mb-8 text-base text-grey-800">{m['news.bnf.desc']()}</p>
         <Link
           button
           href="https://www.youtube.com/playlist?list=PLtRFEzn7EZGIadxkQgxgDdJ0te-U-iRzx"
           text={m['news.bnf.cta']()}
           size="lg"
-          class="w-full!"
+          class="w-full justify-center"
         />
       </div>
       <div>
@@ -197,19 +197,19 @@
           src="/news/bnf/cover.webp"
           alt={m['news.bnf.coverAlt']()}
           title={m['news.bnf.coverAlt']()}
-          class="fr-responsive-img rounded-xl"
+          class="rounded-xl w-full"
         />
       </div>
     </div>
   </section>
 
-  <section class="bg-light-grey py-15">
-    <div class="fr-container">
-      <h2 class="fr-h3 text-center">{m['news.bnf.talks.title']()}</h2>
+  <section class="bg-grey-100 py-15">
+    <div class="mx-auto w-full max-w-[1100px] px-4 lg:px-6">
+      <h2 class="mb-8 font-serif text-2xl font-bold text-center">{m['news.bnf.talks.title']()}</h2>
 
       <div class="gap-8 md:grid-cols-2 grid">
         {#each talks as talk, i (i)}
-          <div class="cg-border bg-white p-6">
+          <div class="border-grey-300 bg-white shadow-xs p-6 rounded-2xl border">
             <iframe
               loading="lazy"
               width="100%"
@@ -219,25 +219,27 @@
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen
-              class="aspect-video"
+              class="aspect-video w-full"
             ></iframe>
 
-            <h3 class="fr-h4 mt-4!">{talk.title}</h3>
-            <p class="text-grey">{talk.desc}</p>
+            <h3 class="mt-4 mb-2 font-serif text-xl font-bold">{talk.title}</h3>
+            <p class="text-sm text-grey-800">{talk.desc}</p>
           </div>
         {/each}
       </div>
     </div>
 
-    <div class="fr-container pt-15">
-      <h2 class="fr-h3 my-12! text-center">{m['news.bnf.workshops.title']()}</h2>
+    <div class="mx-auto w-full max-w-[1100px] px-4 lg:px-6 pt-15">
+      <h2 class="my-12 font-serif text-2xl font-bold text-center">
+        {m['news.bnf.workshops.title']()}
+      </h2>
 
       <div class="gap-6 md:grid-cols-3 grid">
         {#each workshops as workshop, i (i)}
-          <div class="cg-border bg-white p-6">
+          <div class="border-grey-300 bg-white shadow-xs p-6 rounded-2xl border">
             <div class="mb-4 flex items-center">
-              <p class="mb-0! text-sm! text-grey inline-flex">
-                <Icon icon="i-ri-time-line" size="sm" block class="me-1" />
+              <p class="text-sm text-grey-800 inline-flex items-center">
+                <Icon icon="i-lu-clock" size="sm" class="me-1 block" />
                 {workshop.time}
               </p>
               <Badge
@@ -248,8 +250,8 @@
               />
             </div>
 
-            <h3 class="fr-h6 mb-3!">{workshop.title}</h3>
-            <p class="text-sm! text-grey">{workshop.desc}</p>
+            <h3 class="mb-3 text-base font-semibold">{workshop.title}</h3>
+            <p class="text-sm text-grey-800">{workshop.desc}</p>
           </div>
         {/each}
       </div>
@@ -257,13 +259,15 @@
   </section>
 
   <section class="py-15">
-    <h2 class="fr-h3 text-center">{m['news.bnf.speakers.title']()}</h2>
-    <div class="fr-container gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 grid">
+    <h2 class="mb-8 font-serif text-2xl font-bold text-center">{m['news.bnf.speakers.title']()}</h2>
+    <div
+      class="mx-auto w-full max-w-[1100px] px-4 lg:px-6 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 grid"
+    >
       {#each speakers as speaker (speaker.name)}
-        <div class="cg-border bg-light-grey p-7 flex flex-col">
+        <div class="border-grey-300 bg-grey-100 p-7 flex flex-col rounded-2xl border">
           <img loading="lazy" decoding="async" class="rounded-lg w-full" src={speaker.img} alt="" />
-          <h3 class="fr-h6 my-2!">{speaker.name}</h3>
-          <p class="text-sm! text-grey">{speaker.desc}</p>
+          <h3 class="my-2 text-base font-semibold">{speaker.name}</h3>
+          <p class="mb-4 text-sm text-grey-800">{speaker.desc}</p>
 
           <div class="gap-2 mt-auto flex flex-wrap">
             {#each speaker.logos as logo, i (`${speaker.name}-${i}`)}
@@ -283,16 +287,18 @@
     </div>
   </section>
 
-  <section class="bg-light-grey flex flex-col items-center">
-    <div class="fr-container md:w-1/2!">
-      <h2 class="fr-h4 mt-12! text-center">{m['news.bnf.about.title']()}</h2>
-      <p class="text-center">{m['news.bnf.about.event']()}</p>
-      <p class="text-center">{m['news.bnf.about.goal']()}</p>
-      <p class="mb-8! text-center">{m['news.bnf.about.thanks']()}</p>
+  <section class="bg-grey-100 flex flex-col items-center">
+    <div class="mx-auto w-full max-w-[1100px] px-4 lg:px-6 md:w-1/2">
+      <h2 class="mt-12 mb-4 font-serif text-xl font-bold text-center">
+        {m['news.bnf.about.title']()}
+      </h2>
+      <p class="mb-4 text-base text-grey-800 text-center">{m['news.bnf.about.event']()}</p>
+      <p class="mb-4 text-base text-grey-800 text-center">{m['news.bnf.about.goal']()}</p>
+      <p class="mb-8 text-base text-grey-800 text-center">{m['news.bnf.about.thanks']()}</p>
     </div>
 
     <div
-      class="fr-container mb-12! gap-6 flex max-w-full flex-wrap justify-center *:max-h-[100px] *:object-contain"
+      class="mx-auto w-full px-4 lg:px-6 mb-12 gap-6 flex max-w-full flex-wrap justify-center *:max-h-[100px] *:object-contain"
     >
       <img
         loading="lazy"

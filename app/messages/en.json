@@ -26,7 +26,7 @@
         }
       },
       "share": "Show us how you’re using the data",
-      "title": "Access compar:IA datasets"
+      "title": "Access Amphitheatre datasets"
     },
     "reuse": {
       "bunka": {
@@ -41,8 +41,42 @@
         "desc": "The Bunka.ai team conducted a large-scale study of user-AI interactions on the chatbot arena, mapping out dominant themes, key tasks, and the balance between automation vs. human augmentation. Their analysis based on 25,000 real conversations offers rare empirical insight into how people actually use AI.",
         "method": "Learn more about the methodology"
       },
-      "desc": "Examples of compar:IA dataset reuses",
+      "desc": "Examples of Amphitheatre dataset reuses",
       "title": "How is this data used?"
+    },
+    "title": "Datasets",
+    "list": {
+      "title": "One dataset per language",
+      "rows": "{count} rows",
+      "updated": "Updated {date}",
+      "earlier": "Earlier releases",
+      "missing": {
+        "title": "Your language is missing?",
+        "desc": "Each new arena brings its own dataset.",
+        "cta": "Deploy the arena"
+      }
+    },
+    "content": {
+      "title": "What the data contains",
+      "conversations": {
+        "title": "Conversations",
+        "desc": "The questions people ask and the answers of both models, with the model names."
+      },
+      "votes": {
+        "title": "Votes",
+        "desc": "Which of the two answers people preferred."
+      },
+      "reactions": {
+        "title": "Reactions",
+        "desc": "Likes and dislikes on single answers, given during the chat."
+      },
+      "privacy": {
+        "title": "Personal data left out",
+        "desc": "Conversations that hold personal or sensitive data are kept out of the public dataset."
+      }
+    },
+    "contact": {
+      "title": "Using the data?"
     }
   },
   "errors": {
@@ -64,20 +98,20 @@
     "datasets": {
       "questions": {
         "1": {
-          "desc": "<p>The questions you ask, the answers from both models and the vote you cast are all recorded. That is the whole point of the service: to produce freely available preference data.</p><p>Before publication, a model reviews the conversations to spot those holding personal or sensitive data. <strong>Those conversations are kept out of the public dataset</strong>, but they are held in a dataset reserved for research. So the text is not anonymised: a conversation is either published as it stands, or not published.</p><p>That filter is a safeguard, not a guarantee. <strong>compar:IA cannot guess what you type into the prompt</strong>: do not enter anything that could identify you or a third party, and do not paste contact details or confidential documents.</p>",
+          "desc": "<p>The questions you ask, the answers from both models and the vote you cast are all recorded. That is the whole point of the service: to produce freely available preference data.</p><p>Before publication, a model reviews the conversations to spot those holding personal or sensitive data. <strong>Those conversations are kept out of the public dataset</strong>, but they are held in a dataset reserved for research. So the text is not anonymised: a conversation is either published as it stands, or not published.</p><p>That filter is a safeguard, not a guarantee. <strong>Amphitheatre cannot guess what you type into the prompt</strong>: do not enter anything that could identify you or a third party, and do not paste contact details or confidential documents.</p>",
           "title": "What happens to my conversations?"
         },
         "2": {
-          "desc": "<p> Preference data is used to improve models during future training. </p> <p> By blindly comparing the responses of two models, compar:IA users express their preferences, indicating which responses are most relevant. This preference data can be used to improve model alignment—that is, to train them to generate responses that are more in line with user expectations and preferences. </p> <p> This is an iterative process, where the model gradually learns to generate better responses based on feedback from humans on the quality of the responses. By being exposed to preference data, models adjust their response style. </p>",
+          "desc": "<p> Preference data is used to improve models during future training. </p> <p> By blindly comparing the responses of two models, Amphitheatre users express their preferences, indicating which responses are most relevant. This preference data can be used to improve model alignment—that is, to train them to generate responses that are more in line with user expectations and preferences. </p> <p> This is an iterative process, where the model gradually learns to generate better responses based on feedback from humans on the quality of the responses. By being exposed to preference data, models adjust their response style. </p>",
           "title": "Does preference data have an immediate effect on model performance?"
         },
         "3": {
-          "desc": "<p> The uniqueness of the data collected on the compar:IA platform is that it is in lower ressourced languages and corresponds to real-life user tasks. This data reflects human preferences in specific linguistic and cultural contexts. This data allows us to adjust the models to make them more relevant, accurate, and adapted to user needs, while attempting to address any biases or gaps. </p>",
-          "title": "Why are the votes on compar:IA useful?"
+          "desc": "<p> The uniqueness of the data collected on the Amphitheatre platform is that it is in lower ressourced languages and corresponds to real-life user tasks. This data reflects human preferences in specific linguistic and cultural contexts. This data allows us to adjust the models to make them more relevant, accurate, and adapted to user needs, while attempting to address any biases or gaps. </p>",
+          "title": "Why are the votes on Amphitheatre useful?"
         },
         "4": {
-          "desc": "<p> compar:IA positions itself as a low-ressourced language assessment and alignment tool for language models, focused on response quality and preference data collection, thus distinguishing itself from the global ranking approach of <a href='https://arena.ai/' target='_blank'> LMArena </a> and the ethical alignment of AI models of <a href='https://hannahkirk.github.io/prism-alignment/' target='_blank'> Prism Alignment Project </a> . </p>",
-          "title": "What makes compar:IA different from other similar initiatives?"
+          "desc": "<p> Amphitheatre positions itself as a low-ressourced language assessment and alignment tool for language models, focused on response quality and preference data collection, thus distinguishing itself from the global ranking approach of <a href='https://arena.ai/' target='_blank'> LMArena </a> and the ethical alignment of AI models of <a href='https://hannahkirk.github.io/prism-alignment/' target='_blank'> Prism Alignment Project </a> . </p>",
+          "title": "What makes Amphitheatre different from other similar initiatives?"
         }
       },
       "title": "Dataset"
@@ -86,7 +120,7 @@
       "questions": {
         "1": {
           "title": "How are environmental metrics calculated?",
-          "desc": "<p>compar:IA uses the <a target='_blank' href='https://ecologits.ai/latest/'><strong>EcoLogits</strong> (GenAI Impact)</a> methodology, which applies life cycle assessment (LCA) principles under the ISO 14044 standard. It currently covers two items: <strong>inference</strong>, that is using the model to answer, and <strong>the manufacture of the graphics cards</strong> (raw material extraction, production, transport).</p><p>The energy calculation starts from the model's <strong>active parameters</strong> and the number of <strong>tokens produced</strong>. A regression, fitted on the public measurements of the <em>ML.ENERGY Leaderboard</em>, gives the energy the graphics card spends per token. The share of the server hosting the model is added, and the total is multiplied by the data centre's <strong>PUE</strong>, which accounts for cooling and losses.</p><p>The reference hardware is that of data centres: an 80 GB NVIDIA H100 card, an 8-card server drawing 1.2 kW, a three-year lifespan and batches of 64 requests handled in parallel. The number of cards depends on the memory the model needs.</p><p>The CO₂ equivalent then follows from that electricity use, multiplied by the emission factor of the electricity mix of the country where the model runs.</p><p>For proprietary models, whose size is not published, EcoLogits works from a range: the figures shown are estimates, and are flagged as such.</p><p>It is worth noting that methods for assessing the environmental impact of AI are still being built.</p>"
+          "desc": "<p>Amphitheatre uses the <a target='_blank' href='https://ecologits.ai/latest/'><strong>EcoLogits</strong> (GenAI Impact)</a> methodology, which applies life cycle assessment (LCA) principles under the ISO 14044 standard. It currently covers two items: <strong>inference</strong>, that is using the model to answer, and <strong>the manufacture of the graphics cards</strong> (raw material extraction, production, transport).</p><p>The energy calculation starts from the model's <strong>active parameters</strong> and the number of <strong>tokens produced</strong>. A regression, fitted on the public measurements of the <em>ML.ENERGY Leaderboard</em>, gives the energy the graphics card spends per token. The share of the server hosting the model is added, and the total is multiplied by the data centre's <strong>PUE</strong>, which accounts for cooling and losses.</p><p>The reference hardware is that of data centres: an 80 GB NVIDIA H100 card, an 8-card server drawing 1.2 kW, a three-year lifespan and batches of 64 requests handled in parallel. The number of cards depends on the memory the model needs.</p><p>The CO₂ equivalent then follows from that electricity use, multiplied by the emission factor of the electricity mix of the country where the model runs.</p><p>For proprietary models, whose size is not published, EcoLogits works from a range: the figures shown are estimates, and are flagged as such.</p><p>It is worth noting that methods for assessing the environmental impact of AI are still being built.</p>"
         },
         "2": {
           "title": "What does a model's energy class mean?",
@@ -94,7 +128,7 @@
         },
         "3": {
           "title": "How many graphics cards does it take to run a model?",
-          "desc": "<p>For each model, compar:IA shows the hardware it would take to run it: a smartphone, a laptop, a workstation with one graphics card, or a server with several cards.</p><p>The estimate starts from the memory the model needs to load its parameters, then divides it by 80 GB, the memory of an NVIDIA H100 card, the data centre reference. A model that needs 320 GB therefore fits on four cards.</p><p>This is an order of magnitude, not a production setup: the calculation counts neither the memory taken by the context nor the copies of the model deployed to absorb traffic. Above all it gives a concrete sense of what \"large model\" means, and of what remains usable on an ordinary machine.</p>"
+          "desc": "<p>For each model, Amphitheatre shows the hardware it would take to run it: a smartphone, a laptop, a workstation with one graphics card, or a server with several cards.</p><p>The estimate starts from the memory the model needs to load its parameters, then divides it by 80 GB, the memory of an NVIDIA H100 card, the data centre reference. A model that needs 320 GB therefore fits on four cards.</p><p>This is an order of magnitude, not a production setup: the calculation counts neither the memory taken by the context nor the copies of the model deployed to absorb traffic. Above all it gives a concrete sense of what \"large model\" means, and of what remains usable on an ordinary machine.</p>"
         },
         "4": {
           "title": "Do environmental metrics take into account the energy mix of different countries?",
@@ -110,8 +144,8 @@
     "i18n": {
       "questions": {
         "1": {
-          "desc": "<p> Yes, the internationalization of compar:AI is underway. We are starting with an expansion to three pilot countries: Lithuania, Sweden, and Denmark. This first phase will allow us to test the approach and adapt the interface to different European linguistic and cultural contexts. Eventually, the circle may expand to more European languages based on feedback from these pilot countries. The objective is to gradually build a true European digital common for human evaluation of conversational AI, with collaborative governance that remains to be defined between the different participating countries. </p>",
-          "title": "compar:IA initially focused on French: are there plans for other European languages?"
+          "desc": "<p> Yes, the internationalization of Amphitheatre is underway. We are starting with an expansion to three pilot countries: Lithuania, Sweden, and Denmark. This first phase will allow us to test the approach and adapt the interface to different European linguistic and cultural contexts. Eventually, the circle may expand to more European languages based on feedback from these pilot countries. The objective is to gradually build a true European digital common for human evaluation of conversational AI, with collaborative governance that remains to be defined between the different participating countries. </p>",
+          "title": "Amphitheatre initially focused on French: are there plans for other European languages?"
         },
         "2": {
           "desc": "<p> The development of a European platform for comparing conversational AI models offers several concrete advantages. It allows for the collection of preference data reflecting the real needs of European users, thus improving the relevance of model answers for this userbase. The publication of the datasets guarantees better representation of European languages and cultures, often underrepresented in global datasets and evaluations dominated by English. It also ensures compliance with European regulations (GDPR, AI Act) and integrates evaluation criteria aligned with European priorities such as environmental impact reduction and algorithmic transparency. Finally, it fosters the emergence of a competitive and autonomous European AI ecosystem. </p>",
@@ -124,7 +158,7 @@
       "questions": {
         "1": {
           "desc": "<p>The ranking rests on user votes and on nothing else. In each duel, two models answer blind and you pick the one you prefer.</p><p>Those duels feed a <strong>Bradley-Terry</strong> statistical model, which gives each model the level that best explains all the duels observed, expressed as an Elo score as in chess. Every score comes with a <strong>confidence interval</strong>: a model that has fought few duels holds a far less certain rank than one judged thousands of times.</p><p>By default the ranking is shown with <strong>style control</strong>, which cancels out the effect of presentation habits, answer length or formatting, so that only substance is compared. You can turn that control off and see the raw ranking.</p><p>It measures human preference on real uses, in European languages. It is not a knowledge test: a model leading here may be beaten on a technical exam.</p>",
-          "title": "How is the compar:IA ranking calculated?"
+          "title": "How is the Amphitheatre ranking calculated?"
         },
         "2": {
           "desc": "<p> We choose models based on their popularity, diversity, and relevance to users. We pay particular attention to making <em> open weights </em> and different size models available. </p>",
@@ -161,11 +195,11 @@
           "title": "Can I trust the answers?"
         },
         "3": {
-          "desc": "<p><strong>With web search turned on, yes.</strong> The models then receive extracts from pages along with their addresses, and can point back to them. The sources used also appear under your message, so you can check them yourself.</p><p><strong>Without web search, no.</strong> A language model on its own <strong>cannot cite the sources</strong> behind its answer. It predicts the most likely next word from the statistical distribution of its training data. It can pull together information from thousands of texts, but it keeps no record of where any of it came from. If it does hand you a reference, that reference may be invented.</p><p>This is the principle behind <strong>Retrieval Augmented Generation (RAG)</strong>, of which compar:IA's web search is one form: give the model outside documents at answer time, so it can lean on them and cite them.</p>",
+          "desc": "<p><strong>With web search turned on, yes.</strong> The models then receive extracts from pages along with their addresses, and can point back to them. The sources used also appear under your message, so you can check them yourself.</p><p><strong>Without web search, no.</strong> A language model on its own <strong>cannot cite the sources</strong> behind its answer. It predicts the most likely next word from the statistical distribution of its training data. It can pull together information from thousands of texts, but it keeps no record of where any of it came from. If it does hand you a reference, that reference may be invented.</p><p>This is the principle behind <strong>Retrieval Augmented Generation (RAG)</strong>, of which Amphitheatre's web search is one form: give the model outside documents at answer time, so it can lean on them and cite them.</p>",
           "title": "Can models cite their sources?"
         },
         "4": {
-          "desc": "<p> Have you asked the question: “Explain to me the latest trendy cheesecake recipe and cite your sources” and been disappointed with the answers? That's normal... </p> <p> <strong> “Raw” conversational AI models cannot answer questions about the most recent news. </strong> They are trained on static datasets and cannot interact with the web or open links. They do not have the ability to update themselves in real time with events unfolding in the world. The information the model has access to is limited to the date of its last training. </p> <p> Therefore, if you ask a question about a recent news event, the model will rely on outdated information, risking generating inaccurate answers. </p> <p> In the case of Perplexity, Copilot, or ChatGPT, the so-called “raw” conversational AI models are combined with other system blocks that allow them to connect to the internet to access information in real time. These are called “conversational agents.” </p><p>On compar:IA, turn on web search before sending your question: the models then receive extracts from recent pages and can answer about current events. Without it, they stay limited to their training data.</p>",
+          "desc": "<p> Have you asked the question: “Explain to me the latest trendy cheesecake recipe and cite your sources” and been disappointed with the answers? That's normal... </p> <p> <strong> “Raw” conversational AI models cannot answer questions about the most recent news. </strong> They are trained on static datasets and cannot interact with the web or open links. They do not have the ability to update themselves in real time with events unfolding in the world. The information the model has access to is limited to the date of its last training. </p> <p> Therefore, if you ask a question about a recent news event, the model will rely on outdated information, risking generating inaccurate answers. </p> <p> In the case of Perplexity, Copilot, or ChatGPT, the so-called “raw” conversational AI models are combined with other system blocks that allow them to connect to the internet to access information in real time. These are called “conversational agents.” </p><p>On Amphitheatre, turn on web search before sending your question: the models then receive extracts from recent pages and can answer about current events. Without it, they stay limited to their training data.</p>",
           "title": "If I ask a question about the latest news, can the model answer?"
         },
         "5": {
@@ -182,18 +216,20 @@
         }
       },
       "title": "Use"
-    }
+    },
+    "desc": "How the arena works, the models, the data, the environment and the languages."
   },
   "footer": {
-    "backHome": "Back to home - compar:IA",
+    "backHome": "Back to home - Amphitheatre",
     "dpg": "The service is recognized as a digital public good by the Digital Public Goods Alliance",
     "helpUs": "Help us improve the product!",
     "license": {
       "linkTitle": "Etalab license - new window",
-      "mention": "Unless otherwise explicitly stated as third-party intellectual property, the contents of this site are offered under the <a {linkProps}>Etalab 2.0 license</a>"
+      "mention": "Unless otherwise explicitly stated as third-party intellectual property, the contents of this site are offered under the <a {linkProps}>Etalab 2.0 license</a>",
+      "short": "Etalab 2.0 license"
     },
     "links": {
-      "accessibility": "Accessibility: non-compliant",
+      "accessibility": "Accessibility",
       "legal": "Legal notice",
       "privacy": "Privacy policy",
       "rgesn": "Eco-design",
@@ -211,15 +247,42 @@
       },
       "title": "Display settings"
     },
-    "writeUs": "If you encounter a problem or have feedback on the chatbot arena, feel free to write to us <a {formLinkProps}>using this form</a> - we read every message.<br />Thank you!"
+    "writeUs": "If you encounter a problem or have feedback on the chatbot arena, feel free to write to us <a {formLinkProps}>using this form</a> - we read every message.<br />Thank you!",
+    "columns": {
+      "platform": "Platform",
+      "legal": "Legal",
+      "resources": "Resources"
+    },
+    "impact": "Impact matrix",
+    "helpText": "If you encounter a problem or have feedback on the chatbot arena, feel free to write to us using <a {formLinkProps}>this form</a> - we read every message. Thank you!",
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "datasets": "Datasets",
+      "news": "News & Resources",
+      "sitemap": "Sitemap",
+      "faq": "FAQ",
+      "leaderboard": "Leaderboard"
+    },
+    "altedic": "Run by the Alliance for Language Technologies (ALT-EDIC)"
   },
   "header": {
-    "homeTitle": "Home - compar:IA",
+    "homeTitle": "Home - Amphitheatre",
     "logoAlt": "French Republic",
     "menu": "Menu",
     "startDiscussion": "New chat",
     "subtitle": "The chatbot arena",
-    "title": "compar:IA"
+    "title": "Amphitheatre",
+    "openMenu": "Open the menu",
+    "closeMenu": "Close the menu",
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "datasets": "Dataset",
+      "news": "News and Resources",
+      "leaderboard": "Leaderboard"
+    },
+    "datasetRows": "{count} rows in the Amphitheatre dataset on Hugging Face"
   },
   "home": {
     "europe": {
@@ -234,7 +297,7 @@
       "title": "The comparator <span {props}>becomes European!</span>"
     },
     "faq": {
-      "discover": "See other questions",
+      "discover": "See all questions",
       "title": "Your frequently asked questions"
     },
     "intro": {
@@ -263,9 +326,17 @@
       }
     },
     "newsletter": {
-      "desc": "Get the latest project news: partnerships, new models added, dataset releases and new features!",
-      "iframeTitle": "compar:IA newsletter",
-      "title": "Subscribe to our newsletter"
+      "desc": "Stay up to date with the latest project news: partnerships, new AI model integrations, dataset releases, and new features!",
+      "iframeTitle": "Amphitheatre newsletter",
+      "title": "Subscribe to our newsletter",
+      "email": "Email",
+      "placeholder": "Your email address",
+      "consent": "I agree to receive the Amphitheatre newsletter by email.",
+      "submit": "Subscribe",
+      "privacy": "We use Brevo to send the newsletter: your email address is passed to Brevo under its <a {linkProps}>privacy policy</a>. You can unsubscribe at any time from any newsletter.",
+      "success": "You’re all set! Look out for our welcome email in your inbox soon.",
+      "error": "Your subscription could not be saved. Please try again.",
+      "invalid": "Enter a valid email address and tick the box to subscribe."
     },
     "origin": {
       "team": {
@@ -284,10 +355,25 @@
         "desc": "Find all model specifications and terms of use in one place",
         "title": "Explore the models"
       },
-      "title": "Specific use cases of compar:IA",
+      "title": "Specific use cases of Amphitheatre",
       "use": {
-        "desc": "Developers, researchers, model publishers - access compar:IA’s datasets to enhance models for low-resource languages",
+        "desc": "Developers, researchers, model publishers - access Amphitheatre’s datasets to enhance models for low-resource languages",
         "title": "Reuse the data"
+      },
+      "audiences": {
+        "researchers": "Researchers and developers",
+        "providers": "AI model providers",
+        "educators": "Educators and facilitators"
+      },
+      "card": {
+        "links": {
+          "datasets": "Datasets",
+          "specs": "Model Specs",
+          "education": "Education"
+        },
+        "use": "Access Amphitheatre’s datasets to enhance models for low-resource languages",
+        "educate": "Use the chatbot arena as an educational tool to discuss AI with your audience",
+        "explore": "Find all model specifications and terms of use in one place"
       }
     },
     "use": {
@@ -296,7 +382,7 @@
         "desc": "Discuss and develop your critical thinking by giving your preference",
         "title": "Compare the responses of different AI models"
       },
-      "desc": "compar:IA is a free tool that helps raise awareness among citizens about generative AI and its challenges.",
+      "desc": "Amphitheatre is a free tool that helps raise awareness among citizens about generative AI and its challenges.",
       "measure": {
         "alt": "Measure",
         "desc": "Discover the environmental impact of your conversations with each model",
@@ -307,7 +393,7 @@
         "desc": "Test different models: open, proprietary, small, large...",
         "title": "Test the latest AI in the ecosystem in one place"
       },
-      "title": "What is compar:AI for?"
+      "title": "What is Amphitheatre for?"
     },
     "vote": {
       "datasetAccess": "Access the datasets",
@@ -326,7 +412,55 @@
           "title": "Your preferences"
         }
       },
-      "title": "Why is your vote important?"
+      "title": "Why is your vote important?",
+      "intro": "Your prompt and preference enriches Amphitheatre’s datasets, which aim to refine future AI models for European languages.",
+      "flow": "Your prompt and preference",
+      "cards": {
+        "datasets": {
+          "title": "Datasets by language",
+          "desc": "The majority of questions and votes are compiled into open source datasets"
+        },
+        "evals": {
+          "title": "Evaluations",
+          "desc": "Some prompts are reused to create LLM evaluations in EU languages"
+        },
+        "leaderboard": {
+          "title": "Leaderboard",
+          "desc": "Your preference has an impact on the arena’s leaderboard."
+        }
+      }
+    },
+    "hero": {
+      "title": "Chat, <span {props}>compare</span> and vote",
+      "desc": "An open platform to explore, compare, and blindly evaluate AI models.",
+      "placeholder": "Write your first prompt here",
+      "label": "Your first prompt",
+      "submit": "Start the conversation"
+    },
+    "models": {
+      "title": "Try the <strong>latest AI models</strong>, all in one place."
+    },
+    "tags": {
+      "usage": "Usage",
+      "evaluation": "Evaluation",
+      "useCases": "Use Cases",
+      "faq": "Good to Know"
+    },
+    "illus": {
+      "modelA": "Model A",
+      "modelB": "Model B",
+      "energy": "Energy Consumption",
+      "tokens": "Text generated",
+      "score": "Energy score",
+      "openWeight": "Open-weight",
+      "proprietary": "Proprietary",
+      "size": "Size",
+      "est": "est."
+    },
+    "who": {
+      "title": "Who are we?",
+      "origin": "The chatbot arena was originally developed within the French Ministry of Culture by a multidisciplinary team of AI experts, developers, deployment specialists, and designers, with the ambition of making conversational AI more transparent and accessible to everyone.",
+      "operator": "The project is now operated by the <strong>Alliance for Language Technologies (ALT-EDIC)</strong>, a European initiative dedicated to advancing language technologies across all EU languages. Building on its French origins, ALT-EDIC supports the arena’s development and expansion across Europe, fostering collaboration between countries and contributing to a more open, diverse, and transparent European AI ecosystem."
     }
   },
   "product": {
@@ -368,7 +502,7 @@
               "job": "Product Manager - ex-deployment manager"
             }
           },
-          "title": "The compar:IA France team"
+          "title": "The Amphitheatre France team"
         }
       },
       "title": "Partners"
@@ -571,7 +705,7 @@
         "english": {
           "a": "Preference data is expensive to produce because <strong>each example requires skilled human evaluation</strong>. Platforms like arena.ai help crowdsource these datasets—but few users contribute in their native language, leaving low-resource languages underrepresented.",
           "b": "Preference datasets for European languages are scarce - or nonexistent. In LMSYS’s dataset, for instance, French queries represent less than 1% of the total.",
-          "c": "compar:IA is a chatbot arena designed to gather multilingual conversations - capturing region-specific cultural references like daily tasks, local culinary traditions, education systems, or historical and literary touchstones.",
+          "c": "Amphitheatre is a chatbot arena designed to gather multilingual conversations - capturing region-specific cultural references like daily tasks, local culinary traditions, education systems, or historical and literary touchstones.",
           "title": "European languages suffer from a shortage of preference data"
         },
         "title": "How can we reduce cultural and linguistic biases in these models?"
@@ -596,8 +730,8 @@
     "title": "Everything you need to know about the chatbot arena"
   },
   "seo": {
-    "desc": "compar:IA is a tool that enables the blind comparison of different conversational AI models, raising awareness of the issues surrounding generative AI (plurality, bias, environmental impact) and helping to build language preference datasets for less-resourced languages.",
-    "title": "compar:IA, the AI chatbot arena",
+    "desc": "Amphitheatre is a tool that enables the blind comparison of different conversational AI models, raising awareness of the issues surrounding generative AI (plurality, bias, environmental impact) and helping to build language preference datasets for less-resourced languages.",
+    "title": "Amphitheatre, the AI chatbot arena",
     "titles": {
       "accessibilite": "Accessibility statement",
       "arene": "Chat",
@@ -620,7 +754,7 @@
       "rgesn": "Ecodesign statement",
       "settings": "Settings",
       "share": "My results",
-      "bnf": "compar:IA day at the BnF",
+      "bnf": "Amphitheatre day at the BnF",
       "sitemap": "Sitemap"
     }
   },
@@ -633,13 +767,13 @@
       "title": "Want to <span {props}>open your audience’s eyes</span> to the environmental impact of generative AI?",
       "desc": "Run an <strong>AI Duel</strong> in your school, association or company by becoming a facilitator",
       "cta": "Get the facilitator kit",
-      "alt": "A compar:IA talk in front of a packed room"
+      "alt": "A Amphitheatre talk in front of a packed room"
     },
     "format": {
       "title": "<span {props}>AI Duels</span> are a <span {props}>workshop</span> format, open to everyone, to see how generative AI works behind the scenes and think about its <span {props}>environmental impact</span>.",
       "duration": "Runs 45min to 1h30",
       "place": "On site or online",
-      "access": "Access to compar:IA and ready-made material",
+      "access": "Access to Amphitheatre and ready-made material",
       "turnkey": "Turnkey workshop, easy to run and interactive"
     },
     "publics": {
@@ -668,7 +802,7 @@
       "intro": {
         "title": "Introduction",
         "duration": "(10min)",
-        "desc": "A short introduction to generative AI and to compar:IA, so everyone starts from the same place, even with no prior knowledge."
+        "desc": "A short introduction to generative AI and to Amphitheatre, so everyone starts from the same place, even with no prior knowledge."
       },
       "duel": {
         "title": "The duel",
@@ -742,7 +876,7 @@
       "media": "Media"
     },
     "subKinds": {
-      "comparia": "Run by compar:IA",
+      "comparia": "Run by Amphitheatre",
       "blog": "Blog post",
       "kit": "Communication kit",
       "podcast": "Podcast",
@@ -810,7 +944,86 @@
     }
   },
   "sitemap": {
-    "desc": "Every page of the compar:IA website.",
+    "desc": "Every page of the Amphitheatre website.",
     "title": "Sitemap"
+  },
+  "components": {
+    "theme": {
+      "legend": "Choose a theme to customize the appearance of the site.",
+      "options": {
+        "dark": "Dark theme",
+        "light": "Light theme",
+        "system": "System theme",
+        "systemSub": "Use system settings"
+      },
+      "title": "Display settings"
+    }
+  },
+  "closeModal": "Close the popup",
+  "about": {
+    "title": "About Amphitheatre",
+    "intro": "Amphitheatre is a chatbot arena: people compare the answers of two anonymous AI models in their own language, and their votes become open datasets.",
+    "tags": {
+      "altedic": "Who runs it",
+      "partners": "Partners",
+      "origins": "Origins",
+      "challenges": "What is at stake",
+      "deploy": "Your language"
+    },
+    "altedic": {
+      "title": "Run by ALT-EDIC"
+    },
+    "partners": {
+      "title": "One partner per language",
+      "desc": "Each arena is run with a public partner in its country, who knows the language and the people who speak it.",
+      "language": "Language",
+      "open": "Open the arena",
+      "france": {
+        "title": "Partners of the French arena"
+      }
+    },
+    "origins": {
+      "title": "Born in France as compar:IA",
+      "desc": "The arena started in 2024 at the French Ministry of Culture, with the Interministerial Digital Directorate (DINUM), under the name compar:IA.",
+      "timeline": "Key dates"
+    },
+    "challenges": {
+      "title": "Why it matters"
+    },
+    "deploy": {
+      "title": "Deploy the arena in your language",
+      "desc": "The code is open and the method is tested. Tell us about your project and we will plan the launch together.",
+      "country": {
+        "title": "What your country brings",
+        "items": {
+          "1": "A public body to run the arena and promote it",
+          "2": "Knowledge of the language and its culture",
+          "3": "Links with schools, researchers and local AI makers",
+          "4": "Translation and review of the interface"
+        }
+      },
+      "altedic": {
+        "title": "What ALT-EDIC brings",
+        "items": {
+          "1": "The open-source platform, ready to translate",
+          "2": "The models, and the measure of their energy use",
+          "3": "Publishing the datasets on Hugging Face",
+          "4": "The methods and kits of the French team"
+        }
+      },
+      "form": {
+        "title": "Tell us about your project",
+        "name": "Name",
+        "org": "Organisation",
+        "country": "Country",
+        "language": "Language",
+        "email": "Email",
+        "message": "Message",
+        "submit": "Send",
+        "note": "Sending opens your email app with the message ready to go.",
+        "subject": "Deploy the arena in {language}"
+      },
+      "github": "See the source code on GitHub"
+    }
   }
 }

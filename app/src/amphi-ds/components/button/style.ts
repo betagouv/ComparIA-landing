@@ -9,7 +9,7 @@ export const buttonShortcuts: Shortcut[] = [
     BUTTON_BASE_CLASS,
     [
       'inline-flex items-center justify-center gap-1',
-      'rounded-full font-medium text-sm',
+      'rounded-full font-semibold text-sm',
       'cursor-pointer select-none',
       'focusable',
       'disabled:(cursor-not-allowed)',

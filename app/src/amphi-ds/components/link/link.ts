@@ -8,14 +8,16 @@ export const LINK_BASE_CLASS = 'ads-link'
 // FIXME ads update paths ExternalHref
 export type ExternalHref = `https://${string}` | `http://${string}`
 
-type NotButtonProps = { [K in Exclude<keyof ButtonComponentProps, 'text'>]?: never }
+type NotButtonProps = {
+  [K in Exclude<keyof ButtonComponentProps, 'text' | 'icon' | 'iconOnly' | 'iconPos'>]?: never
+}
 export type LinkComponentProps<AsButton extends boolean = false> = {
   text?: string | Snippet
   hideExternalIcon?: boolean
   href: ExternalHref | ResolvedPathname | `#${string}`
   button?: AsButton
   nav?: boolean
-}
+} & Pick<ButtonComponentProps, 'icon' | 'iconOnly' | 'iconPos'>
 
 type LinkButtonProps<AsButton extends boolean = false> = LinkComponentProps<AsButton> &
   (AsButton extends true ? ButtonComponentProps : NotButtonProps)

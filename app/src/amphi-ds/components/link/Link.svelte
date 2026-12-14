@@ -20,14 +20,15 @@
     ...props
   }: LinkProps<AsButton> = $props()
 
-  const external = $derived(!['/', '#'].some((c) => href.startsWith(c)))
+  // Only links with a scheme (https:, mailto:) leave the site: resolve() can return relative paths
+  const external = $derived(/^[a-z][a-z\d+.-]*:/i.test(href))
   const externalProps = $derived(
     // FIXME ads: a11y (check mailto?)
     external
       ? {
           rel: 'noopener external',
           target: '_blank',
-          title: m['a11y.externalLink']({ text: text || '' })
+          title: m['a11y.externalLink']({ text: typeof text === 'string' ? text : '' })
         }
       : {}
   )

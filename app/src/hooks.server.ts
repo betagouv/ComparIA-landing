@@ -5,6 +5,10 @@ import type { Handle } from '@sveltejs/kit'
 const MATOMO_ID = env.MATOMO_ID || ''
 const MATOMO_URL = env.MATOMO_URL || ''
 
+function getScheme(value?: string): 'light' | 'dark' | 'system' {
+  return value === 'light' || value === 'dark' ? value : 'system'
+}
+
 const MATOMO_BLOCK = /<!-- Matomo -->[\s\S]*?<!-- End Matomo Code -->/
 
 const handleParaglide: Handle = ({ event, resolve }) =>
@@ -15,8 +19,7 @@ const handleParaglide: Handle = ({ event, resolve }) =>
       transformPageChunk: ({ html }) => {
         const page = html
           .replaceAll('%lang%', locale)
-          .replace('%scheme%', event.cookies.get('scheme') || 'system')
-          .replace('%theme%', event.cookies.get('theme') || 'system')
+          .replace('%scheme%', getScheme(event.cookies.get('scheme')))
 
         // Without both settings the tracker only produces 404s, so drop it entirely.
         if (!MATOMO_ID || !MATOMO_URL) return page.replace(MATOMO_BLOCK, '')

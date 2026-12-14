@@ -5,7 +5,7 @@ export function sanitize(html: string, allowLinks = true): string {
   const options: sanitizeHtml.IOptions = {
     allowedAttributes: {
       span: ['class'],
-      a: ['href', 'rel', 'target', 'title', 'class', 'data-fr-opened', 'aria-controls'],
+      a: ['href', 'rel', 'target', 'title', 'class', 'aria-controls'],
       br: []
     }
   }

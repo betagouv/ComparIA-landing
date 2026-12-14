@@ -1,11 +1,11 @@
 <script lang="ts">
+  import { localHref } from '$lib/main'
+  import { resolve } from '$app/paths'
   import { page } from '$app/state'
+  import { Link } from '$ads'
   import { SEOHead } from '$components'
-  import { Link } from '$components/dsfr'
   import { m } from '$lib/i18n/messages'
   import { sanitize } from '$lib/utils'
-  import ovoidPictoSrc from '@gouvfr/dsfr/dist/artwork/background/ovoid.svg'
-  import errorPictoSrc from '@gouvfr/dsfr/dist/artwork/pictograms/system/technical-error.svg'
 
   const key = $derived(page.status === 404 ? '404' : 'unexpected')
 </script>
@@ -13,20 +13,22 @@
 <SEOHead title={m[`errors.${key}.title`]()} />
 
 <main id="content">
-  <div class="fr-container">
+  <div class="mx-auto w-full max-w-[1100px] px-4 lg:px-6">
     <div
-      class="fr-my-7w fr-mt-md-12w fr-mb-md-10w fr-grid-row fr-grid-row--gutters fr-grid-row--middle fr-grid-row--center"
+      class="my-14 md:mt-24 md:mb-20 gap-10 md:grid-cols-[1fr_auto] grid items-center justify-center md:max-w-[800px] mx-auto"
     >
-      <div class="fr-py-0 fr-col-12 fr-col-md-6">
-        <h1>{m[`errors.${key}.title`]()}</h1>
-        <p class="fr-text--sm fr-mb-3w">{m[`errors.${key}.error`]({ code: page.status })}</p>
-        <p class="fr-text--lead fr-mb-3w">{m[`errors.${key}.sorry`]()}</p>
-        <p class="fr-text--sm fr-mb-5w">{@html sanitize(m[`errors.${key}.desc`]())}</p>
+      <div>
+        <h1 class="mb-4 font-serif text-4xl font-bold">{m[`errors.${key}.title`]()}</h1>
+        <p class="mb-6 text-sm text-grey-800">{m[`errors.${key}.error`]({ code: page.status })}</p>
+        <p class="mb-6 text-xl text-grey-950">{m[`errors.${key}.sorry`]()}</p>
+        <p class="mb-10 text-sm text-grey-800 [&_a]:ads-link">
+          {@html sanitize(m[`errors.${key}.desc`]())}
+        </p>
 
-        <ul class="fr-btns-group fr-btns-group--inline-md">
+        <ul class="gap-4 md:flex-row flex flex-col">
           {#if key === '404'}
             <li>
-              <Link button href="/" text={m['actions.home']()} />
+              <Link button href={localHref(resolve('/'))} text={m['actions.home']()} />
             </li>
           {/if}
           <li>
@@ -39,23 +41,12 @@
           </li>
         </ul>
       </div>
-      <div class="fr-col-12 fr-col-md-3 fr-col-offset-md-1 fr-px-6w fr-px-md-0 fr-py-0">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          class="fr-responsive-img fr-artwork"
-          aria-hidden="true"
-          width="160"
-          height="200"
-          viewBox="0 0 160 200"
-        >
-          <use class="fr-artwork-motif" href={ovoidPictoSrc + '#artwork-motif'}></use>
-          <use class="fr-artwork-background" href={ovoidPictoSrc + '#artwork-background'}></use>
-          <g transform="translate(40, 60)">
-            <use class="fr-artwork-decorative" href={errorPictoSrc + '#artwork-decorative'}></use>
-            <use class="fr-artwork-minor" href={errorPictoSrc + '#artwork-minor'}></use>
-            <use class="fr-artwork-major" href={errorPictoSrc + '#artwork-major'}></use>
-          </g>
-        </svg>
+      <div
+        aria-hidden="true"
+        class="size-40 bg-primary-50 text-primary flex items-center justify-center justify-self-center rounded-full"
+      >
+        <span class={[key === '404' ? 'i-lu-file-question' : 'i-lu-server-crash', 'size-16']}
+        ></span>
       </div>
     </div>
   </div>

@@ -26,7 +26,7 @@
         }
       },
       "share": "Partagez-nous vos réutilisations",
-      "title": "Accédez aux jeux de données compar:IA"
+      "title": "Accédez aux jeux de données Amphitheatre"
     },
     "reuse": {
       "bunka": {
@@ -38,11 +38,45 @@
           "desc": "Visualisation interactive des conversations où chaque point représente un cluster de discussions évoqué par les utilisateurs (comme l’éducation, la santé, l’environnement, ou encore la philosophie).",
           "title": "Explorer la visualisation de données"
         },
-        "desc": "L'équipe Bunka.ai a mené une étude approfondie sur les interactions entre les utilisateurs de la plateforme Compar:IA et les modèles d'IA, examinant les thématiques privilégiées, les tâches principales et déterminant si ces modèles fonctionnent avant tout comme des outils d'automatisation ou d'augmentation des capacités humaines. Cette analyse repose sur un large échantillon de 25 000 conversations.",
+        "desc": "L'équipe Bunka.ai a mené une étude approfondie sur les interactions entre les utilisateurs de la plateforme Amphitheatre et les modèles d'IA, examinant les thématiques privilégiées, les tâches principales et déterminant si ces modèles fonctionnent avant tout comme des outils d'automatisation ou d'augmentation des capacités humaines. Cette analyse repose sur un large échantillon de 25 000 conversations.",
         "method": "En savoir plus sur la méthodologie"
       },
-      "desc": "Exemples de réutilisation des jeux de données compar:IA",
+      "desc": "Exemples de réutilisation des jeux de données Amphitheatre",
       "title": "Comment ces données sont-elles utilisées ?"
+    },
+    "title": "Jeux de données",
+    "list": {
+      "title": "Un jeu de données par langue",
+      "rows": "{count} lignes",
+      "updated": "Mis à jour le {date}",
+      "earlier": "Publications précédentes",
+      "missing": {
+        "title": "Votre langue manque ?",
+        "desc": "Chaque nouvelle arène apporte son propre jeu de données.",
+        "cta": "Déployer l’arène"
+      }
+    },
+    "content": {
+      "title": "Ce que contiennent les données",
+      "conversations": {
+        "title": "Conversations",
+        "desc": "Les questions posées et les réponses des deux modèles, avec le nom des modèles."
+      },
+      "votes": {
+        "title": "Votes",
+        "desc": "La réponse préférée parmi les deux."
+      },
+      "reactions": {
+        "title": "Réactions",
+        "desc": "Les « j’aime » et « je n’aime pas » sur une réponse, donnés pendant la discussion."
+      },
+      "privacy": {
+        "title": "Sans données personnelles",
+        "desc": "Les conversations qui contiennent des données personnelles ou sensibles sont écartées du jeu public."
+      }
+    },
+    "contact": {
+      "title": "Vous utilisez les données ?"
     }
   },
   "duel": {
@@ -63,7 +97,7 @@
       "title": "Foire aux questions"
     },
     "format": {
-      "access": "Accès à compar:IA et des supports fournis",
+      "access": "Accès à Amphitheatre et des supports fournis",
       "duration": "Durée : 45min à 1h30",
       "place": "Format présentiel ou en ligne",
       "title": "Les <span {props}>Duels de l’IA</span> : un format d’<span {props}>atelier</span> ouvert à tout public, pour découvrir les coulisses des IA génératives et réfléchir à leur <span {props}>impact environnemental</span>.",
@@ -78,7 +112,7 @@
       "walkthrough": "Guide détaillé avec tout le déroulé expliqué"
     },
     "hero": {
-      "alt": "Présentation publique de compar:ia dans une salle bondée",
+      "alt": "Présentation publique d’Amphitheatre dans une salle bondée",
       "cta": "Recevoir le kit facilitateur",
       "desc": "Organisez un <strong>Duel de l’IA</strong> dans votre établissement, association ou entreprise en devenant facilitateur",
       "title": "Vous souhaitez <span {props}>sensibiliser votre public</span> à l’impact environnemental de l’IA générative ?"
@@ -121,7 +155,7 @@
         "title": "Le duel"
       },
       "intro": {
-        "desc": "Présentation rapide de l’IA générative et de la plateforme compar:IA pour que tout le monde parte du même point, même sans connaissance préalable.",
+        "desc": "Présentation rapide de l’IA générative et de la plateforme Amphitheatre pour que tout le monde parte du même point, même sans connaissance préalable.",
         "duration": "(10min)",
         "title": "Introduction"
       },
@@ -157,20 +191,20 @@
     "datasets": {
       "questions": {
         "1": {
-          "desc": "<p>Les questions que vous posez, les réponses des deux modèles et le vote que vous exprimez sont enregistrés. C’est la raison d’être du service : produire des données de préférence en libre accès.</p><p>Avant publication, un modèle passe les conversations en revue pour repérer celles qui contiennent des données personnelles ou sensibles. <strong>Ces conversations sont écartées du jeu de données public</strong>, mais elles sont conservées dans un jeu de données réservé à la recherche. Il n’y a donc pas d’anonymisation du texte : une conversation est publiée telle quelle, ou pas publiée.</p><p>Ce filtre est une sécurité, pas une garantie. <strong>compar:IA ne peut pas deviner ce que vous écrivez dans l’invite</strong> : n’y saisissez aucune information permettant de vous identifier ou d’identifier un tiers, et n’y collez ni coordonnées, ni document confidentiel.</p>",
+          "desc": "<p>Les questions que vous posez, les réponses des deux modèles et le vote que vous exprimez sont enregistrés. C’est la raison d’être du service : produire des données de préférence en libre accès.</p><p>Avant publication, un modèle passe les conversations en revue pour repérer celles qui contiennent des données personnelles ou sensibles. <strong>Ces conversations sont écartées du jeu de données public</strong>, mais elles sont conservées dans un jeu de données réservé à la recherche. Il n’y a donc pas d’anonymisation du texte : une conversation est publiée telle quelle, ou pas publiée.</p><p>Ce filtre est une sécurité, pas une garantie. <strong>Amphitheatre ne peut pas deviner ce que vous écrivez dans l’invite</strong> : n’y saisissez aucune information permettant de vous identifier ou d’identifier un tiers, et n’y collez ni coordonnées, ni document confidentiel.</p>",
           "title": "Que deviennent mes conversations ?"
         },
         "2": {
-          "desc": "<p>Les données de préférence servent à améliorer les modèles lors d'entraînements futurs.</p><p>En comparant à l'aveugle les réponses de deux modèles, les utilisateurs de compar:IA expriment leurs préférences, indiquant ainsi quelles réponses sont les plus pertinentes. Ces données de préférence peuvent être utilisées pour affiner l'alignement des modèles, c'est-à-dire pour les entraîner à générer des réponses plus conformes aux attentes et aux préférences des utilisateurs.</p><p>Il s'agit d'un processus itératif, où le modèle apprend progressivement à générer de meilleures réponses en fonction des retours formulés par les humains sur la qualité des réponses. En étant exposés à des données de préférence, les modèles apprennent à les intégrer dans leur processus de génération de réponses.</p>",
+          "desc": "<p>Les données de préférence servent à améliorer les modèles lors d'entraînements futurs.</p><p>En comparant à l'aveugle les réponses de deux modèles, les utilisateurs d’Amphitheatre expriment leurs préférences, indiquant ainsi quelles réponses sont les plus pertinentes. Ces données de préférence peuvent être utilisées pour affiner l'alignement des modèles, c'est-à-dire pour les entraîner à générer des réponses plus conformes aux attentes et aux préférences des utilisateurs.</p><p>Il s'agit d'un processus itératif, où le modèle apprend progressivement à générer de meilleures réponses en fonction des retours formulés par les humains sur la qualité des réponses. En étant exposés à des données de préférence, les modèles apprennent à les intégrer dans leur processus de génération de réponses.</p>",
           "title": "Les données de préférence ont-elles un effet immédiat pour améliorer les modèles?"
         },
         "3": {
-          "desc": "<p>La spécificité des données collectées sur la plateforme compar:IA est qu’elles sont en français et qu’elles correspondent à des tâches réelles des utilisateurs. Ces données reflètent des préférences humaines dans un contexte linguistique et culturel précis. Elles permettent dans un second temps d'ajuster les modèles pour qu’ils soient plus pertinents, précis et adaptés aux usages des utilisateurs, tout en comblant les éventuels biais ou lacunes des modèles actuels.</p>",
-          "title": "Pourquoi les données de préférence collectées sur compar:IA ont-elles de la valeur ?"
+          "desc": "<p>La spécificité des données collectées sur la plateforme Amphitheatre est qu’elles sont en français et qu’elles correspondent à des tâches réelles des utilisateurs. Ces données reflètent des préférences humaines dans un contexte linguistique et culturel précis. Elles permettent dans un second temps d'ajuster les modèles pour qu’ils soient plus pertinents, précis et adaptés aux usages des utilisateurs, tout en comblant les éventuels biais ou lacunes des modèles actuels.</p>",
+          "title": "Pourquoi les données de préférence collectées sur Amphitheatre ont-elles de la valeur ?"
         },
         "4": {
-          "desc": "<p>compar:IA se positionne comme un outil d'évaluation et d'alignement spécifique au français, axé sur la qualité des réponses et la collecte de données de préférence, se distinguant ainsi de l'approche de classement global de <a href='https://arena.ai/' target='_blank'>LMArena</a> et de l'alignement éthique des modèles d’IA de <a href='https://hannahkirk.github.io/prism-alignment/' target='_blank'>Prism Alignment Project</a>.</p>",
-          "title": "Quelle est la spécificité de compar:IA par rapport à d’autres initiatives similaires ?"
+          "desc": "<p>Amphitheatre se positionne comme un outil d'évaluation et d'alignement spécifique au français, axé sur la qualité des réponses et la collecte de données de préférence, se distinguant ainsi de l'approche de classement global de <a href='https://arena.ai/' target='_blank'>LMArena</a> et de l'alignement éthique des modèles d’IA de <a href='https://hannahkirk.github.io/prism-alignment/' target='_blank'>Prism Alignment Project</a>.</p>",
+          "title": "Quelle est la spécificité d’Amphitheatre par rapport à d’autres initiatives similaires ?"
         }
       },
       "title": "Jeu de données"
@@ -179,7 +213,7 @@
       "questions": {
         "1": {
           "title": "Comment les indicateurs écologiques sont-ils calculés ?",
-          "desc": "<p>compar:IA utilise la méthodologie <a target='_blank' href='https://ecologits.ai/latest/'><strong>EcoLogits</strong> (GenAI Impact)</a>, qui applique les principes de l’analyse du cycle de vie (ACV) conformément à la norme ISO 14044. Elle couvre pour l’instant deux postes : <strong>l’inférence</strong>, c’est-à-dire l’usage du modèle pour répondre, et <strong>la fabrication des cartes graphiques</strong> (extraction des matières, production, transport).</p><p>Le calcul de l’énergie part du nombre de <strong>paramètres actifs</strong> du modèle et du nombre de <strong>jetons produits</strong>. Une régression, calée sur les mesures publiques du <em>ML.ENERGY Leaderboard</em>, donne l’énergie que la carte graphique dépense par jeton. S’y ajoute la part du serveur qui héberge le modèle, puis le tout est multiplié par le <strong>PUE</strong> du centre de données, qui tient compte du refroidissement et des pertes.</p><p>Le matériel de référence est celui des centres de données : une carte NVIDIA H100 de 80 Go, un serveur de 8 cartes tirant 1,2 kW, une durée de vie de trois ans et un traitement par lots de 64 requêtes en parallèle. Le nombre de cartes retenu dépend de la mémoire qu’exige le modèle.</p><p>L’équivalent CO₂ se déduit ensuite de cette consommation électrique, en la multipliant par le facteur d’émission du mix électrique du pays où tourne le modèle.</p><p>Pour les modèles propriétaires, dont la taille n’est pas publiée, EcoLogits raisonne sur une fourchette : les chiffres affichés sont alors des estimations, signalées comme telles.</p><p>Il est important de noter que les méthodes d’évaluation de l’impact environnemental de l’IA sont encore en construction.</p>"
+          "desc": "<p>Amphitheatre utilise la méthodologie <a target='_blank' href='https://ecologits.ai/latest/'><strong>EcoLogits</strong> (GenAI Impact)</a>, qui applique les principes de l’analyse du cycle de vie (ACV) conformément à la norme ISO 14044. Elle couvre pour l’instant deux postes : <strong>l’inférence</strong>, c’est-à-dire l’usage du modèle pour répondre, et <strong>la fabrication des cartes graphiques</strong> (extraction des matières, production, transport).</p><p>Le calcul de l’énergie part du nombre de <strong>paramètres actifs</strong> du modèle et du nombre de <strong>jetons produits</strong>. Une régression, calée sur les mesures publiques du <em>ML.ENERGY Leaderboard</em>, donne l’énergie que la carte graphique dépense par jeton. S’y ajoute la part du serveur qui héberge le modèle, puis le tout est multiplié par le <strong>PUE</strong> du centre de données, qui tient compte du refroidissement et des pertes.</p><p>Le matériel de référence est celui des centres de données : une carte NVIDIA H100 de 80 Go, un serveur de 8 cartes tirant 1,2 kW, une durée de vie de trois ans et un traitement par lots de 64 requêtes en parallèle. Le nombre de cartes retenu dépend de la mémoire qu’exige le modèle.</p><p>L’équivalent CO₂ se déduit ensuite de cette consommation électrique, en la multipliant par le facteur d’émission du mix électrique du pays où tourne le modèle.</p><p>Pour les modèles propriétaires, dont la taille n’est pas publiée, EcoLogits raisonne sur une fourchette : les chiffres affichés sont alors des estimations, signalées comme telles.</p><p>Il est important de noter que les méthodes d’évaluation de l’impact environnemental de l’IA sont encore en construction.</p>"
         },
         "2": {
           "title": "Que veut dire la classe énergétique d’un modèle ?",
@@ -187,7 +221,7 @@
         },
         "3": {
           "title": "Combien de cartes graphiques faut-il pour faire tourner un modèle ?",
-          "desc": "<p>compar:IA affiche, pour chaque modèle, le matériel qu’il faudrait pour le faire tourner : un smartphone, un ordinateur portable, une station de travail avec une carte graphique, ou un serveur avec plusieurs cartes.</p><p>L’estimation part de la mémoire dont le modèle a besoin pour charger ses paramètres, puis la divise par 80 Go, la mémoire d’une carte NVIDIA H100, la référence des centres de données. Un modèle qui demande 320 Go tient ainsi sur quatre cartes.</p><p>C’est un ordre de grandeur, pas une configuration de production : le calcul ne compte ni la mémoire prise par le contexte, ni les copies du modèle déployées pour absorber le trafic. Il donne surtout une idée concrète de ce que « grand modèle » veut dire, et de ce qui reste utilisable sur une machine ordinaire.</p>"
+          "desc": "<p>Amphitheatre affiche, pour chaque modèle, le matériel qu’il faudrait pour le faire tourner : un smartphone, un ordinateur portable, une station de travail avec une carte graphique, ou un serveur avec plusieurs cartes.</p><p>L’estimation part de la mémoire dont le modèle a besoin pour charger ses paramètres, puis la divise par 80 Go, la mémoire d’une carte NVIDIA H100, la référence des centres de données. Un modèle qui demande 320 Go tient ainsi sur quatre cartes.</p><p>C’est un ordre de grandeur, pas une configuration de production : le calcul ne compte ni la mémoire prise par le contexte, ni les copies du modèle déployées pour absorber le trafic. Il donne surtout une idée concrète de ce que « grand modèle » veut dire, et de ce qui reste utilisable sur une machine ordinaire.</p>"
         },
         "4": {
           "title": "Les indicateurs écologiques tiennent-ils compte du mix énergétique des différents pays ?",
@@ -203,8 +237,8 @@
     "i18n": {
       "questions": {
         "1": {
-          "desc": "<p>Oui, l'internationalisation de compar:IA est en cours. Nous commençons par un élargissement à trois pays pilotes : la Lituanie, la Suède et le Danemark. Cette première phase permet de tester l’approche et d'adapter l’interface à différents contextes linguistiques et culturels européens. À terme, le cercle pourra s'étendre à davantage de langues européennes selon les retours d'expérience de ces pays pilotes. L'objectif est de construire progressivement un véritable commun numérique européen pour l'évaluation humaine des IA conversationelles, avec une gouvernance collaborative qui reste encore à définir entre les différents pays participants.</p>",
-          "title": "compar:IA s’est d’abord concentré sur le français : y a-t-il des plans pour d'autres langues européennes ?"
+          "desc": "<p>Oui, l'internationalisation d’Amphitheatre est en cours. Nous commençons par un élargissement à trois pays pilotes : la Lituanie, la Suède et le Danemark. Cette première phase permet de tester l’approche et d'adapter l’interface à différents contextes linguistiques et culturels européens. À terme, le cercle pourra s'étendre à davantage de langues européennes selon les retours d'expérience de ces pays pilotes. L'objectif est de construire progressivement un véritable commun numérique européen pour l'évaluation humaine des IA conversationelles, avec une gouvernance collaborative qui reste encore à définir entre les différents pays participants.</p>",
+          "title": "Amphitheatre s’est d’abord concentré sur le français : y a-t-il des plans pour d'autres langues européennes ?"
         },
         "2": {
           "desc": "<p>Le développement d’un plateforme européenne de comparaison des modèles d’IA conversationnelle offre plusieurs avantages concrets. Elle permet de collecter des données de préférence reflétant les besoins réels des utilisateurs européens, améliorant ainsi la pertinence des modèles pour ce public. Elle garantit ainsi une meilleure représentation des langues et cultures européennes, souvent sous-représentées dans les évaluations globales dominées par l'anglais. Elle assure aussi une conformité avec les réglementations européennes (RGPD, AI Act) et intègre des critères d'évaluation alignés sur les priorités européennes comme la durabilité environnementale et la transparence algorithmique. Enfin, elle favorise l'émergence d'un écosystème d'IA européen compétitif et autonome.</p>",
@@ -217,7 +251,7 @@
       "questions": {
         "1": {
           "desc": "<p>Le classement repose sur les votes des utilisateurs, et sur rien d’autre. À chaque duel, deux modèles répondent à l’aveugle et vous désignez celui que vous préférez.</p><p>Ces duels alimentent un modèle statistique de <strong>Bradley-Terry</strong>, qui attribue à chaque modèle le niveau expliquant au mieux l’ensemble des duels observés, exprimé sous forme de score Elo comme aux échecs. Chaque score est assorti d’un <strong>intervalle de confiance</strong> : un modèle peu affronté a un rang bien plus incertain qu’un modèle jugé des milliers de fois.</p><p>Le classement s’affiche par défaut avec le <strong>contrôle de style</strong>, qui neutralise l’effet des habitudes de présentation, longueur de la réponse ou mise en forme, pour ne comparer que le fond. Vous pouvez désactiver ce contrôle et voir le classement brut.</p><p>Il mesure une préférence humaine sur des usages réels, en langue européenne. Ce n’est pas un test de connaissances : un modèle en tête ici peut être devancé sur un examen technique.</p>",
-          "title": "Comment le classement compar:IA est-il calculé ?"
+          "title": "Comment le classement Amphitheatre est-il calculé ?"
         },
         "2": {
           "desc": "<p>Nous choisissons les modèles en fonction de leur popularité, de leur diversité et de la pertinence pour les utilisateurs. Nous veillons particulièrement à rendre accessibles des modèles dits <em>open weights</em> (semi-ouverts) et de taille différentes.</p>",
@@ -254,11 +288,11 @@
           "title": "Puis-je faire confiance aux réponses ?"
         },
         "3": {
-          "desc": "<p><strong>Avec la recherche web activée, oui.</strong> Les modèles reçoivent alors des extraits de pages avec leurs adresses, et peuvent renvoyer vers elles. Les sources consultées s’affichent aussi sous votre message, pour que vous puissiez les vérifier vous-même.</p><p><strong>Sans la recherche web, non.</strong> Un modèle de langage seul est <strong>incapable de citer les sources</strong> qui ont servi à produire sa réponse. Il prédit le mot suivant le plus probable à partir de la distribution statistique de ses données d’entraînement. Il peut synthétiser des informations venues de milliers de textes, mais il ne garde aucune trace de leur origine. S’il vous donne malgré tout une référence, elle peut être inventée.</p><p>C’est le principe de la <strong>Génération Augmentée par Récupération (RAG)</strong>, dont la recherche web de compar:IA est une forme : donner au modèle des documents extérieurs au moment de répondre, pour qu’il s’appuie dessus et puisse les citer.</p>",
+          "desc": "<p><strong>Avec la recherche web activée, oui.</strong> Les modèles reçoivent alors des extraits de pages avec leurs adresses, et peuvent renvoyer vers elles. Les sources consultées s’affichent aussi sous votre message, pour que vous puissiez les vérifier vous-même.</p><p><strong>Sans la recherche web, non.</strong> Un modèle de langage seul est <strong>incapable de citer les sources</strong> qui ont servi à produire sa réponse. Il prédit le mot suivant le plus probable à partir de la distribution statistique de ses données d’entraînement. Il peut synthétiser des informations venues de milliers de textes, mais il ne garde aucune trace de leur origine. S’il vous donne malgré tout une référence, elle peut être inventée.</p><p>C’est le principe de la <strong>Génération Augmentée par Récupération (RAG)</strong>, dont la recherche web d’Amphitheatre est une forme : donner au modèle des documents extérieurs au moment de répondre, pour qu’il s’appuie dessus et puisse les citer.</p>",
           "title": "Les modèles peuvent-ils citer leurs sources ?"
         },
         "4": {
-          "desc": "<p>Vous avez posé la question suivante “explique-moi la motion de censure à l'œuvre actuellement en France à l'Assemblée nationale et cite-moi tes sources” et avez été déçu·e des réponses ? C’est normal…</p><p><strong>Les modèles d'IA conversationnels “bruts” ne peuvent pas répondre aux questions sur l'actualité la plus récente.</strong> Ils sont entraînés sur des ensembles de données statiques et ne peuvent pas interagir avec le web ou ouvrir des liens. Ils n'ont pas la capacité de se mettre à jour en temps réel avec les événements qui se déroulent dans le monde. Les informations auxquelles le modèle a accès sont limitées à la date de son dernier entraînement.</p><p>Par conséquent, si vous posez une question sur un fait d’actualité récent, le modèle s'appuiera sur des informations potentiellement obsolètes, risquant de générer des réponses inexactes.</p><p>Dans le cas de Perplexity, Copilot ou ChatGPT, les modèles d’IA conversationnelle dits “bruts” sont associés à d’autres briques technologiques qui permettent de se connecter à internet pour accéder à des informations en temps réel. On parle alors “d’agents conversationnels”.</p><p>Sur compar:IA, activez la recherche web avant d’envoyer votre question : les modèles reçoivent alors des extraits de pages récentes et peuvent répondre sur l’actualité. Sans cette option, ils restent limités à leurs données d’entraînement.</p>",
+          "desc": "<p>Vous avez posé la question suivante “explique-moi la motion de censure à l'œuvre actuellement en France à l'Assemblée nationale et cite-moi tes sources” et avez été déçu·e des réponses ? C’est normal…</p><p><strong>Les modèles d'IA conversationnels “bruts” ne peuvent pas répondre aux questions sur l'actualité la plus récente.</strong> Ils sont entraînés sur des ensembles de données statiques et ne peuvent pas interagir avec le web ou ouvrir des liens. Ils n'ont pas la capacité de se mettre à jour en temps réel avec les événements qui se déroulent dans le monde. Les informations auxquelles le modèle a accès sont limitées à la date de son dernier entraînement.</p><p>Par conséquent, si vous posez une question sur un fait d’actualité récent, le modèle s'appuiera sur des informations potentiellement obsolètes, risquant de générer des réponses inexactes.</p><p>Dans le cas de Perplexity, Copilot ou ChatGPT, les modèles d’IA conversationnelle dits “bruts” sont associés à d’autres briques technologiques qui permettent de se connecter à internet pour accéder à des informations en temps réel. On parle alors “d’agents conversationnels”.</p><p>Sur Amphitheatre, activez la recherche web avant d’envoyer votre question : les modèles reçoivent alors des extraits de pages récentes et peuvent répondre sur l’actualité. Sans cette option, ils restent limités à leurs données d’entraînement.</p>",
           "title": "Si je pose une question sur l’actualité la plus récente, le modèle peut-il répondre ?"
         },
         "5": {
@@ -275,15 +309,17 @@
         }
       },
       "title": "Usage"
-    }
+    },
+    "desc": "Le fonctionnement de l’arène, les modèles, les données, l’environnement et les langues."
   },
   "footer": {
-    "backHome": "Retour à l'accueil du site - compar:IA",
+    "backHome": "Retour à l'accueil du site - Amphitheatre",
     "dpg": "Le service est reconnu comme un bien public numérique par l’Alliance Digital Public Goods",
     "helpUs": "Aidez-nous à améliorer ce service !",
     "license": {
       "linkTitle": "Licence etalab - nouvelle fenêtre",
-      "mention": "Sauf mention explicite de propriété intellectuelle détenue par des tiers, les contenus de ce site sont proposés sous <a {linkProps}>licence etalab-2.0</a>"
+      "mention": "Sauf mention explicite de propriété intellectuelle détenue par des tiers, les contenus de ce site sont proposés sous <a {linkProps}>licence etalab-2.0</a>",
+      "short": "Licence Etalab 2.0"
     },
     "links": {
       "accessibility": "Accessibilité : non conforme",
@@ -304,15 +340,42 @@
       },
       "title": "Paramètres d'affichage"
     },
-    "writeUs": "Si vous rencontrez un problème ou si vous avez un commentaire sur le comparateur, n'hésitez pas à nous écrire <a {formLinkProps}>via ce formulaire</a>, nous lisons tous vos messages.<br />Merci !"
+    "writeUs": "Si vous rencontrez un problème ou si vous avez un commentaire sur le comparateur, n'hésitez pas à nous écrire <a {formLinkProps}>via ce formulaire</a>, nous lisons tous vos messages.<br />Merci !",
+    "columns": {
+      "platform": "Plateforme",
+      "legal": "Mentions",
+      "resources": "Ressources"
+    },
+    "impact": "Matrice d’impact",
+    "helpText": "Si vous rencontrez un problème ou avez un retour sur l’arène, écrivez-nous via <a {formLinkProps}>ce formulaire</a> : nous lisons chaque message. Merci !",
+    "nav": {
+      "home": "Accueil",
+      "about": "À propos",
+      "datasets": "Jeux de données",
+      "news": "Actualités et ressources",
+      "sitemap": "Plan du site",
+      "faq": "FAQ",
+      "leaderboard": "Classement"
+    },
+    "altedic": "Porté par l’Alliance pour les technologies des langues (ALT-EDIC)"
   },
   "header": {
-    "homeTitle": "Accueil - compar:IA",
+    "homeTitle": "Accueil - Amphitheatre",
     "logoAlt": "République Française",
     "menu": "Menu",
     "startDiscussion": "Commencer à discuter",
     "subtitle": "Le comparateur d’IA conversationnelles",
-    "title": "compar:IA"
+    "title": "Amphitheatre",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "nav": {
+      "home": "Accueil",
+      "about": "À propos",
+      "datasets": "Jeu de données",
+      "news": "Actualités et ressources",
+      "leaderboard": "Classement"
+    },
+    "datasetRows": "{count} lignes dans le jeu de données Amphitheatre sur Hugging Face"
   },
   "home": {
     "europe": {
@@ -327,7 +390,7 @@
       "title": "Le comparateur <span {props}>devient européen !</span>"
     },
     "faq": {
-      "discover": "Découvrir les autres questions",
+      "discover": "Voir toutes les questions",
       "title": "Vos questions les plus courantes"
     },
     "intro": {
@@ -356,9 +419,17 @@
       }
     },
     "newsletter": {
-      "desc": "Retrouvez les dernières actualités du projet : partenariats, intégration de nouveaux modèles, publications de jeux de données et nouvelles fonctionnalités !",
-      "iframeTitle": "Infolettre compar:IA",
-      "title": "Abonnez-vous à notre lettre d'information"
+      "desc": "Suivez les dernières actualités du projet : partenariats, intégration de nouveaux modèles d’IA, publications de jeux de données et nouvelles fonctionnalités !",
+      "iframeTitle": "Infolettre Amphitheatre",
+      "title": "Abonnez-vous à notre lettre d’information",
+      "email": "E-mail",
+      "placeholder": "Votre adresse e-mail",
+      "consent": "J’accepte de recevoir la lettre d’information d’Amphitheatre par e-mail.",
+      "submit": "S’abonner",
+      "privacy": "Nous utilisons Brevo pour envoyer la lettre d’information : votre adresse e-mail est transmise à Brevo selon sa <a {linkProps}>politique de confidentialité</a>. Vous pouvez vous désabonner à tout moment depuis chaque lettre.",
+      "success": "C’est fait ! Vous allez bientôt recevoir notre e-mail de bienvenue.",
+      "error": "Votre inscription n’a pas pu être enregistrée. Merci de réessayer.",
+      "invalid": "Saisissez une adresse e-mail valide et cochez la case pour vous abonner."
     },
     "origin": {
       "team": {
@@ -377,10 +448,25 @@
         "desc": "Consultez au même endroit toutes les caractéristiques et conditions d’utilisation des modèles",
         "title": "Explorer les modèles"
       },
-      "title": "Les usages spécifiques de compar:IA",
+      "title": "Les usages spécifiques d’Amphitheatre",
       "use": {
-        "desc": "Développeurs, chercheurs, éditeurs de modèles… accédez aux jeux de données compar:IA pour améliorer les modèles",
+        "desc": "Développeurs, chercheurs, éditeurs de modèles… accédez aux jeux de données Amphitheatre pour améliorer les modèles",
         "title": "Exploiter les données"
+      },
+      "audiences": {
+        "researchers": "Chercheurs et développeurs",
+        "providers": "Éditeurs de modèles d’IA",
+        "educators": "Enseignants et médiateurs"
+      },
+      "card": {
+        "links": {
+          "datasets": "Jeux de données",
+          "specs": "Fiches modèles",
+          "education": "Éducation"
+        },
+        "use": "Accédez aux jeux de données d’Amphitheatre pour améliorer les modèles dans les langues peu dotées",
+        "educate": "Utilisez l’arène comme outil pédagogique pour parler d’IA avec votre public",
+        "explore": "Retrouvez toutes les caractéristiques des modèles et leurs conditions d’utilisation au même endroit"
       }
     },
     "use": {
@@ -389,7 +475,7 @@
         "desc": "Discutez et développez votre esprit critique en donnant votre préférence",
         "title": "Comparer les réponses de différents modèles d’IA"
       },
-      "desc": "compar:IA est un outil gratuit qui permet de sensibiliser les citoyens à l’IA générative et à ses enjeux.",
+      "desc": "Amphitheatre est un outil gratuit qui permet de sensibiliser les citoyens à l’IA générative et à ses enjeux.",
       "measure": {
         "alt": "Mesurer",
         "desc": "Découvrez l’impact environnemental de vos discussions avec chaque modèle",
@@ -400,7 +486,7 @@
         "desc": "Testez différents modèles, propriétaires ou non, de petites et grandes tailles...",
         "title": "Tester au même endroit les dernières IA de l’écosystème"
       },
-      "title": "À quoi sert compar:IA ?"
+      "title": "À quoi sert Amphitheatre ?"
     },
     "vote": {
       "datasetAccess": "Accéder aux jeux de données",
@@ -419,7 +505,55 @@
           "title": "Vos préférences"
         }
       },
-      "title": "Pourquoi votre vote est important ?"
+      "title": "Pourquoi votre vote est important ?",
+      "intro": "Votre question et votre préférence enrichissent les jeux de données d’Amphitheatre, qui servent à affiner les futurs modèles d’IA pour les langues européennes.",
+      "flow": "Votre question et votre préférence",
+      "cards": {
+        "datasets": {
+          "title": "Jeux de données par langue",
+          "desc": "La majorité des questions et des votes sont réunis dans des jeux de données ouverts"
+        },
+        "evals": {
+          "title": "Évaluations",
+          "desc": "Certaines questions sont réutilisées pour créer des évaluations de LLM dans les langues de l’UE"
+        },
+        "leaderboard": {
+          "title": "Classement",
+          "desc": "Votre préférence a un impact sur le classement de l’arène."
+        }
+      }
+    },
+    "hero": {
+      "title": "Discutez, <span {props}>comparez</span> et votez",
+      "desc": "Une plateforme ouverte pour explorer, comparer et évaluer des modèles d’IA à l’aveugle.",
+      "placeholder": "Écrivez votre première question ici",
+      "label": "Votre première question",
+      "submit": "Lancer la discussion"
+    },
+    "models": {
+      "title": "Testez <strong>les derniers modèles d’IA</strong>, au même endroit."
+    },
+    "tags": {
+      "usage": "Usages",
+      "evaluation": "Évaluation",
+      "useCases": "Cas d’usage",
+      "faq": "Bon à savoir"
+    },
+    "illus": {
+      "modelA": "Modèle A",
+      "modelB": "Modèle B",
+      "energy": "Consommation d’énergie",
+      "tokens": "Texte généré",
+      "score": "Score énergétique",
+      "openWeight": "Semi-ouvert",
+      "proprietary": "Propriétaire",
+      "size": "Taille",
+      "est": "est."
+    },
+    "who": {
+      "title": "Qui sommes-nous ?",
+      "origin": "L’arène a d’abord été développée au sein du ministère de la Culture par une équipe pluridisciplinaire d’experts en IA, de développeurs, de chargés de déploiement et de designers, avec l’ambition de rendre les IA conversationnelles plus transparentes et accessibles à toutes et tous.",
+      "operator": "Le projet est désormais porté par l’<strong>Alliance for Language Technologies (ALT-EDIC)</strong>, une initiative européenne qui fait progresser les technologies du langage dans toutes les langues de l’UE. Forte de ses origines françaises, ALT-EDIC accompagne le développement de l’arène et son déploiement en Europe, en favorisant la coopération entre pays et en contribuant à un écosystème européen de l’IA plus ouvert, plus divers et plus transparent."
     }
   },
   "news": {
@@ -498,7 +632,7 @@
     "subKinds": {
       "analyze": "Analyse",
       "blog": "Billet de blog",
-      "comparia": "Organisé par compar:IA",
+      "comparia": "Organisé par Amphitheatre",
       "event": "Participation évènement",
       "kit": "Kit de communication",
       "panel": "Table ronde",
@@ -549,7 +683,7 @@
               "job": "Chef de produit - ex chargé de déploiement"
             }
           },
-          "title": "L’équipe compar:IA - France"
+          "title": "L’équipe Amphitheatre - France"
         }
       },
       "title": "Les partenaires"
@@ -581,7 +715,7 @@
         "desc": "Le comparateur sera mis à disposition de leurs citoyens dans leurs langues nationales. L’objectif est de créer des jeux de données de préférence afin d’améliorer les futurs modèles d’IA dans ces langues européennes.",
         "title": "Le comparateur <span {props}>devient européen</span> !"
       },
-      "screenshotAlt": "Capture d'écran de l'arène compar:ia, avec la question initiale, les deux réponses des modèles et les boutons de vote.",
+      "screenshotAlt": "Capture d'écran de l'arène Amphitheatre, avec la question initiale, les deux réponses des modèles et les boutons de vote.",
       "tabLabel": "Le comparateur",
       "title": "Le comparateur permet de créer des <span {props}>jeux de données</span> de préférence centrés sur des <span {props}>usages réels</span> exprimés dans les <span {props}>langues européennes</span>."
     },
@@ -777,12 +911,12 @@
     "title": "Tout savoir sur le comparateur"
   },
   "seo": {
-    "desc": "compar:IA est un outil permettant de comparer à l’aveugle différents modèles d'IA conversationnelle pour sensibiliser aux enjeux de l'IA générative (biais, impact environmental) et constituer des jeux de données de préférence en français.",
-    "title": "compar:IA, le comparateur d'IA conversationnelles",
+    "desc": "Amphitheatre est un outil permettant de comparer à l’aveugle différents modèles d'IA conversationnelle pour sensibiliser aux enjeux de l'IA générative (biais, impact environmental) et constituer des jeux de données de préférence en français.",
+    "title": "Amphitheatre, le comparateur d'IA conversationnelles",
     "titles": {
       "accessibilite": "Déclaration d’accessibilité",
       "arene": "Discussion",
-      "bnf": "Journée compar:IA à la BnF",
+      "bnf": "Journée Amphitheatre à la BnF",
       "community": "Communauté",
       "comparator": "Le comparateur",
       "datasets": "Jeux de données",
@@ -806,11 +940,90 @@
     }
   },
   "sitemap": {
-    "desc": "Toutes les pages du site compar:IA.",
+    "desc": "Toutes les pages du site Amphitheatre.",
     "title": "Plan du site"
   },
   "words": {
     "close": "Fermer",
     "tooltip": "Infobulle"
+  },
+  "components": {
+    "theme": {
+      "legend": "Choisissez un thème pour personnaliser l’apparence du site.",
+      "options": {
+        "dark": "Thème sombre",
+        "light": "Thème clair",
+        "system": "Thème système",
+        "systemSub": "Utilise les paramètres système"
+      },
+      "title": "Paramètres d'affichage"
+    }
+  },
+  "closeModal": "Fermer la fenêtre modale",
+  "about": {
+    "title": "À propos d’Amphitheatre",
+    "intro": "Amphitheatre est une arène de chatbots : chacun compare les réponses de deux modèles d’IA anonymes dans sa langue, et les votes deviennent des jeux de données ouverts.",
+    "tags": {
+      "altedic": "Qui porte le projet",
+      "partners": "Partenaires",
+      "origins": "Origines",
+      "challenges": "Les enjeux",
+      "deploy": "Votre langue"
+    },
+    "altedic": {
+      "title": "Porté par ALT-EDIC"
+    },
+    "partners": {
+      "title": "Un partenaire par langue",
+      "desc": "Chaque arène est portée par un partenaire public de son pays, qui connaît la langue et ceux qui la parlent.",
+      "language": "Langue",
+      "open": "Ouvrir l’arène",
+      "france": {
+        "title": "Partenaires de l’arène française"
+      }
+    },
+    "origins": {
+      "title": "Né en France sous le nom compar:IA",
+      "desc": "L’arène est née en 2024 au ministère de la Culture, avec la Direction interministérielle du numérique (DINUM), sous le nom compar:IA.",
+      "timeline": "Dates clés"
+    },
+    "challenges": {
+      "title": "Pourquoi c’est important"
+    },
+    "deploy": {
+      "title": "Déployer l’arène dans votre langue",
+      "desc": "Le code est ouvert et la méthode a fait ses preuves. Parlez-nous de votre projet et nous préparerons le lancement ensemble.",
+      "country": {
+        "title": "Ce qu’apporte votre pays",
+        "items": {
+          "1": "Un organisme public pour porter l’arène et la faire connaître",
+          "2": "La connaissance de la langue et de sa culture",
+          "3": "Des liens avec les écoles, les chercheurs et les acteurs locaux de l’IA",
+          "4": "La traduction et la relecture de l’interface"
+        }
+      },
+      "altedic": {
+        "title": "Ce qu’apporte ALT-EDIC",
+        "items": {
+          "1": "La plateforme open source, prête à traduire",
+          "2": "Les modèles, et la mesure de leur consommation d’énergie",
+          "3": "La publication des jeux de données sur Hugging Face",
+          "4": "Les méthodes et les kits de l’équipe française"
+        }
+      },
+      "form": {
+        "title": "Parlez-nous de votre projet",
+        "name": "Nom",
+        "org": "Organisation",
+        "country": "Pays",
+        "language": "Langue",
+        "email": "E-mail",
+        "message": "Message",
+        "submit": "Envoyer",
+        "note": "L’envoi ouvre votre messagerie avec le message prêt à partir.",
+        "subject": "Déployer l’arène en {language}"
+      },
+      "github": "Voir le code source sur GitHub"
+    }
   }
 }

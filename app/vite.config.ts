@@ -17,7 +17,8 @@ export default defineConfig({
       adapter: adapter({ precompress: true }),
       alias: {
         $css: './src/css',
-        $components: './src/lib/components'
+        $components: './src/lib/components',
+        $ads: './src/amphi-ds'
       }
     }),
     paraglideVitePlugin({
