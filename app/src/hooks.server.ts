@@ -17,6 +17,8 @@ const handleLanguageRouting: Handle = ({ event, resolve }) => {
   // `/` and the prefix itself send the visitor to the page of their language:
   // the language chosen with the selector, then the browser language, then French.
   // The query string is kept so a cohort parameter such as Pix's survives.
+  // The target is assembled by hand: Paraglide's `localizeUrl` would drop the
+  // trailing slash of the home address, which the home route keeps (`always`).
   if (pathname === '/' || pathname === LANG_PREFIX || pathname === `${LANG_PREFIX}/`) {
     const locale = extractLocaleFromRequest(event.request)
     return redirect(302, `${LANG_PREFIX}/${locale}/${search}`)
