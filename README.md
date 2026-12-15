@@ -39,6 +39,24 @@ yarn run check   # `yarn check` runs yarn's own command, not this script
 yarn build
 ```
 
+## Deploying
+
+A push to the `prod` branch builds the image and the Helm chart and pushes both
+to the registry of the Amphitheatre platform (`.github/workflows/amphi-deploy.yml`).
+The chart is versioned `0.1.<run>-prod` and the image is tagged with the app
+version of that chart. The platform follows the newest chart of the `prod`
+channel, so a push is a deployment. Promote by merging `main` into `prod`.
+
+The workflow needs two repository secrets, the registry endpoint and its push
+key, both outputs of the base Terraform root of the platform repository:
+
+```sh
+gh secret set SCW_REGISTRY_ENDPOINT -R betagouv/ComparIA-landing \
+  --body "$(terraform -chdir=terraform/base output -raw registry_endpoint)"
+gh secret set SCW_REGISTRY_SECRET_KEY -R betagouv/ComparIA-landing \
+  --body "$(terraform -chdir=terraform/base output -raw registry_push_secret_key)"
+```
+
 ## Utilities
 
 ```sh
