@@ -3,6 +3,10 @@ import { getLocale } from '$lib/i18n/runtime'
 import { fail } from '@sveltejs/kit'
 import type { Actions } from './$types'
 
+// The home page is the one address Paraglide localizes with a trailing slash
+// (`/lang/fr/`), so keep it: without this SvelteKit would 308 it to `/lang/fr`.
+export const trailingSlash = 'always'
+
 // Brevo (ex-Sendinblue) subscription form for the Amphitheatre newsletter
 const BREVO_FORM_URL =
   env.BREVO_FORM_URL ||

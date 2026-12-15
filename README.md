@@ -8,6 +8,15 @@
   <img src="https://github.com/simonaszilinskas/fourre-tout/blob/main/Frame%2014254.png?raw=true" alt="Supported by DINUM, Ministry of Culture, ALT-EDIC, Denmark, and recognised as a Digital Public Good" />
 </p>
 
+## Routing
+
+The landing answers the bare domain: `/` sends the visitor to the page of their
+language (`/lang/fr/`, `/lang/en/`, `/lang/da/`), chosen by the language cookie,
+then the browser language, then French. Every language lives under the reserved
+`/lang/<locale>/` prefix, so no landing address collides with the Instance paths
+of the Amphitheatre platform (`/fr`, `/da`, ...). The old `/fr/...`, `/en/...`
+and `/da/...` addresses redirect to the prefix.
+
 ## Developing
 
 ```sh

@@ -1,14 +1,22 @@
 <script lang="ts">
   import { Footer, Header } from '$components'
   import { Icon } from '$ads'
+  import { page } from '$app/state'
   import { m } from '$lib/i18n/messages'
-  import { getLocale } from '$lib/i18n/runtime'
+  import { deLocalizeUrl, getLocale } from '$lib/i18n/runtime'
+  import { ALL_LOCALES, LANG_PREFIX } from '$lib/main'
   import 'uno.css'
   import '../css/app.css'
 
   let { children } = $props()
 
   const isFr = $derived(getLocale() === 'fr')
+
+  // Every page declares the address of each of its languages, so search engines
+  // index them on their own. The default is `/`, which sends the visitor to their
+  // language. The current path keeps its page part, minus the language prefix.
+  const pagePath = $derived(deLocalizeUrl(page.url).pathname)
+  const origin = $derived(page.url.origin)
 
   type TallyWindow = Window & {
     Tally?: { openPopup: (id: string, options: Record<string, unknown>) => void }
@@ -35,6 +43,17 @@
     ;(window as TallyWindow).Tally?.openPopup('1AVpXL', { hideTitle: true, autoClose: 5000 })
   }
 </script>
+
+<svelte:head>
+  {#each ALL_LOCALES as locale (locale.code)}
+    <link
+      rel="alternate"
+      hreflang={locale.code}
+      href={`${origin}${LANG_PREFIX}/${locale.code}${pagePath}`}
+    />
+  {/each}
+  <link rel="alternate" hreflang="x-default" href={`${origin}/`} />
+</svelte:head>
 
 <nav aria-label={m['a11y.skiplinks.label']()} class="sr-only focus-within:not-sr-only">
   <ul class="gap-4 p-2 bg-grey-100 flex">
