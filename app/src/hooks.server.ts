@@ -3,11 +3,35 @@ import { paraglideMiddleware } from '$lib/i18n/server'
 import { extractLocaleFromRequest, isLocale } from '$lib/i18n/runtime'
 import { LANG_PREFIX } from '$lib/main'
 import { dev } from '$app/environment'
-import { redirect, type Handle } from '@sveltejs/kit'
+import type { Handle } from '@sveltejs/kit'
 import { sequence } from '@sveltejs/kit/hooks'
 
 const MATOMO_ID = env.MATOMO_ID || ''
 const MATOMO_URL = env.MATOMO_URL || ''
+
+// Until the launch the landing is not indexed: `NOINDEX` adds `X-Robots-Tag: noindex`
+// to every response of the server and makes `robots.txt` disallow everything. Any value
+// but an empty one, `false` or `0` turns it on. It is a runtime setting, so lifting it
+// is a change of the release values, no rebuild. `robots.txt` is answered here and
+// not from `static/`, whose files the server sends before the hooks run.
+const noindex = () => !['', 'false', '0'].includes(env.NOINDEX?.trim().toLowerCase() ?? '')
+
+const handleIndexing: Handle = async ({ event, resolve }) => {
+  const hidden = noindex()
+  const response =
+    new URL(event.request.url).pathname === '/robots.txt'
+      ? new Response(`User-agent: *\nDisallow:${hidden ? ' /' : ''}\n`, {
+          headers: { 'content-type': 'text/plain; charset=utf-8' }
+        })
+      : await resolve(event)
+  if (hidden) response.headers.set('x-robots-tag', 'noindex')
+  return response
+}
+
+// A redirect answered by the hook itself rather than thrown, so the hooks before it
+// (the indexing one) see the response.
+const redirectTo = (status: 301 | 302, location: string) =>
+  new Response(null, { status, headers: { location } })
 
 // The landing answers the bare domain and serves every language under one
 // reserved prefix. Two families of addresses are answered here, before the router.
@@ -21,7 +45,7 @@ const handleLanguageRouting: Handle = ({ event, resolve }) => {
   // trailing slash of the home address, which the home route keeps (`always`).
   if (pathname === '/' || pathname === LANG_PREFIX || pathname === `${LANG_PREFIX}/`) {
     const locale = extractLocaleFromRequest(event.request)
-    return redirect(302, `${LANG_PREFIX}/${locale}/${search}`)
+    return redirectTo(302, `${LANG_PREFIX}/${locale}/${search}`)
   }
 
   // The languages used to be served at `/fr/...`, `/en/...` and `/da/...`, which
@@ -29,7 +53,7 @@ const handleLanguageRouting: Handle = ({ event, resolve }) => {
   const legacy = pathname.split('/')[1]
   if (isLocale(legacy)) {
     const rest = pathname.slice(legacy.length + 1)
-    return redirect(301, `${LANG_PREFIX}/${legacy}${rest || '/'}${search}`)
+    return redirectTo(301, `${LANG_PREFIX}/${legacy}${rest || '/'}${search}`)
   }
 
   return resolve(event)
@@ -82,4 +106,9 @@ const handleCompression: Handle = async ({ event, resolve }) => {
   })
 }
 
-export const handle: Handle = sequence(handleLanguageRouting, handleCompression, handleParaglide)
+export const handle: Handle = sequence(
+  handleIndexing,
+  handleLanguageRouting,
+  handleCompression,
+  handleParaglide
+)

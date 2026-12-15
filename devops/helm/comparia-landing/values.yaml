@@ -42,6 +42,9 @@ config:
   ## -- Left empty, the Matomo tracker is left out of the page.
   matomoUrl: ""
   matomoId: ""
+  ## -- Until the launch: the landing answers `X-Robots-Tag: noindex` and a robots.txt
+  ## that disallows everything. Lifting it is a change of values, no rebuild.
+  noindex: false
   ## -- Shown in the app footer. Left empty, no commit is displayed.
   gitCommit: ""
 

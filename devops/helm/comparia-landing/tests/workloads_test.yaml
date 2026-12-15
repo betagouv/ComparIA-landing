@@ -78,6 +78,37 @@ tests:
             name: PUBLIC_GIT_COMMIT
             value: abc1234
 
+  - it: leaves NOINDEX unset by default
+    template: deployment.yaml
+    asserts:
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: NOINDEX
+          any: true
+
+  - it: leaves NOINDEX unset when config.noindex is the string "false"
+    template: deployment.yaml
+    set:
+      config.noindex: "false"
+    asserts:
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: NOINDEX
+          any: true
+
+  - it: sets NOINDEX when config.noindex is on
+    template: deployment.yaml
+    set:
+      config.noindex: true
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: NOINDEX
+            value: "true"
+
   - it: uses distinct chart and app image tags
     template: deployment.yaml
     set:

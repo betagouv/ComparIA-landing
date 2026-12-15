@@ -33,6 +33,7 @@ Amphitheatre platform, where the arena is the `fr` Instance.
 | `config.arenaUrl`          | `/fr`                              | `PUBLIC_ARENA_URL` — the `fr` Instance path, a relative path if both apps share an origin, or a full URL otherwise |
 | `config.matomoUrl`         | `""`                                 | `MATOMO_URL`. Left empty (with `matomoId`), the tracker is left out of the page |
 | `config.matomoId`          | `""`                                 | `MATOMO_ID`                                            |
+| `config.noindex`           | `false`                              | `NOINDEX`. Until the launch: `X-Robots-Tag: noindex` on every page and a `robots.txt` that disallows everything |
 | `config.gitCommit`         | `""`                                 | `PUBLIC_GIT_COMMIT`, shown in the app footer            |
 | `extraEnv`                 | `[]`                                 | Extra env vars, for anything not covered by `config.*` above, same shape as a container's `env:` list |
 | `ingress.enabled`          | `false`                              | Create an Ingress routing "/" on `ingress.host` to this release |
