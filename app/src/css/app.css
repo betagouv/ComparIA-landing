@@ -1,120 +1,13 @@
-@import '@gouvfr/dsfr/dist/dsfr.min.css';
-@import '@gouvfr/dsfr/dist/utility/icons/icons.css';
-
-:root {
-  /* Accessibility override (WCAG AA): replace DSFR violet #6a6af4 with #6464f3
-     so primary text reaches 4.5:1 against a white surface. */
-  --brand-primary: #6464f3;
-  --brand-primary-hover: #5858d6;
-  --brand-primary-active: #4c4cb9;
-  --brand-primary-contrast: #ffffff;
-  --brand-primary-soft: #e6e6fd;
-  --brand-primary-soft-hover: #dadafc;
-  --brand-primary-soft-active: #cdcdfb;
-  --brand-primary-softest: #f4f4fe;
-  --brand-secondary: #ff9575;
-  --brand-secondary-text: #ab644e;
-
-  --blue-france-main-525: var(--brand-primary);
-  /* FIXME replace dsfr colors instead */
-  --text-inverted-blue-france: var(--brand-primary-contrast);
-  --text-active-blue-france: var(--brand-primary);
-  --text-action-high-blue-france: var(--brand-primary);
-  --background-open-blue-france: var(--brand-primary-soft);
-  --background-open-blue-france-hover: var(--brand-primary-soft-hover);
-  --background-open-blue-france-active: var(--brand-primary-soft-active);
-  --background-active-blue-france: var(--brand-primary);
-  --background-action-low-blue-france: var(--brand-primary-soft);
-
-  /* CUSTOM DSFR LIKE ADDITION */
-  --cg-blue-france-main-525-hover: var(--brand-primary-hover);
-  --cg-blue-france-main-525-active: var(--brand-primary-active);
-  --outline-color: #0a76f6;
-
-  /* CUSTOM */
-  --cg-very-light-grey: #fcfcfd;
-  --cg-light-grey: #f3f5f9;
-  --cg-very-light-blue: #f9fbff;
-  --cg-green: #58b77d;
-  --cg-purple: #a96afe;
-  --cg-orange: var(--brand-secondary);
-  --blue-ecume-925-125: var(--brand-primary-soft);
-  --blue-ecume-975-75: var(--brand-primary-softest);
-
-  /* xs breakpoint */
-  --text-xs: 0.675rem;
-  --text-xs--line-height: calc(1 / 0.75);
-  --text-sm: 0.75rem;
-  --text-sm--line-height: calc(1.25 / 0.875rem);
-}
-
-:root[data-fr-theme='dark'] {
-  --brand-primary: #9898f8;
-  --brand-primary-hover: #a4a4f9;
-  --brand-primary-active: #b1b1fa;
-  --brand-primary-contrast: #000000;
-  --brand-primary-soft: #181828;
-  --brand-primary-soft-hover: #24243c;
-  --brand-primary-soft-active: #31314f;
-  --brand-primary-softest: #0b0b11;
-  --brand-secondary: #ffcc00;
-  --brand-secondary-text: #ffcc00;
-
-  --blue-france-main-525: var(--brand-primary);
-  /* FIXME replace dsfr colors instead */
-  --text-inverted-blue-france: var(--brand-primary-contrast);
-  --text-active-blue-france: var(--brand-primary);
-  --text-action-high-blue-france: var(--brand-primary);
-  --background-open-blue-france: var(--brand-primary-soft);
-  --background-open-blue-france-hover: var(--brand-primary-soft-hover);
-  --background-open-blue-france-active: var(--brand-primary-soft-active);
-  --background-active-blue-france: var(--brand-primary);
-  --background-action-low-blue-france: var(--brand-primary-soft);
-
-  /* CUSTOM DSFR LIKE ADDITION */
-  --cg-blue-france-main-525-hover: var(--brand-primary-hover);
-  --cg-blue-france-main-525-active: var(--brand-primary-active);
-
-  /* CUSTOM */
-  --cg-very-light-grey: #0a0a0b;
-  --cg-light-grey: #1c1e22;
-  --cg-very-light-blue: #0a0a0b;
-  --blue-ecume-925-125: var(--brand-primary-soft);
-  --blue-ecume-975-75: var(--brand-primary-softest);
-}
-
-@media (min-width: 36em) {
-  /* sm */
-}
-
-@media (min-width: 48em) {
-  /* md */
-  :root {
-    --text-xs: 0.75rem;
-    --text-sm: 0.875rem;
-  }
-}
-
-@media (min-width: 62em) {
-  /* lg */
-}
-
-@media (min-width: 78em) {
-  /* xl */
-}
-
-/* The brand violet only reaches 3.88:1 on the skiplinks background, so keep the DSFR blue there */
-.fr-skiplinks .fr-link {
-  color: var(--text-title-blue-france);
-}
+/* Theme, fonts and colours come from the Amphi DS preset (src/amphi-ds/preset). */
 
 html,
 body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  margin: 0 !important;
+  margin: 0;
 }
+
 #app {
   display: flex;
   flex-direction: column;
@@ -125,8 +18,7 @@ body {
   /* Only the content is worth ink: drop navigation, footer and the feedback tab. */
   header,
   footer,
-  .fr-follow,
-  [data-fr-opened] {
+  [data-tally-open] {
     display: none !important;
   }
 
@@ -134,4 +26,53 @@ body {
     content: ' (' attr(href) ')';
     font-size: 0.9em;
   }
+}
+
+/* Skip links move focus to these: no ring on a whole region */
+main[tabindex='-1']:focus,
+footer[tabindex='-1']:focus {
+  outline: none;
+}
+
+/* The base blue is too dark to read as text on dark backgrounds: use the lighter shade there */
+.dark .text-primary {
+  color: var(--color-primary-700);
+}
+
+/* Aleo fallback. Until Aleo loads (seconds on a slow connection), titles use Georgia, which is
+   ~10% wider in bold: the hero title wraps onto an extra line, then jumps back when Aleo lands.
+   These faces scale Georgia to Aleo's width so the lines break in the same places. Ratios are
+   measured widths of the same text, Aleo ÷ Georgia, per weight and style. */
+@font-face {
+  font-family: 'Aleo fallback';
+  src: local('Georgia');
+  font-weight: 100 500;
+  font-style: normal;
+  size-adjust: 102.3%;
+}
+@font-face {
+  font-family: 'Aleo fallback';
+  src: local('Georgia Bold'), local('Georgia-Bold');
+  font-weight: 501 900;
+  font-style: normal;
+  size-adjust: 90.5%;
+}
+@font-face {
+  font-family: 'Aleo fallback';
+  src: local('Georgia Italic'), local('Georgia-Italic');
+  font-weight: 100 500;
+  font-style: italic;
+  size-adjust: 101%;
+}
+@font-face {
+  font-family: 'Aleo fallback';
+  src: local('Georgia Bold Italic'), local('Georgia-BoldItalic');
+  font-weight: 501 900;
+  font-style: italic;
+  size-adjust: 89.4%;
+}
+
+:root:root {
+  --font-serif:
+    'Aleo', 'Aleo fallback', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
 }

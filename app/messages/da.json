@@ -1,0 +1,1030 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "a11y": {
+    "externalLink": "{text} (nyt vindue)",
+    "newWindow": "(nyt vindue)",
+    "skiplinks": {
+      "content": "Gå til indhold",
+      "footer": "Gå til sidefod",
+      "label": "Hurtig adgang"
+    }
+  },
+  "actions": {
+    "contactUs": "Kontakt os",
+    "closeModal": "Luk vinduet",
+    "home": "Forside",
+    "selectLanguage": "Vælg sprog",
+    "backToTop": "Til toppen"
+  },
+  "datasets": {
+    "access": {
+      "catch": "Modeludviklere, forskere og virksomheder – nu er det jeres tur!",
+      "desc": "Platformens spørgsmål og præferencer er primært på fransk, dansk, svensk og litauisk og viser naturlig, virkelig brug – ikke kunstige prompts. Datasættene er frit tilgængelige på <a {linkProps}>data.gouv.fr</a> og Hugging Face.",
+      "repos": {
+        "arena": {
+          "desc": "Samtaler, svar, reaktioner og præferencer samlet i ét datasæt",
+          "title": "/comparia-fr-arena"
+        }
+      },
+      "share": "Vis os, hvordan du bruger dataene",
+      "title": "Få adgang til Amphitheatres datasæt"
+    },
+    "reuse": {
+      "bunka": {
+        "analyze": {
+          "desc": "Analyse af brugernes samtaler, der finder opgaver (at skabe noget, søge information osv.), emner (kunst og kultur, uddannelse osv.), komplekse følelser (nysgerrighed, begejstring osv.) og tone (formel, professionel osv.)",
+          "title": "Se analysen"
+        },
+        "conversations": {
+          "desc": "Interaktiv visualisering af samtaler, hvor hver klynge viser et emne, som brugerne ofte taler om (fx uddannelse, sundhed, miljø eller endda filosofi).",
+          "title": "Udforsk datavisualiseringen"
+        },
+        "desc": "Holdet hos Bunka.ai lavede en stor undersøgelse af samspillet mellem brugere og AI i chatbot-arenaen. De kortlagde de vigtigste emner og opgaver og balancen mellem automatisering og at styrke menneskers egne evner. Analysen bygger på 25.000 virkelige samtaler og giver et sjældent indblik i, hvordan folk faktisk bruger AI.",
+        "method": "Læs mere om metoden"
+      },
+      "desc": "Eksempler på, hvordan Amphitheatres datasæt bliver brugt",
+      "title": "Hvordan bliver dataene brugt?"
+    },
+    "title": "Datasæt",
+    "list": {
+      "title": "Ét datasæt pr. sprog",
+      "rows": "{count} rækker",
+      "updated": "Opdateret {date}",
+      "earlier": "Tidligere udgivelser",
+      "missing": {
+        "title": "Mangler dit sprog?",
+        "desc": "Hver ny arena giver sit eget datasæt.",
+        "cta": "Få arenaen på dit sprog"
+      }
+    },
+    "content": {
+      "title": "Hvad dataene indeholder",
+      "conversations": {
+        "title": "Samtaler",
+        "desc": "De spørgsmål, folk stiller, og begge modellers svar med modellernes navne."
+      },
+      "votes": {
+        "title": "Stemmer",
+        "desc": "Hvilket af de to svar folk foretrak."
+      },
+      "reactions": {
+        "title": "Reaktioner",
+        "desc": "Synes godt om og synes ikke om på enkelte svar, givet undervejs i samtalen."
+      },
+      "privacy": {
+        "title": "Personoplysninger er udeladt",
+        "desc": "Samtaler med personlige eller følsomme oplysninger kommer ikke med i det offentlige datasæt."
+      }
+    },
+    "contact": {
+      "title": "Bruger du dataene?"
+    }
+  },
+  "errors": {
+    "404": {
+      "desc": "Hvis du har skrevet adressen i browseren, så tjek, om den er korrekt. Siden findes måske ikke længere. <br />Du kan fortsætte ved at gå til vores forside. <br /> Hvis du har svært ved at finde den side, du leder efter, så kontakt os, så vi kan henvise dig til den rigtige adresse.",
+      "error": "Fejl 404",
+      "sorry": "Vi kan ikke finde den side, du leder efter. Vi beklager ulejligheden.",
+      "title": "Siden blev ikke fundet"
+    },
+    "unexpected": {
+      "desc": "Prøv at genindlæse siden, eller prøv igen senere.",
+      "error": "Fejl {code}",
+      "sorry": "Vi beklager, der er et problem med tjenesten. Vi arbejder på at løse det så hurtigt som muligt.",
+      "title": "Uventet fejl"
+    },
+    "unknown": "Der opstod en fejl"
+  },
+  "faq": {
+    "datasets": {
+      "questions": {
+        "1": {
+          "desc": "<p>De spørgsmål, du stiller, svarene fra de to modeller og din stemme bliver alle gemt. Det er netop formålet med tjenesten: at skabe præferencedata, som alle frit kan bruge.</p><p>Før offentliggørelse gennemgår en model samtalerne for at finde dem, der indeholder personlige eller følsomme oplysninger. <strong>Disse samtaler holdes ude af det offentlige datasæt</strong>, men de gemmes i et datasæt, der kun er til forskning. Teksten bliver altså ikke anonymiseret: En samtale bliver enten offentliggjort, som den er, eller slet ikke.</p><p>Filteret er en sikkerhedsforanstaltning, ikke en garanti. <strong>Amphitheatre kan ikke vide, hvad du skriver i feltet</strong>: Skriv ikke noget, der kan identificere dig eller andre, og indsæt ikke kontaktoplysninger eller fortrolige dokumenter.</p>",
+          "title": "Hvad sker der med mine samtaler?"
+        },
+        "2": {
+          "desc": "<p> Præferencedata bruges til at forbedre modellerne, når de trænes fremover. </p> <p> Når brugerne af Amphitheatre sammenligner to modellers svar uden at vide, hvilke modeller det er, viser de deres præferencer og peger på de mest relevante svar. Disse præferencedata kan bruges til at forbedre modellernes alignment – det vil sige at træne dem til at give svar, der passer bedre til brugernes forventninger og ønsker. </p> <p> Det er en gradvis proces, hvor modellen lidt efter lidt lærer at give bedre svar ud fra menneskers vurdering af svarenes kvalitet. Når modellerne trænes på præferencedata, tilpasser de deres måde at svare på. </p>",
+          "title": "Har præferencedata en umiddelbar effekt på modellernes ydeevne?"
+        },
+        "3": {
+          "desc": "<p> Det særlige ved de data, der indsamles på Amphitheatre, er, at de er på sprog med færre digitale ressourcer og afspejler opgaver, som brugere faktisk løser. Dataene viser menneskers præferencer i bestemte sproglige og kulturelle sammenhænge. De gør det muligt at tilpasse modellerne, så de bliver mere relevante, præcise og bedre til at møde brugernes behov, samtidig med at vi forsøger at rette op på skævheder og mangler. </p>",
+          "title": "Hvorfor er stemmerne på Amphitheatre nyttige?"
+        },
+        "4": {
+          "desc": "<p> Amphitheatre er et værktøj til at evaluere og tilpasse sprogmodeller på sprog med færre digitale ressourcer. Fokus er på svarenes kvalitet og på at indsamle præferencedata. Det adskiller sig dermed fra den globale rangliste hos <a href='https://arena.ai/' target='_blank'> LMArena </a> og fra arbejdet med etisk alignment af AI-modeller i <a href='https://hannahkirk.github.io/prism-alignment/' target='_blank'> Prism Alignment Project </a> . </p>",
+          "title": "Hvad adskiller Amphitheatre fra lignende initiativer?"
+        }
+      },
+      "title": "Datasæt"
+    },
+    "ecology": {
+      "questions": {
+        "1": {
+          "title": "Hvordan beregnes miljøtallene?",
+          "desc": "<p>Amphitheatre bruger metoden fra <a target='_blank' href='https://ecologits.ai/latest/'><strong>EcoLogits</strong> (GenAI Impact)</a>, som bygger på principperne for livscyklusvurdering (LCA) efter standarden ISO 14044. Den dækker i dag to dele: <strong>inferens</strong>, altså når modellen bruges til at svare, og <strong>produktionen af grafikkortene</strong> (udvinding af råstoffer, fremstilling og transport).</p><p>Energiberegningen tager udgangspunkt i modellens <strong>aktive parametre</strong> og antallet af <strong>genererede tokens</strong>. En regression, der er tilpasset de offentlige målinger fra <em>ML.ENERGY Leaderboard</em>, giver den energi, grafikkortet bruger pr. token. Dertil lægges serverens andel, og summen ganges med datacentrets <strong>PUE</strong>, som tager højde for køling og tab.</p><p>Referenceudstyret er det, man finder i datacentre: et NVIDIA H100-kort med 80 GB, en server med 8 kort, der bruger 1,2 kW, en levetid på tre år og 64 forespørgsler, der behandles samtidig. Antallet af kort afhænger af, hvor meget hukommelse modellen kræver.</p><p>CO₂-ækvivalenten beregnes derefter ud fra elforbruget ganget med udledningsfaktoren for elmixet i det land, hvor modellen kører.</p><p>For proprietære modeller, hvis størrelse ikke er offentlig, regner EcoLogits med et interval: Tallene er skøn og er markeret som sådan.</p><p>Bemærk, at metoderne til at vurdere AI's miljøpåvirkning stadig er under udvikling.</p>"
+        },
+        "2": {
+          "title": "Hvad betyder en models energiklasse?",
+          "desc": "<p>Hver model får en klasse fra <strong>A</strong> til <strong>F</strong> efter samme princip som energimærkerne på hvidevarer. Klassen bygger på ét tal: den energi, der skal til for at generere en million tokens.</p><ul><li><strong>A</strong>: under 100 Wh</li><li><strong>B</strong>: 100 til 300 Wh</li><li><strong>C</strong>: 300 til 1.000 Wh</li><li><strong>D</strong>: 1.000 til 3.000 Wh</li><li><strong>E</strong>: 3.000 til 10.000 Wh</li><li><strong>F</strong>: over 10.000 Wh</li></ul><p>Klassen afhænger især af modellens størrelse og arkitektur. En <em>tæt</em> model bruger alle sine parametre til hvert svar. En <em>mixture of experts</em>-model aktiverer kun en del af dem, så den bruger mindre energi end en lige så stor tæt model.</p><p>Klassen skal hjælpe dig med at vælge. Til mange hverdagsopgaver svarer en model i klasse A eller B lige så godt som en i klasse E – for en brøkdel af energien.</p>"
+        },
+        "3": {
+          "title": "Hvor mange grafikkort skal der til for at køre en model?",
+          "desc": "<p>For hver model viser Amphitheatre, hvilket udstyr der skal til for at køre den: en smartphone, en bærbar computer, en arbejdsstation med ét grafikkort eller en server med flere kort.</p><p>Skønnet tager udgangspunkt i den hukommelse, modellen skal bruge til at indlæse sine parametre, og deler den med 80 GB, som er hukommelsen i et NVIDIA H100-kort, referencen i datacentre. En model, der kræver 320 GB, kan altså være på fire kort.</p><p>Det er en størrelsesorden, ikke en opsætning til drift: Beregningen tæller hverken den hukommelse, konteksten optager, eller de kopier af modellen, der køres for at klare trafikken. Først og fremmest giver den en konkret fornemmelse af, hvad en \"stor model\" er, og hvad der stadig kan køre på en almindelig computer.</p>"
+        },
+        "4": {
+          "title": "Tager miljøtallene højde for elmixet i forskellige lande?",
+          "desc": "<p> Hvor datacentrene ligger, betyder meget for AI's CO₂-aftryk. Hvis en model trænes eller bruges i et land, der i høj grad er afhængigt af fossile brændsler, er miljøpåvirkningen større, end hvis den kører i et land, der primært bruger vedvarende energi. </p> <p> Metoden til at analysere AI's miljøpåvirkning, som er udviklet af <a target='_blank' href='https://ecologits.ai/latest/'> Ecologits (fra GenAI Impact) </a> , medregner data om elmixet i de lande, hvor serverne står. Det giver et mere præcist og nuanceret skøn over det faktiske CO₂-aftryk ved inferens på forskellige generative AI-modeller. </p>"
+        },
+        "5": {
+          "title": "Tager skønnene over miljøpåvirkning højde for de ressourcer, der bruges til at træne modellerne?",
+          "desc": "<p> Mange mål for miljøpåvirkning fokuserer primært på <strong> inferens </strong> , altså brugen af AI-modeller til at besvare forespørgsler. Det kan give det indtryk, at inferens bruger mindre energi end træningen af modellen. Men <strong> virkeligheden er mere kompliceret. </strong> Tænk på en bil: </p> <ul> <li> At bygge en bil (træning) sker én gang og kræver mange ressourcer. </li> <li> Hver tur i bilen (inferens) bruger mindre energi, men turene gentages hver dag, og der kan være utroligt mange af dem. </li> </ul> <p> På samme måde <strong> er den samlede påvirkning fra inferens, når millioner af brugere stiller spørgsmål hver dag, ofte langt større end påvirkningen fra den første træning <strong> Derfor er det vigtigt, at værktøjer til at vurdere AI's CO₂-aftryk ser på hele livscyklussen </strong> for modellerne, fra træning til inferens </strong>  </p>"
+        }
+      },
+      "title": "Miljødata"
+    },
+    "i18n": {
+      "questions": {
+        "1": {
+          "desc": "<p> Ja, Amphitheatre er ved at blive udvidet til flere lande. Vi starter med tre pilotlande: Litauen, Sverige og Danmark. Den første fase skal give os mulighed for at afprøve tilgangen og tilpasse brugerfladen til forskellige europæiske sproglige og kulturelle sammenhænge. På sigt kan flere europæiske sprog komme med, afhængigt af erfaringerne fra pilotlandene. Målet er gradvist at opbygge et ægte fælles europæisk digitalt gode for menneskelig evaluering af samtale-AI, med et fælles styre, som de deltagende lande endnu skal blive enige om. </p>",
+          "title": "Amphitheatre startede med fransk – er der planer om andre europæiske sprog?"
+        },
+        "2": {
+          "desc": "<p> En europæisk platform til at sammenligne samtale-AI-modeller har flere konkrete fordele. Den gør det muligt at indsamle præferencedata, der afspejler europæiske brugeres reelle behov, så modellernes svar bliver mere relevante for dem. Når datasættene offentliggøres, bliver europæiske sprog og kulturer bedre repræsenteret – de er ofte underrepræsenteret i globale datasæt og evalueringer, hvor engelsk dominerer. Platformen overholder også europæiske regler (GDPR, AI-forordningen) og bruger evalueringskriterier, der passer til europæiske prioriteter som at mindske miljøpåvirkningen og gøre algoritmer gennemsigtige. Endelig styrker den et konkurrencedygtigt og selvstændigt europæisk AI-økosystem. </p>",
+          "title": "Hvad er fordelene ved en europæisk platform til at indsamle præferencer?"
+        }
+      },
+      "title": "Internationalisering"
+    },
+    "models": {
+      "questions": {
+        "1": {
+          "desc": "<p>Ranglisten bygger udelukkende på brugernes stemmer. I hver duel svarer to modeller anonymt, og du vælger den, du foretrækker.</p><p>Duellerne indgår i en statistisk <strong>Bradley-Terry</strong>-model, som giver hver model det niveau, der bedst forklarer alle de observerede dueller, udtrykt som en Elo-score som i skak. Hver score har et <strong>konfidensinterval</strong>: En model, der har været med i få dueller, har en langt mere usikker placering end en, der er blevet bedømt tusindvis af gange.</p><p>Som standard vises ranglisten med <strong>stilkontrol</strong>, som fjerner effekten af præsentation, svarlængde og formatering, så kun indholdet sammenlignes. Du kan slå kontrollen fra og se den rå rangliste.</p><p>Ranglisten måler menneskers præferencer ved reel brug på europæiske sprog. Den er ikke en vidensprøve: En model, der ligger øverst her, kan blive slået i en teknisk test.</p>",
+          "title": "Hvordan beregnes Amphitheatres rangliste?"
+        },
+        "2": {
+          "desc": "<p> Vi vælger modeller ud fra deres popularitet, variation og relevans for brugerne. Vi lægger særlig vægt på at gøre modeller med <em> åbne vægte </em> og modeller i forskellige størrelser tilgængelige. </p>",
+          "title": "Hvordan vælger I modellerne i arenaen?"
+        },
+        "3": {
+          "desc": "<p> Inferens, altså muligheden for at stille spørgsmål til modellerne, betales af projektet. For de fleste modeller bruger vi Open Router og Hugging Face Inference Providers og betaler pr. token. </p>",
+          "title": "Hvordan kan tjenesten være gratis?"
+        },
+        "4": {
+          "desc": "<p> Kvantiserede modeller er optimeret til at bruge færre ressourcer ved at forenkle visse beregninger og samtidig give så gode svar som muligt. </p> <p> Kvantisering er en optimeringsteknik, hvor man sænker præcisionen af de tal, der repræsenterer en AI-models parametre. Det gør det muligt <strong> at gøre modellen mindre </strong> og <strong> at gøre beregningerne hurtigere </strong> , hvilket især er en fordel for inferens på maskiner med begrænsede ressourcer. </p>",
+          "title": "Hvad er “kvantiserede modeller”?"
+        },
+        "5": {
+          "desc": "<p> <strong> En models evne til at tale flere sprog afhænger af, hvor mange sprog der er i dens træningsdata, ikke af det land, den er udviklet i </strong> . <strong> Store sprogmodeller trænes på enorme datamængder på mange sprog </strong> , men sprogene er ikke ligeligt fordelt i træningsdataene. Når engelsk fylder for meget, kan det give begrænsninger på andre sprog. Det ses for eksempel i <strong> anglicismer eller i manglende evne til at skrive på visse sprog, som UNESCO betegner som \"truede\" </strong> . </p> <p> <strong> Hvor præcist og rigt en models ordforråd er, afhænger af de data, den er trænet på </strong> . </p>",
+          "title": "Er der en sammenhæng mellem, hvilket land virksomheden eller laboratoriet bag modellen kommer fra, og modellens evne til at tale flere sprog?"
+        },
+        "6": {
+          "desc": "<p> Kun få aktører er “åbne” om, hvilke datakilder de bruger i deres træningsdata. Oplysningerne er ofte fortrolige af juridiske og kommercielle grunde. </p>",
+          "title": "Kan vi se modellernes træningsdata?"
+        }
+      },
+      "title": "Modeller"
+    },
+    "title": "Ofte stillede spørgsmål",
+    "usage": {
+      "questions": {
+        "1": {
+          "desc": "<p>Ja, hvis du slår <strong>websøgning</strong> til, før du sender dit spørgsmål i arenaen. Begge modeller får så de samme uddrag fra sider fundet på nettet, sammen med deres adresser, og svarer ud fra dem. De anvendte kilder vises under din besked.</p><p>Uden websøgning svarer modellerne kun ud fra det, de lærte under træningen: De tjekker intet på nettet, så nye eller meget specifikke oplysninger kan mangle.</p><p>Websøgning tilføjer tekst til den forespørgsel, der sendes til modellerne. Det øger antallet af tokens, der behandles, og dermed den energi, der vises i opsummeringen.</p>",
+          "title": "Kan modellerne søge på nettet?"
+        },
+        "2": {
+          "desc": "<p>Ikke blindt. En sprogmodel skriver den mest <em>sandsynlige</em> tekst, ikke den mest <em>korrekte</em>. Den kan påstå noget forkert med samme sikkerhed som noget rigtigt og finde på en dato, et citat eller en kilde. Det kaldes en <strong>hallucination</strong>, og ingen model er fri for det.</p><p>Websøgning mindsker risikoen, men fjerner den ikke. Modellen arbejder så ud fra rigtige sider, men den kan misforstå dem, drage konklusioner, de ikke understøtter, eller ramme en kilde, der selv tager fejl. Kilderne vises netop, så du kan tjekke dem.</p><p>Det er også det, sammenligningen gør synligt: Når to modeller svarer på det samme spørgsmål og siger hinanden imod, tager mindst den ene fejl. Den uenighed er en god påmindelse om, at et sikkert svar ikke er det samme som et tjekket svar.</p>",
+          "title": "Kan jeg stole på svarene?"
+        },
+        "3": {
+          "desc": "<p><strong>Ja, hvis websøgning er slået til.</strong> Modellerne får så uddrag fra sider sammen med deres adresser og kan henvise til dem. De anvendte kilder vises også under din besked, så du selv kan tjekke dem.</p><p><strong>Nej, uden websøgning.</strong> En sprogmodel alene <strong>kan ikke angive kilderne</strong> bag sit svar. Den forudsiger det mest sandsynlige næste ord ud fra den statistiske fordeling i sine træningsdata. Den kan samle oplysninger fra tusindvis af tekster, men den husker ikke, hvor de kom fra. Hvis den alligevel giver dig en kilde, kan den være opdigtet.</p><p>Det er princippet bag <strong>Retrieval Augmented Generation (RAG)</strong>, som Amphitheatres websøgning er en form for: Modellen får eksterne dokumenter, når den svarer, så den kan bygge på dem og henvise til dem.</p>",
+          "title": "Kan modellerne angive deres kilder?"
+        },
+        "4": {
+          "desc": "<p> Har du spurgt: “Forklar mig den nyeste populære cheesecake-opskrift, og angiv dine kilder” og været skuffet over svarene? Det er helt normalt ... </p> <p> <strong> “Rå” samtale-AI-modeller kan ikke svare på spørgsmål om de seneste nyheder. </strong> De er trænet på faste datasæt og kan ikke bruge nettet eller åbne links. De kan ikke opdatere sig selv løbende med det, der sker i verden. Den viden, modellen har, rækker kun frem til dens seneste træning. </p> <p> Hvis du spørger om en aktuel nyhed, vil modellen derfor bruge forældede oplysninger og risikerer at give forkerte svar. </p> <p> I Perplexity, Copilot eller ChatGPT er de såkaldt “rå” samtale-AI-modeller kombineret med andre systemdele, der lader dem gå på nettet og hente oplysninger i realtid. De kaldes “samtaleagenter”. </p><p>På Amphitheatre kan du slå websøgning til, før du sender dit spørgsmål: Modellerne får så uddrag fra nye sider og kan svare på spørgsmål om aktuelle begivenheder. Uden websøgning er de begrænset til deres træningsdata.</p>",
+          "title": "Kan modellen svare, hvis jeg spørger om de seneste nyheder?"
+        },
+        "5": {
+          "desc": "<p> Hvis du skriver en URL i en forespørgsel, kan samtalemodellen ikke åbne den direkte. Sprogmodeller behandler forespørgslens tekst, men kan ikke bruge nettet eller åbne links. De er trænet på et fast datasæt med tekst, og deres svar bygger på disse træningsdata. Når du stiller et spørgsmål, bruger modellerne træningen til at svare, men de kan ikke hente nye oplysninger på nettet, medmindre et omgivende system giver dem mulighed for det. </p> <p> Forestil dig en studerende til eksamen uden internetadgang. Den studerende kan bruge sin viden til at besvare spørgsmålene, men kan ikke slå noget op på hjemmesider. </p><p>Websøgning ændrer det delvist: Når den er slået til, får modellerne indholdet af sider fundet på nettet. Den åbner dog stadig ikke den præcise adresse, du indsætter, men søger ud fra din besked.</p>",
+          "title": "Kan modellen åbne en URL, hvis jeg skriver den i en forespørgsel?"
+        },
+        "6": {
+          "desc": "<p> Rå samtale-AI-modeller svarer direkte ved at forudsige tokens (ord) ud fra deres sandsynlighed, mens en søgemaskine giver links og kilder, som du selv kan udforske. </p>",
+          "title": "Hvad er forskellen på at stille et spørgsmål til en samtale-AI-model og at søge på Google?"
+        },
+        "7": {
+          "desc": "<p>Chatbot-arenaen er designet og udviklet som en del af en statslig startup under det franske kulturministerium (Ministère de la Culture) i programmet <a href=\"https://beta.gouv.fr\" target=\"_blank\" rel=\"noopener external\">Beta.gouv.fr</a>, som drives af den tværministerielle digitaliseringsdirektion (DINUM). Initiativet hjælper franske myndigheder med at bygge nyttige, enkle og brugervenlige digitale tjenester.</p><p>I dag finansieres projektet af Ministère de la Culture, DINUM og <a href=\"https://www.alt-edic.eu\" target=\"_blank\" rel=\"noopener external\">Alliance for Language Technologies</a> (ALT-EDIC).</p>",
+          "title": "Hvem tog initiativ til projektet?"
+        }
+      },
+      "title": "Brug"
+    },
+    "desc": "Sådan fungerer arenaen, modellerne, dataene, miljøet og sprogene."
+  },
+  "footer": {
+    "backHome": "Tilbage til forsiden - Amphitheatre",
+    "dpg": "Tjenesten er anerkendt som et digitalt fællesgode af Digital Public Goods Alliance",
+    "helpUs": "Hjælp os med at gøre tjenesten bedre!",
+    "license": {
+      "linkTitle": "Etalab-licens - nyt vindue",
+      "mention": "Medmindre andet udtrykkeligt er angivet som tredjeparts intellektuelle ejendom, stilles indholdet på dette websted til rådighed under <a {linkProps}>Etalab 2.0-licensen</a>",
+      "short": "Etalab 2.0-licens"
+    },
+    "links": {
+      "accessibility": "Tilgængelighed",
+      "legal": "Juridisk information",
+      "privacy": "Privatlivspolitik",
+      "rgesn": "Bæredygtigt design",
+      "sitemap": "Sitemap",
+      "sources": "Kildekode",
+      "tos": "Vilkår for brug"
+    },
+    "theme": {
+      "legend": "Vælg et tema for at tilpasse sidens udseende.",
+      "options": {
+        "dark": "Mørkt tema",
+        "light": "Lyst tema",
+        "system": "System",
+        "systemSub": "Brug systemindstillinger"
+      },
+      "title": "Visningsindstillinger"
+    },
+    "writeUs": "Hvis du støder på et problem eller har feedback til chatbot-arenaen, er du velkommen til at skrive til os <a {formLinkProps}>via denne formular</a> – vi læser alle beskeder.<br />Tak!",
+    "columns": {
+      "platform": "Platform",
+      "legal": "Juridisk",
+      "resources": "Ressourcer"
+    },
+    "impact": "Effektmatrix",
+    "helpText": "Hvis du støder på et problem eller har feedback til chatbot-arenaen, er du velkommen til at skrive til os via <a {formLinkProps}>denne formular</a> – vi læser alle beskeder. Tak!",
+    "nav": {
+      "home": "Forside",
+      "about": "Om os",
+      "datasets": "Datasæt",
+      "news": "Nyheder og ressourcer",
+      "sitemap": "Sitemap",
+      "faq": "FAQ",
+      "leaderboard": "Rangliste"
+    },
+    "altedic": "Drives af Alliance for Language Technologies (ALT-EDIC)"
+  },
+  "header": {
+    "homeTitle": "Forside - Amphitheatre",
+    "logoAlt": "Den Franske Republik",
+    "menu": "Menu",
+    "startDiscussion": "Ny chat",
+    "subtitle": "Chatbot-arenaen",
+    "title": "Amphitheatre",
+    "openMenu": "Åbn menuen",
+    "closeMenu": "Luk menuen",
+    "nav": {
+      "home": "Forside",
+      "about": "Om os",
+      "datasets": "Datasæt",
+      "news": "Nyheder og ressourcer",
+      "leaderboard": "Rangliste"
+    },
+    "datasetRows": "{count} rækker i Amphitheatre-datasættet på Hugging Face"
+  },
+  "home": {
+    "europe": {
+      "desc": "Litauen, Sverige og Danmark følger nu Frankrig og tager sammenligningsværktøjet i brug for at forbedre fremtidens AI-modeller på deres eget sprog.",
+      "languages": {
+        "da": "på dansk",
+        "fr": "på fransk",
+        "lt": "på litauisk",
+        "sv": "på svensk"
+      },
+      "question": "Vil du gerne have chatbot-arenaen på dit sprog?",
+      "title": "Sammenligningsværktøjet <span {props}>bliver europæisk!</span>"
+    },
+    "faq": {
+      "discover": "Se alle spørgsmål",
+      "title": "Ofte stillede spørgsmål"
+    },
+    "intro": {
+      "desc": "Chat med to skjulte AI'er, og vurder deres svar",
+      "steps": {
+        "a11yDesc": "1. Jeg chatter med to skjulte AI'er: Chat så længe du vil. 2. Jeg siger, hvad jeg foretrækker: Sådan hjælper du med at forbedre AI-modellerne. 3. Modellerne bliver afsløret: Lær mere om dem og deres egenskaber.",
+        "one": {
+          "desc": "Chat så længe du vil",
+          "title": "Jeg chatter med to skjulte AI'er"
+        },
+        "three": {
+          "desc": "Lær mere om AI-modellerne og deres egenskaber",
+          "title": "Modellerne bliver afsløret!"
+        },
+        "title": "Sådan virker det",
+        "two": {
+          "desc": "Sådan hjælper du med at forbedre AI-modellerne",
+          "title": "Jeg siger, hvad jeg foretrækker"
+        }
+      },
+      "title": "Stol ikke blindt på svarene <span {props}>fra én enkelt AI</span>",
+      "tos": {
+        "accept": "Jeg accepterer <a {linkProps}>vilkårene for brug</a>",
+        "error": "Du skal acceptere vilkårene for brug for at fortsætte",
+        "help": "Data deles til forskningsformål"
+      }
+    },
+    "newsletter": {
+      "desc": "Hold dig opdateret om projektet: nye partnerskaber, nye AI-modeller, nye datasæt og nye funktioner!",
+      "iframeTitle": "Amphitheatres nyhedsbrev",
+      "title": "Tilmeld dig vores nyhedsbrev",
+      "email": "E-mail",
+      "placeholder": "Din e-mailadresse",
+      "consent": "Jeg vil gerne modtage Amphitheatres nyhedsbrev på e-mail.",
+      "submit": "Tilmeld",
+      "privacy": "Vi bruger Brevo til at sende nyhedsbrevet: Din e-mailadresse sendes til Brevo efter deres <a {linkProps}>privatlivspolitik</a>. Du kan til enhver tid afmelde dig fra ethvert nyhedsbrev.",
+      "success": "Så er du tilmeldt! Hold øje med din indbakke – vores velkomstmail er på vej.",
+      "error": "Vi kunne ikke gemme din tilmelding. Prøv igen.",
+      "invalid": "Skriv en gyldig e-mailadresse, og sæt flueben i feltet for at tilmelde dig."
+    },
+    "origin": {
+      "team": {
+        "desc": "Chatbot-arenaen drives i det franske kulturministerium af et tværfagligt team – AI-eksperter, udviklere, udrulningsspecialister og designere – der arbejder for at gøre samtale-AI mere gennemsigtig og tilgængelig for alle.",
+        "title": "Hvem er vi?",
+        "funding": "Projektet er finansieret af det franske kulturministerium, <a {betaProps}>den tværministerielle digitaliseringsdirektion</a> (DINUM) og <a {altEdicProps}>Alliance for Language Technologies</a> (ALT-EDIC), den europæiske alliance, der støtter sprogteknologi for alle EU's sprog."
+      }
+    },
+    "usage": {
+      "desc": "Værktøjet henvender sig også til AI-eksperter og undervisere med mere specifikke behov",
+      "educate": {
+        "desc": "Brug chatbot-arenaen i undervisningen til at tale om AI med dine deltagere",
+        "title": "Undervis og skab opmærksomhed"
+      },
+      "explore": {
+        "desc": "Find alle modellernes specifikationer og vilkår for brug ét sted",
+        "title": "Udforsk modellerne"
+      },
+      "title": "Særlige anvendelser af Amphitheatre",
+      "use": {
+        "desc": "Udviklere, forskere og modeludgivere – brug Amphitheatres datasæt til at forbedre modeller for mindre sprog",
+        "title": "Genbrug dataene"
+      },
+      "audiences": {
+        "researchers": "Forskere og udviklere",
+        "providers": "Udbydere af AI-modeller",
+        "educators": "Undervisere og facilitatorer"
+      },
+      "card": {
+        "links": {
+          "datasets": "Datasæt",
+          "specs": "Modelspecifikationer",
+          "education": "Undervisning"
+        },
+        "use": "Brug Amphitheatres datasæt til at forbedre modeller for mindre sprog",
+        "educate": "Brug chatbot-arenaen i undervisningen til at tale om AI med dine deltagere",
+        "explore": "Find alle modellernes specifikationer og vilkår for brug ét sted"
+      }
+    },
+    "use": {
+      "compare": {
+        "alt": "Sammenlign",
+        "desc": "Chat, og styrk din kritiske sans ved at sige, hvad du foretrækker",
+        "title": "Sammenlign svarene fra forskellige AI-modeller"
+      },
+      "desc": "Amphitheatre er et gratis værktøj, der hjælper borgere med at forstå generativ AI og de udfordringer, den bringer.",
+      "measure": {
+        "alt": "Mål",
+        "desc": "Se, hvordan dine samtaler med hver model påvirker miljøet",
+        "title": "Mål miljøaftrykket af dine spørgsmål til AI"
+      },
+      "test": {
+        "alt": "Test",
+        "desc": "Test forskellige modeller: åbne, proprietære, små, store …",
+        "title": "Test de nyeste AI-modeller ét sted"
+      },
+      "title": "Hvad kan du bruge Amphitheatre til?"
+    },
+    "vote": {
+      "datasetAccess": "Se datasættene",
+      "desc": "Værktøjet er også nyttigt for AI-eksperter, udviklere og i undervisningen.",
+      "steps": {
+        "datasets": {
+          "desc": "Alle spørgsmål og stemmer samles i datasæt, som bliver anonymiseret og offentliggjort åbent.",
+          "title": "Datasæt for hvert sprog"
+        },
+        "finetune": {
+          "desc": "Virksomheder og forskere kan bruge datasættene til at træne nye modeller, der tager mere hensyn til sproglig og kulturel mangfoldighed.",
+          "title": "Modeller tilpasset bestemte sprog"
+        },
+        "prefs": {
+          "desc": "Når du har chattet med AI'erne, bliver du bedt om at sige, hvilken model du foretrækker ud fra bestemte kriterier, fx hvor relevante eller nyttige svarene er.",
+          "title": "Dine præferencer"
+        }
+      },
+      "title": "Hvorfor er din stemme vigtig?",
+      "intro": "Dit spørgsmål og din præference beriger Amphitheatres datasæt, som skal forbedre fremtidens AI-modeller på europæiske sprog.",
+      "flow": "Dit spørgsmål og din præference",
+      "cards": {
+        "datasets": {
+          "title": "Datasæt for hvert sprog",
+          "desc": "De fleste spørgsmål og stemmer samles i åbne datasæt"
+        },
+        "evals": {
+          "title": "Evalueringer",
+          "desc": "Nogle spørgsmål bruges til at lave evalueringer af sprogmodeller på EU-sprog"
+        },
+        "leaderboard": {
+          "title": "Rangliste",
+          "desc": "Din præference påvirker arenaens rangliste."
+        }
+      }
+    },
+    "hero": {
+      "title": "Chat, <span {props}>sammenlign</span> og stem",
+      "desc": "En åben platform, hvor du kan udforske, sammenligne og blindt vurdere AI-modeller.",
+      "placeholder": "Skriv dit første spørgsmål her",
+      "label": "Dit første spørgsmål",
+      "submit": "Start samtalen"
+    },
+    "models": {
+      "title": "Prøv <strong>de nyeste AI-modeller</strong> – samlet ét sted."
+    },
+    "tags": {
+      "usage": "Brug",
+      "evaluation": "Evaluering",
+      "useCases": "Anvendelser",
+      "faq": "Godt at vide"
+    },
+    "illus": {
+      "modelA": "Model A",
+      "modelB": "Model B",
+      "energy": "Energiforbrug",
+      "tokens": "Genereret tekst",
+      "score": "Energiscore",
+      "openWeight": "Åbne vægte",
+      "proprietary": "Proprietær",
+      "size": "Størrelse",
+      "est": "anslået"
+    },
+    "who": {
+      "title": "Hvem er vi?",
+      "origin": "Chatbot-arenaen blev oprindelig udviklet i det franske kulturministerium af et tværfagligt team af AI-eksperter, udviklere, udrulningsspecialister og designere med det mål at gøre samtale-AI mere gennemsigtig og tilgængelig for alle.",
+      "operator": "I dag drives projektet af <strong>Alliance for Language Technologies (ALT-EDIC)</strong>, et europæisk initiativ, der arbejder for at fremme sprogteknologi på alle EU's sprog. Med udgangspunkt i projektets franske rødder støtter ALT-EDIC arenaens udvikling og udbredelse i Europa, styrker samarbejdet mellem landene og bidrager til et mere åbent, mangfoldigt og gennemsigtigt europæisk AI-landskab."
+    }
+  },
+  "product": {
+    "community": {
+      "countries": {
+        "da": "Danmark",
+        "fr": "Frankrig"
+      },
+      "tabLabel": "Fællesskab",
+      "teams": {
+        "fr": {
+          "people": {
+            "aurelien": {
+              "date": "Siden juni 2024",
+              "job": "UX/UI-produktdesigner"
+            },
+            "elie": {
+              "date": "Siden november 2025",
+              "job": "Full-stack-udvikler"
+            },
+            "hadrien": {
+              "date": "Juni 2024 - november 2025",
+              "job": "Full-stack-udvikler"
+            },
+            "lucie": {
+              "date": "Januar 2024 - december 2025",
+              "job": "Stifter - produktansvarlig"
+            },
+            "mathilde": {
+              "date": "Siden september 2024",
+              "job": "Leder af \"Atelier numérique\" / Product Ops"
+            },
+            "nicolas": {
+              "date": "Siden juni 2025",
+              "job": "Full-stack-udvikler"
+            },
+            "simonas": {
+              "date": "Siden december 2024",
+              "job": "Product Manager - tidligere udrulningsansvarlig"
+            }
+          },
+          "title": "Holdet bag Amphitheatre i Frankrig"
+        }
+      },
+      "title": "Partnere"
+    },
+    "comparator": {
+      "challenges": {
+        "bias": {
+          "desc": "Vis de skævheder i AI, der opstår, fordi ikke-engelske data fylder for lidt i modellerne, og gør opmærksom på, hvad de betyder i praksis.",
+          "title": "Kulturelle og sproglige skævheder"
+        },
+        "impacts": {
+          "desc": "Vis generativ AI's miljøpåvirkning, som de fleste stadig ikke kender til.",
+          "title": "Miljøpåvirkning"
+        },
+        "pluralism": {
+          "desc": "Sikr, at borgerne har adgang til mange forskellige AI-modeller, så de kan træffe velovervejede valg og få et kritisk blik på teknologien.",
+          "title": "Mangfoldighed af modeller"
+        },
+        "thinking": {
+          "desc": "Fremme kritisk tænkning om, hvilken rolle generativ AI spiller i privatlivet og på arbejdet.",
+          "title": "Kritisk tænkning og samfundsspørgsmål"
+        },
+        "title": "Platformen tager fat på flere udfordringer"
+      },
+      "cta": "Gå til arenaen",
+      "europe": {
+        "adventure": "Fra sommeren 2025 går Litauen, Sverige og Danmark med i initiativet!",
+        "catch": "Vil du have chatbot-arenaen på dit sprog?",
+        "desc": "Arenaen findes nu på de nationale sprog for borgerne i disse lande. Hovedformålet er at opbygge præferencedatasæt, der kan gøre fremtidens AI-modeller bedre på sprog med få ressourcer.",
+        "title": "Arenaen <span {props}>bliver europæisk</span>!"
+      },
+      "screenshotAlt": "Skærmbillede af arenaen med det første spørgsmål, de to modellers svar og knapperne til at stemme.",
+      "tabLabel": "Arenaen",
+      "title": "Arenaen gør det muligt at skabe <span {props}>præferencedatasæt</span> baseret på <span {props}>virkelig brug</span> på <span {props}>europæiske sprog</span>."
+    },
+    "faq": {
+      "tabLabel": "Ofte stillede spørgsmål"
+    },
+    "history": {
+      "steps": {
+        "acceleration": {
+          "items": {
+            "1": {
+              "date": "Marts 2025",
+              "desc": "Det første compar:IA-datasæt på fransk bliver lavet og offentliggjort med platformsbrugernes spørgsmål og præferencer.",
+              "title": "50.000 stemmer i arenaen!"
+            },
+            "2": {
+              "date": "Maj 2025",
+              "desc": "Og datasættet bliver brugt for første gang af Bunka.ai, som lavede en grundig undersøgelse af, hvordan brugerne interagerer på platformen.",
+              "title": "Målet om 100.000 stemmer er nået!"
+            },
+            "3": {
+              "date": "Juni 2025",
+              "desc": "Tre datasæt – samtaler, reaktioner og stemmer – er tilgængelige på <a {hgLinkProps}>HuggingFace</a> og <a {dataLinkProps}>Data.gouv.fr</a>.",
+              "title": "De tre datasæt offentliggøres"
+            }
+          },
+          "tag": "Acceleration"
+        },
+        "construction": {
+          "items": {
+            "1": {
+              "date": "Juni-september 2024",
+              "desc": "Den første MVP af arenaen bliver udviklet, og feedback fra betatestere bliver indarbejdet.",
+              "title": "Design af et minimum viable product"
+            },
+            "2": {
+              "date": "Oktober 2024",
+              "desc": "Officiel præsentation og første udrulning af værktøjet.",
+              "title": "Officiel lancering ved Francophonie-topmødet i Villers Cotterêts!"
+            },
+            "3": {
+              "date": "Januar 2025",
+              "desc": "Ny funktion, så du selv kan vælge modeller.",
+              "title": "Version 2 af arenaen"
+            },
+            "4": {
+              "date": "Februar 2025",
+              "desc": "Over 300 deltagere i oplæg og workshops om de etiske, kulturelle og miljømæssige udfordringer ved AI-chatbots.",
+              "title": "<a {linkProps}>ComparIA-dag på BnF</a> under AI Action Summit"
+            }
+          },
+          "tag": "Opbygning"
+        },
+        "i18n": {
+          "items": {
+            "1": {
+              "date": "Sommeren 2025",
+              "desc": "Partnerskab med Danmark, Sverige og Litauen om at åbne platformen på deres sprog og i deres region.",
+              "title": "Udvidelse til europæisk niveau"
+            },
+            "2": {
+              "date": "September 2025",
+              "desc": "Et nyt workshopformat for alle, hvor man kan opdage, hvordan generativ AI fungerer, og reflektere over dens miljøpåvirkning. Samtidig udkommer et sæt materialer til at afholde workshoppen, knyttet til udvidelsen \"AI-dueller\".",
+              "title": "Lancering af <a {linkProps}>\"AI-dueller\"</a>"
+            },
+            "3": {
+              "desc": "Ranglisten er lavet i samarbejde med Pôle d'expertise de la régulation numérique (PEReN) og bygger på alle stemmer og reaktioner, der er indsamlet, siden tjenesten åbnede for offentligheden i oktober 2024.",
+              "title": "Offentliggørelse af den <a {linkProps}>franske rangliste</a>"
+            },
+            "4": {
+              "desc": "Danmark går med og tilbyder arenaen på dansk med sit eget domænenavn.",
+              "title": "Arenaen åbner <a {linkProps}>på dansk</a>"
+            },
+            "5": {
+              "desc": "Digital Public Goods Alliance anerkender tjenesten som et digitalt offentligt gode",
+              "title": "compar:IA anerkendt som et <a {linkProps}>digitalt offentligt gode</a>"
+            },
+            "6": {
+              "date": "November 2025",
+              "desc": "Med over 500.000 unikke samtaler siden lanceringen af compar:IA.",
+              "title": "Målet om 200.000 stemmer er nået!"
+            }
+          },
+          "tag": "Internationalisering"
+        },
+        "investigation": {
+          "items": {
+            "1": {
+              "date": "Januar-marts 2024",
+              "desc": "Interviews med aktører i økosystemet og de første bud på en løsning på problemet: \"Hvordan gør vi det lettere at få adgang til franske data til træning af sprogmodeller?\".",
+              "title": "Undersøgelsesfase"
+            }
+          },
+          "tag": "Undersøgelse"
+        },
+        "scale": {
+          "items": {
+            "1": {
+              "date": "Februar 2026",
+              "desc": "Arenaen bliver en del af Pix' læringsforløb, som skal introducere 1,5 millioner elever til AI.",
+              "title": "Partnerskab med <a {linkProps}>Pix</a>"
+            },
+            "2": {
+              "date": "Februar 2026",
+              "desc": "En artikel, der beskriver platformen, hvordan præferencerne indsamles, og de datasæt, der kommer ud af det.",
+              "title": "<a {linkProps}>compar:IA-preprintet</a> er udkommet"
+            },
+            "3": {
+              "date": "September 2026",
+              "desc": "Beskedhistorik kommer til, og de nye modelkort viser nu en energiscore og en åbenhedsscore.",
+              "title": "compar:IA 2.0 lanceres"
+            },
+            "4": {
+              "date": "Oktober 2026",
+              "desc": "Arenaer for bestemte fag eller områder, så du kan sammenligne modeller til konkrete formål. Datoen er stadig foreløbig.",
+              "title": "De første faglige arenaer lanceres"
+            }
+          },
+          "tag": "Opskalering"
+        }
+      },
+      "tabLabel": "Vigtige datoer",
+      "title": "Arenaens milepæle"
+    },
+    "partners": {
+      "academy": {
+        "catch": "Arbejder du på et forskningsprojekt? Har du forslag eller brug for at vide mere om vores metode eller datasæt?",
+        "desc": "Vi vil sikre, at de datasæt, vi skaber, kan bruges i tværfaglig forskning, der forbinder humaniora, samfundsvidenskab og datavidenskab.",
+        "title": "Akademiske partnere"
+      },
+      "diffusion": {
+        "catch": "Vil du bruge chatbot-arenaen i dit arbejde?",
+        "cta": "Skriv til os",
+        "desc": "Vi opbygger et netværk af partnere, der bruger chatbot-arenaen i deres tjenester og kurser.",
+        "title": "Formidlingspartnere"
+      },
+      "institution": {
+        "title": "Institutionelle partnere"
+      },
+      "services": {
+        "desc": "Beregningerne af miljøpåvirkning bygger på værktøjerne ovenfor.",
+        "title": "Tjenester, vi bruger"
+      },
+      "tabLabel": "Partnere"
+    },
+    "problem": {
+      "alignment": {
+        "alignment": {
+          "a": "Alignment kommer efter en sprogmodels fortræning og fungerer som et sidste trin, hvor modellen bliver finpudset. Under fortræningen lærer modellen at forudsige det næste ord og bliver i stand til at skrive sammenhængende tekst – men det er alignment, der tilpasser den til menneskers præferencer.",
+          "b": "I alignment-fasen trænes modellen til bedre at opfylde menneskers behov ved at gøre den <strong>mere relevant</strong> (svarer mere præcist på spørgsmål), <strong>mere ærlig</strong> (indrømmer, når den mangler data) og <strong>mere sikker</strong> (undgår skadeligt eller upassende indhold).",
+          "c": "<strong>Uden alignment kan en sprogmodel være teknisk dygtig og alligevel svær at bruge, fordi den ikke forstår, hvad brugerne reelt forventer af en samtale.</strong>",
+          "title": "Alignment: en afgørende fase efter træningen"
+        },
+        "datasets": {
+          "a": "Alignment bygger på meget specialiserede datasæt, der er omhyggeligt lavet for at lære modellen at opføre sig \"rigtigt\".",
+          "b": "<strong>Præferencedata</strong> er en vigtig del af alignment sammen med <strong>demonstrationsdata</strong> (dialoger mellem mennesker og AI skrevet af eksperter med præcise retningslinjer for tone og stil), <strong>sikkerhedsdata</strong> (udvalgte eksempler, der lærer modeller at afvise skadelige forespørgsler) og <strong>fagspecifikke datasæt</strong> (tilpasset områder som medicin, jura eller uddannelse).",
+          "c": "Præferencedata viser flere mulige svar på samme spørgsmål, som mennesker rangerer efter kriterier som relevans, nytte eller risiko for skade. Brugerne angiver, hvilket svar der er bedst, og datasættene bruges derefter til at finjustere modellerne, så de følger de præferencer, mennesker har givet udtryk for.",
+          "title": "Særlige datasæt"
+        },
+        "desc": "Alignment: en metode til at mindske skævheder, hvor brugernes præferencer indsamles fra mange mennesker og bruges til at forbedre modellens adfærd",
+        "diversity": {
+          "a": "Hvis modellernes svar skal afspejle mangfoldigheden af kulturer og sprog, <strong>skal alignment-datasæt rumme mange forskellige sprog</strong>, sammenhænge og virkelige opgaver fra brugerne. Mere varierede alignment-data gør en model bedre på to vigtige måder:",
+          "b": "For det første <strong>mindsker det kulturelle skævheder</strong>, fordi et enkelt – ofte engelsksproget – perspektiv ikke får lov at dominere AI'ens svar. Modellen lærer, at gode svar afhænger af den kulturelle sammenhæng, og at der er flere gyldige måder at besvare det samme spørgsmål på.",
+          "c": "For det andet gør sproglig og kulturel mangfoldighed det muligt at give svar, der passer til sammenhængen: En fransk bruger får råd, der passer til de franske systemer, mens en dansk bruger får oplysninger, der passer til danske forhold.",
+          "d": "Resultatet? En mere inkluderende AI-chatbot, der anerkender og tilpasser sig forskellige kulturelle perspektiver.",
+          "title": "Flere forskellige datakilder giver færre skævheder"
+        },
+        "english": {
+          "a": "Præferencedata er dyre at lave, fordi <strong>hvert eksempel kræver, at et kyndigt menneske vurderer det</strong>. Platforme som arena.ai hjælper med at indsamle datasættene fra mange brugere – men kun få bidrager på deres modersmål, så sprog med få ressourcer er underrepræsenterede.",
+          "b": "Præferencedatasæt på europæiske sprog er sjældne – eller findes slet ikke. I LMSYS' datasæt udgør franske forespørgsler for eksempel under 1 % af det samlede antal.",
+          "c": "Amphitheatre er en chatbot-arena, der er bygget til at indsamle samtaler på mange sprog – med de kulturelle referencer, der hører til hver region, som hverdagsopgaver, lokale madtraditioner, uddannelsessystemer eller historiske og litterære pejlemærker.",
+          "title": "Der mangler præferencedata på europæiske sprog"
+        },
+        "title": "Hvordan kan vi mindske de kulturelle og sproglige skævheder i modellerne?"
+      },
+      "diversity": {
+        "diversity": {
+          "desc": "Skævhederne kan føre til mangelfulde eller direkte forkerte svar, så de europæiske sprog og kulturers mangfoldighed bliver overset.",
+          "title": "Kulturel og sproglig mangfoldighed bliver overset"
+        },
+        "english": {
+          "desc": "AI-chatbots bygger på store sprogmodeller (LLM'er), der hovedsageligt er trænet på engelske data. Det skaber sproglige og kulturelle skævheder i deres svar.",
+          "title": "Træningsdata er overvejende på engelsk"
+        },
+        "stereotypes": {
+          "desc": "AI-chatbots virker flydende på alle sprog – men deres svar kan stadig være stereotype eller diskriminerende.",
+          "title": "Svar, der forstærker skævheder"
+        }
+      },
+      "tabLabel": "Det oprindelige problem",
+      "title": "Respekterer AI-chatbots <span {props}>mangfoldigheden</span> af europæiske sprog?"
+    },
+    "title": "Alt, hvad du skal vide om chatbot-arenaen"
+  },
+  "seo": {
+    "desc": "Amphitheatre er et værktøj, hvor du kan sammenligne forskellige AI-chatbots i blinde. Det skaber opmærksomhed om spørgsmålene omkring generativ AI (mangfoldighed, skævheder, miljøpåvirkning) og hjælper med at opbygge præferencedatasæt for sprog med færre ressourcer.",
+    "title": "Amphitheatre, arenaen for AI-chatbots",
+    "titles": {
+      "accessibilite": "Tilgængelighedserklæring",
+      "arene": "Chat",
+      "community": "Fællesskab",
+      "comparator": "Arenaen",
+      "datasets": "Datasæt",
+      "donnees-personnelles": "Privatlivspolitik",
+      "duel": "Workshop: AI-duel",
+      "faq": "Ofte stillede spørgsmål",
+      "history": "Vigtige datoer",
+      "home": "Forside",
+      "mentions-legales": "Juridisk information",
+      "modalites": "Vilkår for brug",
+      "modeles": "Liste over modeller",
+      "news": "Nyheder og ressourcer",
+      "partners": "Partnere",
+      "problem": "Den oprindelige udfordring",
+      "product": "Om os",
+      "ranking": "Rangliste",
+      "rgesn": "Erklæring om bæredygtigt design",
+      "settings": "Indstillinger",
+      "share": "Mine resultater",
+      "bnf": "Amphitheatre-dag på BnF",
+      "sitemap": "Oversigt over siden"
+    }
+  },
+  "words": {
+    "close": "Luk",
+    "tooltip": "Værktøjstip"
+  },
+  "duel": {
+    "hero": {
+      "title": "Vil du <span {props}>åbne dit publikums øjne</span> for generativ AI's påvirkning af miljøet?",
+      "desc": "Hold en <strong>AI-duel</strong> på din skole, i din forening eller din virksomhed ved at blive facilitator",
+      "cta": "Hent facilitatorpakken",
+      "alt": "Et oplæg om Amphitheatre foran en fyldt sal"
+    },
+    "format": {
+      "title": "<span {props}>AI-dueller</span> er en <span {props}>workshop</span> for alle, hvor man ser, hvordan generativ AI fungerer bag kulisserne, og tænker over dens <span {props}>påvirkning af miljøet</span>.",
+      "duration": "Varer 45 min. til 1 t. 30 min.",
+      "place": "Fysisk eller online",
+      "access": "Adgang til Amphitheatre og færdigt materiale",
+      "turnkey": "Klar-til-brug workshop, nem at holde og interaktiv"
+    },
+    "publics": {
+      "title": "Hvem er den for?",
+      "desc": "Workshoppen er for alle, uanset forudsætninger.",
+      "schools": {
+        "title": "Grundskoler og gymnasier",
+        "desc": "Så du selv kan se, hvordan AI fungerer bag kulisserne."
+      },
+      "universities": {
+        "title": "Universiteter",
+        "desc": "For at give debatten om innovation og bæredygtig udvikling mere substans."
+      },
+      "associations": {
+        "title": "Foreninger og digital inklusion",
+        "desc": "For at debattere et samfundsspørgsmål ud fra et konkret eksempel."
+      },
+      "companies": {
+        "title": "Virksomheder",
+        "desc": "For at tænke over en mere ansvarlig brug af digitale værktøjer."
+      }
+    },
+    "steps": {
+      "title": "Sådan foregår en workshop",
+      "desc": "Cirka 60 minutter",
+      "intro": {
+        "title": "Introduktion",
+        "duration": "(10 min.)",
+        "desc": "En kort introduktion til generativ AI og Amphitheatre, så alle starter samme sted – også uden forhåndsviden."
+      },
+      "duel": {
+        "title": "Duellen",
+        "duration": "(10-15 min.)",
+        "desc": "Deltagerne stiller det samme spørgsmål til to skjulte AI-modeller: en “stor” og en “lille”."
+      },
+      "vote": {
+        "title": "Sammenlign og stem",
+        "duration": "(10 min.)",
+        "desc": "Her taler I om, hvor godt hvert svar dækker det, folk faktisk har brug for."
+      },
+      "reveal": {
+        "title": "Modellerne afsløres",
+        "duration": "(10 min.)",
+        "desc": "Det lærerige øjeblik: Modellerne og deres specifikationer bliver afsløret, og det “bedste svar” viser sig ikke at være det mest sparsommelige."
+      },
+      "debate": {
+        "title": "Afsluttende debat",
+        "duration": "(10-15 min.)",
+        "desc": "En fælles samtale om afvejningen mellem at bruge AI og prisen for miljøet."
+      },
+      "conclusion": {
+        "title": "Opsamling",
+        "duration": "(5 min.)",
+        "desc": "Et par enkle vaner, der mindsker aftrykket af din egen brug af AI."
+      }
+    },
+    "guide": {
+      "title": "Facilitatorguiden",
+      "walkthrough": "En detaljeret guide gennem hele forløbet",
+      "slides": "Slides, der er klar til at blive vist",
+      "faq": "FAQ og ordliste, så du nemt kan svare på spørgsmål",
+      "extension": "En Chrome-udvidelse, så du har det hele lige ved hånden",
+      "alt": "Skærmbillede af Chrome-udvidelsen til AI-duellerne"
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "contact": "Kontakt os for at høre mere",
+      "size": {
+        "title": "Hvor mange kan deltage i en AI-duel?",
+        "desc": "Vi har holdt forløb med kun 5 deltagere og andre foran 300 mennesker. Jo større gruppen er, jo mindre kommer hver enkelt naturligvis til orde. Workshoppen er dog meget fleksibel: Det afhænger af, hvordan facilitatoren styrer rummet. En lille gruppe giver en mere personlig oplevelse, mens en stor gruppe giver god energi."
+      },
+      "expertise": {
+        "title": "Skal jeg være ekspert for at holde en AI-duel?",
+        "desc": "Slet ikke. Facilitatorguiden er lavet, så alle interesserede kan holde en duel. Den gennemgår emnet, hvad der er på spil, og de værktøjer, du skal bruge til forløbet. Det hjælper, hvis du har prøvet sprogmodeller, men det er på ingen måde et krav."
+      },
+      "duration": {
+        "title": "Hvor lang tid varer en AI-duel?",
+        "desc": "De korteste forløb, vi har holdt, varede 20 til 30 minutter, og så bliver der mindre tid til snak. En god duel tager helst omkring 45 minutter. Med 1 t. 30 min. er det endnu bedre: Så kan I holde flere dueller og gå mere i dybden."
+      }
+    }
+  },
+  "news": {
+    "title": "Nyheder - Frankrig",
+    "count": "{count} nyheder",
+    "empty": "Ingen nyheder matcher dine filtre.",
+    "allYear": "Hele året",
+    "discover": "Læs mere",
+    "filters": {
+      "show": "Vis filtre",
+      "clear": "Ryd alle filtre"
+    },
+    "sort": {
+      "label": "Sortér efter",
+      "dateDesc": "Dato (nyeste først)",
+      "kindAsc": "Type (A til Å)"
+    },
+    "kinds": {
+      "resource": "Ressourcer",
+      "talk": "Oplæg",
+      "media": "Medier"
+    },
+    "subKinds": {
+      "comparia": "Arrangeret af Amphitheatre",
+      "blog": "Blogindlæg",
+      "kit": "Kommunikationspakke",
+      "podcast": "Podcast",
+      "webinar": "Webinar",
+      "event": "Arrangement",
+      "workshop": "Workshop",
+      "panel": "Panel",
+      "analyze": "Analyse",
+      "press": "Presse",
+      "video": "Video"
+    },
+    "links": {
+      "podcast": "Lyt til podcasten",
+      "webinar": "Se webinaret",
+      "press": "Læs artiklen",
+      "video": "Se videoen"
+    },
+    "bnf": {
+      "title": "compar:<span {props}>IA</span>-dagen",
+      "desc": "Se oplæggene fra vores dag om de etiske, kulturelle og miljømæssige spørgsmål omkring samtale-AI.",
+      "cta": "Se oplæggene",
+      "logoAlt": "AI Action Summit",
+      "coverAlt": "Anastasia Stasenko taler i et auditorium på BnF og viser et slide med en analyse af compar:IA-datasættet",
+      "talks": {
+        "title": "Oplæg",
+        "opening": "Åbning af dagen",
+        "alignment": "Tilpasning af modeller til fransktalendes brug",
+        "democracy": "Hvordan gør vi AI forenelig med demokratiet?",
+        "footprint": "Måling af generativ AI's påvirkning af miljøet",
+        "education": "Undervisning og uddannelse i generativ AI's tidsalder",
+        "future": "Mod en bæredygtig fremtid for fransksproget AI"
+      },
+      "workshops": {
+        "title": "Workshops",
+        "badge": "Workshop",
+        "battle": "AI-kampen",
+        "blackbox": "AI's sorte boks",
+        "modulix": "Modulix-læringsmodulerne",
+        "cafeia": "Café IA-workshop: en konstruktiv dialog om AI",
+        "consultation": "Resultater af borgerhøringen “Hvad er dine idéer til at bruge AI til gavn for fællesskabet?”"
+      },
+      "speakers": {
+        "title": "Talere",
+        "bancal": "Vicedirektør for Pix",
+        "bras": "Medleder af Atelier numérique",
+        "levisalles": "Medstifter af Latitudes",
+        "cattan": "Generalsekretær for Conseil national du numérique",
+        "cellard": "Forsker hos Datactivist",
+        "delassus": "Digitalchef i kulturministeriet",
+        "laymand": "Forskningschef hos make.org",
+        "luccioni": "AI & Climate Lead hos Hugging Face",
+        "mas": "Chief AI Officer hos Make.org",
+        "piwowarski": "Forskningsdirektør ved CNRS",
+        "rince": "Formand og medstifter af GenAI Impact",
+        "stasenko": "Medstifter af Pleias",
+        "termignon": "Produktansvarlig for compar:IA",
+        "tort": "Designer af læringsudfordringer hos Pix"
+      },
+      "about": {
+        "title": "Om compar:IA-dagen",
+        "event": "compar:IA-dagen fandt sted den 7. februar 2025 på BnF François-Mitterrand. Over 300 mennesker deltog fysisk, og omkring hundrede flere fulgte med via livestream.",
+        "goal": "Målet var at drøfte de etiske, kulturelle og miljømæssige spørgsmål omkring samtale-AI.",
+        "thanks": "Tusind tak til alle, der deltog, og til arrangementets partnere!"
+      }
+    }
+  },
+  "sitemap": {
+    "desc": "Alle sider på Amphitheatres hjemmeside.",
+    "title": "Oversigt over siden"
+  },
+  "components": {
+    "theme": {
+      "legend": "Vælg et tema for at tilpasse sidens udseende.",
+      "options": {
+        "dark": "Mørkt tema",
+        "light": "Lyst tema",
+        "system": "Systemtema",
+        "systemSub": "Brug systemindstillinger"
+      },
+      "title": "Visningsindstillinger"
+    }
+  },
+  "closeModal": "Luk vinduet",
+  "about": {
+    "title": "Om Amphitheatre",
+    "intro": "Amphitheatre er en chatbot-arena: Du sammenligner svarene fra to anonyme AI-modeller på dit eget sprog, og stemmerne bliver til åbne datasæt.",
+    "tags": {
+      "altedic": "Hvem står bag",
+      "partners": "Partnere",
+      "origins": "Baggrund",
+      "challenges": "Hvad står på spil",
+      "deploy": "Dit sprog"
+    },
+    "altedic": {
+      "title": "Drevet af ALT-EDIC"
+    },
+    "partners": {
+      "title": "Én partner pr. sprog",
+      "desc": "Hver arena drives sammen med en offentlig partner i landet, som kender sproget og de mennesker, der taler det.",
+      "language": "Sprog",
+      "open": "Åbn arenaen",
+      "france": {
+        "title": "Partnere bag den franske arena"
+      }
+    },
+    "origins": {
+      "title": "Født i Frankrig som compar:IA",
+      "desc": "Arenaen startede i 2024 i det franske kulturministerium (Ministère de la Culture) sammen med den tværministerielle digitaliseringsenhed (DINUM) under navnet compar:IA.",
+      "timeline": "Vigtige datoer"
+    },
+    "challenges": {
+      "title": "Derfor er det vigtigt"
+    },
+    "deploy": {
+      "title": "Få arenaen på dit sprog",
+      "desc": "Koden er åben, og metoden er afprøvet. Fortæl os om dit projekt, så planlægger vi lanceringen sammen.",
+      "country": {
+        "title": "Det bidrager dit land med",
+        "items": {
+          "1": "En offentlig myndighed, der driver arenaen og udbreder kendskabet til den",
+          "2": "Viden om sproget og kulturen",
+          "3": "Kontakt til skoler, forskere og lokale AI-udviklere",
+          "4": "Oversættelse og gennemgang af brugerfladen"
+        }
+      },
+      "altedic": {
+        "title": "Det bidrager ALT-EDIC med",
+        "items": {
+          "1": "Open source-platformen, klar til oversættelse",
+          "2": "Modellerne og målingen af deres energiforbrug",
+          "3": "Offentliggørelse af datasættene på Hugging Face",
+          "4": "Det franske holds metoder og materialer"
+        }
+      },
+      "form": {
+        "title": "Fortæl os om dit projekt",
+        "name": "Navn",
+        "org": "Organisation",
+        "country": "Land",
+        "language": "Sprog",
+        "email": "E-mail",
+        "message": "Besked",
+        "submit": "Send",
+        "note": "Når du sender, åbner din mailapp med beskeden klar til afsendelse.",
+        "subject": "Arenaen på {language}"
+      },
+      "github": "Se kildekoden på GitHub"
+    }
+  }
+}

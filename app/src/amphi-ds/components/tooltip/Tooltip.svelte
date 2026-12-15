@@ -53,7 +53,7 @@
     style={`--max-w: ${maxWidth}; --max-h: ${maxHeight}`}
   >
     <div class="overflow-auto">
-      {#if typeof content === 'string'}{content}{:else}{@render content?.(close)}{/if}
+      {#if typeof content === 'string'}{content}{:else}{@render content?.()}{/if}
       {@render children?.()}
     </div>
     <div

@@ -1,31 +1,38 @@
 <script lang="ts">
-  import { Dropdown } from '$components'
+  import { Dropdown } from '$ads'
   import { m } from '$lib/i18n/messages'
   import { getLocale } from '$lib/i18n/runtime'
   import { ALL_LOCALES, onLocaleChange } from '$lib/main'
-  import type { SvelteHTMLElements } from 'svelte/elements'
+  import type { ClassValue } from 'svelte/elements'
 
-  let { id, ...props }: { id: string } & SvelteHTMLElements['nav'] = $props()
+  let { class: className, compact = false }: { class?: ClassValue; compact?: boolean } = $props()
 
   const currentLocale = getLocale()
   const localeData = $derived(ALL_LOCALES.find((loc) => loc.code === currentLocale)!)
 </script>
 
-<nav {...props} class={['language-selector fr-translate fr-nav whitespace-nowrap', props.class]}>
+<div class={className}>
   <Dropdown
-    id="dropdown-{id}"
-    label={localeData.short}
+    icon="i-lu-languages"
     title={m['actions.selectLanguage']()}
-    buttonClass="fr-translate__btn rounded-sm!"
+    buttonClass="ads-btn-sm h-9 px-2.5 text-[13px]"
+    placement="bottom-end"
     closeOnSelect
+    teleport
   >
-    <ul class="fr-sidemenu__list">
+    {#snippet label()}
+      <!-- The short code saves room in the header between 992 and 1248px -->
+      <span class={compact ? 'xl:inline hidden' : ''}>{localeData.name}</span>
+      {#if compact}<span class="xl:hidden">{localeData.short}</span>{/if}
+    {/snippet}
+    <ul class="p-1 flex flex-col">
       {#each ALL_LOCALES as locale (locale.code)}
-        <li class="fr-sidemenu__item">
+        <li>
           <button
-            class="fr-sidemenu__link py-2! font-normal! font-sm!"
+            type="button"
+            class="ads-link-nav w-full"
             lang={locale.code}
-            aria-current={locale.code == currentLocale}
+            aria-current={locale.code === currentLocale || undefined}
             onclick={() => onLocaleChange(locale.code)}
           >
             {locale.long}
@@ -34,23 +41,4 @@
       {/each}
     </ul>
   </Dropdown>
-</nav>
-
-<style lang="postcss">
-  .language-selector {
-    :global(.fr-sidemenu__link) {
-      outline-offset: -2px;
-
-      &[aria-current]:not([aria-current='false']) {
-        --text-active-blue-france: var(--blue-france-main-525);
-        --border-active-blue-france: var(--blue-france-main-525);
-
-        &::before {
-          width: 4px;
-          top: 0;
-          bottom: 0;
-        }
-      }
-    }
-  }
-</style>
+</div>

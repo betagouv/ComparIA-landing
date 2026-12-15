@@ -1,52 +1,37 @@
 <script lang="ts">
+  import { localHref } from '$lib/main'
   import { resolve } from '$app/paths'
   import { SEOHead } from '$components'
   import { m } from '$lib/i18n/messages'
 
   const sections = [
-    { href: resolve('/'), label: m['seo.titles.home']() },
+    { href: localHref(resolve('/')), label: m['seo.titles.home']() },
+    { href: localHref(resolve('/about')), label: m['seo.titles.product']() },
+    { href: localHref(resolve('/faq')), label: m['seo.titles.faq']() },
+    { href: localHref(resolve('/datasets')), label: m['seo.titles.datasets']() },
     {
-      href: resolve('/product/[tab]', { tab: 'comparator' }),
-      label: m['seo.titles.product'](),
-      children: [
-        {
-          href: resolve('/product/[tab]', { tab: 'comparator' }),
-          label: m['seo.titles.comparator']()
-        },
-        { href: resolve('/product/[tab]', { tab: 'problem' }), label: m['seo.titles.problem']() },
-        {
-          href: resolve('/product/[tab]', { tab: 'community' }),
-          label: m['seo.titles.community']()
-        },
-        { href: resolve('/product/[tab]', { tab: 'history' }), label: m['seo.titles.history']() },
-        { href: resolve('/product/[tab]', { tab: 'faq' }), label: m['seo.titles.faq']() },
-        { href: resolve('/product/[tab]', { tab: 'partners' }), label: m['seo.titles.partners']() }
-      ]
-    },
-    { href: resolve('/datasets'), label: m['seo.titles.datasets']() },
-    {
-      href: resolve('/news'),
+      href: localHref(resolve('/news')),
       label: m['seo.titles.news'](),
-      children: [{ href: resolve('/news/bnf'), label: m['seo.titles.bnf']() }]
+      children: [{ href: localHref(resolve('/news/bnf')), label: m['seo.titles.bnf']() }]
     },
-    { href: resolve('/duel'), label: m['seo.titles.duel']() }
+    { href: localHref(resolve('/duel')), label: m['seo.titles.duel']() }
   ]
 </script>
 
 <SEOHead title={m['seo.titles.sitemap']()} />
 
-<main id="content" class="fr-container py-12">
-  <h1>{m['sitemap.title']()}</h1>
-  <p>{m['sitemap.desc']()}</p>
+<main id="content" tabindex="-1" class="py-12 mx-auto w-full max-w-[1100px] px-4 lg:px-6">
+  <h1 class="mb-4 font-serif text-4xl font-bold">{m['sitemap.title']()}</h1>
+  <p class="mb-6 text-base text-grey-800">{m['sitemap.desc']()}</p>
 
-  <ul>
+  <ul class="space-y-2 list-disc ps-5">
     {#each sections as section (section.label)}
       <li>
-        <a href={section.href}>{section.label}</a>
+        <a class="ads-link" href={section.href}>{section.label}</a>
         {#if section.children}
-          <ul>
+          <ul class="mt-2 space-y-2 list-disc ps-5">
             {#each section.children as child (child.href)}
-              <li><a href={child.href}>{child.label}</a></li>
+              <li><a class="ads-link" href={child.href}>{child.label}</a></li>
             {/each}
           </ul>
         {/if}

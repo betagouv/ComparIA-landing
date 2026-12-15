@@ -20,14 +20,13 @@
     ...props
   }: LinkProps<AsButton> = $props()
 
-  const external = $derived(!['/', '#'].some((c) => href.startsWith(c)))
+  // Only web links leave the site in a new tab: mailto: and tel: open an app, relative paths stay here
+  const external = $derived(/^https?:/i.test(href))
   const externalProps = $derived(
-    // FIXME ads: a11y (check mailto?)
     external
       ? {
           rel: 'noopener external',
-          target: '_blank',
-          title: m['a11y.externalLink']({ text: text || '' })
+          target: '_blank'
         }
       : {}
   )
@@ -59,7 +58,8 @@
     {@render content()}
   {/if}
   {#if icon && iconPos === 'end'}<Icon {icon} size={iconSize_} />{/if}
-  {#if external && !hideExternalIcon}
-    <span class="i-lu-external-link"></span>
+  {#if external}
+    {#if !hideExternalIcon}<span class="i-lu-external-link" aria-hidden="true"></span>{/if}
+    <span class="sr-only">{m['a11y.newWindow']()}</span>
   {/if}
 </a>

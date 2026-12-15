@@ -1,18 +1,37 @@
 import { m } from '$lib/i18n/messages'
-import sanitizeHtml from 'sanitize-html'
+// Our translations only use a few tags. A small allow-list keeps stray markup out
+// without shipping a full HTML sanitizer (about 55 KB compressed) to every visitor.
+const ALLOWED_TAGS: Record<string, string[]> = {
+  a: ['href', 'rel', 'target', 'title', 'class', 'aria-controls'],
+  span: ['class'],
+  p: [],
+  br: [],
+  strong: [],
+  em: [],
+  b: [],
+  i: [],
+  ul: [],
+  ol: [],
+  li: []
+}
+const TAG_RE = /<(\/?)([a-z][a-z0-9]*)\b([^<>]*)>/gi
+const ATTR_RE = /([a-z][\w-]*)\s*=\s*(?:"([^"]*)"|'([^']*)')/gi
+const SAFE_HREF_RE = /^(https?:|mailto:|\/|#)/i
 
 export function sanitize(html: string, allowLinks = true): string {
-  const options: sanitizeHtml.IOptions = {
-    allowedAttributes: {
-      span: ['class'],
-      a: ['href', 'rel', 'target', 'title', 'class', 'data-fr-opened', 'aria-controls'],
-      br: []
-    }
-  }
-  if (!allowLinks) {
-    options.allowedTags = sanitizeHtml.defaults.allowedTags.filter((tag) => tag !== 'a')
-  }
-  return sanitizeHtml(html, options)
+  return html.replace(TAG_RE, (_, close: string, name: string, attrs: string) => {
+    const tag = name.toLowerCase()
+    const allowedAttrs = ALLOWED_TAGS[tag]
+    if (!allowedAttrs || (tag === 'a' && !allowLinks)) return ''
+    if (close) return `</${tag}>`
+    const kept = [...attrs.matchAll(ATTR_RE)]
+      .map(([, key, double, single]) => [key.toLowerCase(), (double ?? single).trim()])
+      .filter(
+        ([key, value]) => allowedAttrs.includes(key) && (key !== 'href' || SAFE_HREF_RE.test(value))
+      )
+      .map(([key, value]) => ` ${key}="${value.replaceAll('"', '&quot;')}"`)
+    return `<${tag}${kept.join('')}>`
+  })
 }
 
 export function propsToAttrs(props: Record<string, unknown>): string {

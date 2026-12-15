@@ -49,7 +49,8 @@ export const FIELD_BASE_CLASS = 'ads-field'
 export function fieldClass(
   options: Pick<BaseFormFieldProps, 'size' | 'hideLabel'> & { inner?: boolean } = {}
 ) {
-  const { size = 'md', inner = false, hideLabel = false } = options
+  // `size` is accepted for parity with other form items but not used yet
+  const { inner = false, hideLabel = false } = options
   const classes = inner
     ? {
         container: 'items-center',
