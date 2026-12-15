@@ -27,9 +27,9 @@
     {
       title: m['footer.columns.legal'](),
       links: [
-        { href: arena('/legal'), text: m['footer.links.legal'](), external: true },
+        { href: arena('/legal_notice'), text: m['footer.links.legal'](), external: true },
         { href: arena('/terms'), text: m['footer.links.tos'](), external: true },
-        { href: arena('/privacy'), text: m['footer.links.privacy'](), external: true },
+        { href: arena('/privacy_policy'), text: m['footer.links.privacy'](), external: true },
         { href: arena('/accessibility'), text: m['footer.links.accessibility'](), external: true }
       ]
     },
@@ -41,7 +41,7 @@
           text: m['footer.links.sources'](),
           external: true
         },
-        { href: arena('/eco-design'), text: m['footer.links.rgesn'](), external: true },
+        { href: arena('/ecodesign'), text: m['footer.links.rgesn'](), external: true },
         {
           href: 'https://arene.comparia.beta.gouv.fr/statistics',
           text: m['footer.impact'](),
