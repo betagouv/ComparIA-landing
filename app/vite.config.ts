@@ -26,6 +26,19 @@ export default defineConfig({
       outdir: './src/lib/i18n',
       // `url` first so each language has its own address and can be indexed on its own.
       strategy: ['url', 'cookie', 'preferredLanguage', 'baseLocale'],
+      // Every language lives under the reserved `/lang` prefix, French included:
+      // no landing address can collide with the Instance paths of the platform
+      // (`/fr`, `/da`, `/stg`, ...), and an Instance could take `/en` later on.
+      urlPatterns: [
+        {
+          pattern: ':protocol://:domain(.*)::port?/:path(.*)?',
+          localized: [
+            ['fr', ':protocol://:domain(.*)::port?/lang/fr/:path(.*)?'],
+            ['en', ':protocol://:domain(.*)::port?/lang/en/:path(.*)?'],
+            ['da', ':protocol://:domain(.*)::port?/lang/da/:path(.*)?']
+          ]
+        }
+      ],
       emitTsDeclarations: true
     })
   ],
