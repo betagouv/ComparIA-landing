@@ -9,8 +9,9 @@ export type LocaleOption = {
 }
 type AnyLocale = (typeof ALL_LOCALES)[number]['code']
 
-// Same origin behind a reverse proxy by default, or a full URL when the arena is deployed apart.
-export const ARENA_URL = env.PUBLIC_ARENA_URL || '/arena'
+// The arena is the `fr` Instance of the platform: same origin behind a reverse proxy
+// by default, or a full URL when it is deployed apart.
+export const ARENA_URL = env.PUBLIC_ARENA_URL || '/fr'
 export const ALL_LOCALES = [
   { code: 'fr', short: 'FR', long: 'FR - Français', name: 'Français' },
   { code: 'en', short: 'EN', long: 'EN - English', name: 'English' },
