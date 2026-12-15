@@ -35,9 +35,10 @@ resources:
 
 ## -- App config, passed to the container as plain env vars.
 config:
-  ## -- Where the arena app (the comparia chart) is served: a relative path when both sit
-  ## behind the same reverse proxy/Ingress, or a full URL if the arena app is on its own origin.
-  arenaUrl: /arena
+  ## -- Where the arena app is served: the `fr` Instance path of the Amphitheatre
+  ## platform by default, a relative path when both sit behind the same reverse
+  ## proxy/Ingress, or a full URL if the arena app is on its own origin.
+  arenaUrl: /fr
   ## -- Left empty, the Matomo tracker is left out of the page.
   matomoUrl: ""
   matomoId: ""

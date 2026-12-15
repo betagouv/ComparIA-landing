@@ -28,14 +28,14 @@ tests:
           path: spec.template.spec.serviceAccountName
           value: RELEASE-NAME-comparia-landing
 
-  - it: defaults PUBLIC_ARENA_URL to /arena and leaves Matomo/git commit unset
+  - it: defaults PUBLIC_ARENA_URL to /fr and leaves Matomo/git commit unset
     template: deployment.yaml
     asserts:
       - contains:
           path: spec.template.spec.containers[0].env
           content:
             name: PUBLIC_ARENA_URL
-            value: /arena
+            value: /fr
       - notContains:
           path: spec.template.spec.containers[0].env
           content:
