@@ -18,7 +18,7 @@
   },
   "datasets": {
     "access": {
-      "catch": "Editeurs de modèles, chercheurs, chercheuses, entreprises, à vous de jouer !",
+      "catch": "Editeurs de modèles, chercheurs, chercheuses, entreprises, à vous de jouer !",
       "desc": "Les questions et préférences posées sur la plateforme sont majoritairement en français et reflètent des usages réels et non contraints. Ces jeux de données sont accessibles sur <a {linkProps}>data.gouv</a> et Hugging Face.",
       "repos": {
         "arena": {
@@ -43,7 +43,7 @@
         "method": "En savoir plus sur la méthodologie"
       },
       "desc": "Exemples de réutilisation des jeux de données Amphitheatre",
-      "title": "Comment ces données sont-elles utilisées ?"
+      "title": "Comment ces données sont-elles utilisées ?"
     },
     "title": "Jeux de données",
     "list": {
@@ -52,7 +52,7 @@
       "updated": "Mis à jour le {date}",
       "earlier": "Publications précédentes",
       "missing": {
-        "title": "Votre langue manque ?",
+        "title": "Votre langue manque ?",
         "desc": "Chaque nouvelle arène apporte son propre jeu de données.",
         "cta": "Déployer l’arène"
       }
@@ -69,7 +69,7 @@
       },
       "reactions": {
         "title": "Réactions",
-        "desc": "Les « j’aime » et « je n’aime pas » sur une réponse, donnés pendant la discussion."
+        "desc": "Les « j’aime » et « je n’aime pas » sur une réponse, donnés pendant la discussion."
       },
       "privacy": {
         "title": "Sans données personnelles",
@@ -77,31 +77,31 @@
       }
     },
     "contact": {
-      "title": "Vous utilisez les données ?"
+      "title": "Vous utilisez les données ?"
     }
   },
   "duel": {
     "faq": {
       "contact": "Nous contacter pour en savoir plus",
       "duration": {
-        "desc": "Les sessions les plus courtes que nous avons menées ont duré 20 à 30 minutes, mais cela limite un peu l’interactivité. Idéalement, un bon duel prend environ 45 minutes. Et si l’on dispose d’1h30, c’est encore mieux : cela permet d’enchaîner plusieurs duels et d’entrer plus en profondeur dans les discussions.",
-        "title": "Combien de temps dure une session des Duels ?"
+        "desc": "Les sessions les plus courtes que nous avons menées ont duré 20 à 30 minutes, mais cela limite un peu l’interactivité. Idéalement, un bon duel prend environ 45 minutes. Et si l’on dispose d’1h30, c’est encore mieux : cela permet d’enchaîner plusieurs duels et d’entrer plus en profondeur dans les discussions.",
+        "title": "Combien de temps dure une session des Duels ?"
       },
       "expertise": {
-        "desc": "Pas du tout ! Le guide facilitateur est conçu pour permettre à toute personne intéressée d’animer un duel. Il fournit les éléments clés pour comprendre le sujet, les enjeux et les outils nécessaires au bon déroulement de l’exercice. Bien sûr, avoir déjà expérimenté un peu avec des modèles de langage peut aider, mais ce n’est en aucun cas indispensable.",
-        "title": "Faut-il être expert du sujet pour faciliter un Duel de l’IA ?"
+        "desc": "Pas du tout ! Le guide facilitateur est conçu pour permettre à toute personne intéressée d’animer un duel. Il fournit les éléments clés pour comprendre le sujet, les enjeux et les outils nécessaires au bon déroulement de l’exercice. Bien sûr, avoir déjà expérimenté un peu avec des modèles de langage peut aider, mais ce n’est en aucun cas indispensable.",
+        "title": "Faut-il être expert du sujet pour faciliter un Duel de l’IA ?"
       },
       "size": {
-        "desc": "Nous avons déjà animé des sessions avec seulement 5 participants, mais aussi devant 300 personnes. Bien sûr, plus le groupe est grand, moins chacun a l’occasion de s’exprimer individuellement. Cela dit, l’atelier reste très flexible : tout dépend de la capacité du facilitateur à gérer le public. Avec un petit groupe, l’expérience est plus personnalisée ; avec un grand nombre de participants, l’énergie et la dynamique sont particulièrement intéressantes.",
-        "title": "Combien de personnes peuvent participer à une session des Duels de l’IA ?"
+        "desc": "Nous avons déjà animé des sessions avec seulement 5 participants, mais aussi devant 300 personnes. Bien sûr, plus le groupe est grand, moins chacun a l’occasion de s’exprimer individuellement. Cela dit, l’atelier reste très flexible : tout dépend de la capacité du facilitateur à gérer le public. Avec un petit groupe, l’expérience est plus personnalisée ; avec un grand nombre de participants, l’énergie et la dynamique sont particulièrement intéressantes.",
+        "title": "Combien de personnes peuvent participer à une session des Duels de l’IA ?"
       },
       "title": "Foire aux questions"
     },
     "format": {
       "access": "Accès à Amphitheatre et des supports fournis",
-      "duration": "Durée : 45min à 1h30",
+      "duration": "Durée : 45min à 1h30",
       "place": "Format présentiel ou en ligne",
-      "title": "Les <span {props}>Duels de l’IA</span> : un format d’<span {props}>atelier</span> ouvert à tout public, pour découvrir les coulisses des IA génératives et réfléchir à leur <span {props}>impact environnemental</span>.",
+      "title": "Les <span {props}>Duels de l’IA</span> : un format d’<span {props}>atelier</span> ouvert à tout public, pour découvrir les coulisses des IA génératives et réfléchir à leur <span {props}>impact environnemental</span>.",
       "turnkey": "Atelier clé en main, accessible et interactif"
     },
     "guide": {
@@ -116,7 +116,7 @@
       "alt": "Présentation publique d’Amphitheatre dans une salle bondée",
       "cta": "Recevoir le kit facilitateur",
       "desc": "Organisez un <strong>Duel de l’IA</strong> dans votre établissement, association ou entreprise en devenant facilitateur",
-      "title": "Vous souhaitez <span {props}>sensibiliser votre public</span> à l’impact environnemental de l’IA générative ?"
+      "title": "Vous souhaitez <span {props}>sensibiliser votre public</span> à l’impact environnemental de l’IA générative ?"
     },
     "publics": {
       "associations": {
@@ -132,7 +132,7 @@
         "desc": "Pour découvrir concrètement les coulisses de l’IA.",
         "title": "Collèges et Lycées"
       },
-      "title": "Pour quels publics ?",
+      "title": "Pour quels publics ?",
       "universities": {
         "desc": "Pour enrichir les discussions sur l’innovation et le développement durable.",
         "title": "Universités"
@@ -149,9 +149,9 @@
         "duration": "(10-15min)",
         "title": "Débat final"
       },
-      "desc": "Durée approximative : 60 minutes",
+      "desc": "Durée approximative : 60 minutes",
       "duel": {
-        "desc": "Les participants posent la même question à deux modèles d’IA anonymes : un « grand » et un « petit » modèle.",
+        "desc": "Les participants posent la même question à deux modèles d’IA anonymes : un « grand » et un « petit » modèle.",
         "duration": "(10-15min)",
         "title": "Le duel"
       },
@@ -161,7 +161,7 @@
         "title": "Introduction"
       },
       "reveal": {
-        "desc": "Choc pédagogique et découverte des caractéristiques techniques des modèles : « meilleure réponse » ne rime pas toujours avec « sobriété environnementale » !",
+        "desc": "Choc pédagogique et découverte des caractéristiques techniques des modèles : « meilleure réponse » ne rime pas toujours avec « sobriété environnementale » !",
         "duration": "(10min)",
         "title": "Révélation des modèles"
       },
@@ -192,8 +192,8 @@
     "datasets": {
       "questions": {
         "1": {
-          "desc": "<p>Les questions que vous posez, les réponses des deux modèles et le vote que vous exprimez sont enregistrés. C’est la raison d’être du service : produire des données de préférence en libre accès.</p><p>Avant publication, un modèle passe les conversations en revue pour repérer celles qui contiennent des données personnelles ou sensibles. <strong>Ces conversations sont écartées du jeu de données public</strong>, mais elles sont conservées dans un jeu de données réservé à la recherche. Il n’y a donc pas d’anonymisation du texte : une conversation est publiée telle quelle, ou pas publiée.</p><p>Ce filtre est une sécurité, pas une garantie. <strong>Amphitheatre ne peut pas deviner ce que vous écrivez dans l’invite</strong> : n’y saisissez aucune information permettant de vous identifier ou d’identifier un tiers, et n’y collez ni coordonnées, ni document confidentiel.</p>",
-          "title": "Que deviennent mes conversations ?"
+          "desc": "<p>Les questions que vous posez, les réponses des deux modèles et le vote que vous exprimez sont enregistrés. C’est la raison d’être du service : produire des données de préférence en libre accès.</p><p>Avant publication, un modèle passe les conversations en revue pour repérer celles qui contiennent des données personnelles ou sensibles. <strong>Ces conversations sont écartées du jeu de données public</strong>, mais elles sont conservées dans un jeu de données réservé à la recherche. Il n’y a donc pas d’anonymisation du texte : une conversation est publiée telle quelle, ou pas publiée.</p><p>Ce filtre est une sécurité, pas une garantie. <strong>Amphitheatre ne peut pas deviner ce que vous écrivez dans l’invite</strong> : n’y saisissez aucune information permettant de vous identifier ou d’identifier un tiers, et n’y collez ni coordonnées, ni document confidentiel.</p>",
+          "title": "Que deviennent mes conversations ?"
         },
         "2": {
           "desc": "<p>Les données de préférence servent à améliorer les modèles lors d'entraînements futurs.</p><p>En comparant à l'aveugle les réponses de deux modèles, les utilisateurs d’Amphitheatre expriment leurs préférences, indiquant ainsi quelles réponses sont les plus pertinentes. Ces données de préférence peuvent être utilisées pour affiner l'alignement des modèles, c'est-à-dire pour les entraîner à générer des réponses plus conformes aux attentes et aux préférences des utilisateurs.</p><p>Il s'agit d'un processus itératif, où le modèle apprend progressivement à générer de meilleures réponses en fonction des retours formulés par les humains sur la qualité des réponses. En étant exposés à des données de préférence, les modèles apprennent à les intégrer dans leur processus de génération de réponses.</p>",
@@ -213,16 +213,16 @@
     "ecology": {
       "questions": {
         "1": {
-          "title": "Comment les indicateurs écologiques sont-ils calculés ?",
-          "desc": "<p>Amphitheatre utilise la méthodologie <a target='_blank' href='https://ecologits.ai/latest/'><strong>EcoLogits</strong> (GenAI Impact)</a>, qui applique les principes de l’analyse du cycle de vie (ACV) conformément à la norme ISO 14044. Elle couvre pour l’instant deux postes : <strong>l’inférence</strong>, c’est-à-dire l’usage du modèle pour répondre, et <strong>la fabrication des cartes graphiques</strong> (extraction des matières, production, transport).</p><p>Le calcul de l’énergie part du nombre de <strong>paramètres actifs</strong> du modèle et du nombre de <strong>jetons produits</strong>. Une régression, calée sur les mesures publiques du <em>ML.ENERGY Leaderboard</em>, donne l’énergie que la carte graphique dépense par jeton. S’y ajoute la part du serveur qui héberge le modèle, puis le tout est multiplié par le <strong>PUE</strong> du centre de données, qui tient compte du refroidissement et des pertes.</p><p>Le matériel de référence est celui des centres de données : une carte NVIDIA H100 de 80 Go, un serveur de 8 cartes tirant 1,2 kW, une durée de vie de trois ans et un traitement par lots de 64 requêtes en parallèle. Le nombre de cartes retenu dépend de la mémoire qu’exige le modèle.</p><p>L’équivalent CO₂ se déduit ensuite de cette consommation électrique, en la multipliant par le facteur d’émission du mix électrique du pays où tourne le modèle.</p><p>Pour les modèles propriétaires, dont la taille n’est pas publiée, EcoLogits raisonne sur une fourchette : les chiffres affichés sont alors des estimations, signalées comme telles.</p><p>Il est important de noter que les méthodes d’évaluation de l’impact environnemental de l’IA sont encore en construction.</p>"
+          "title": "Comment les indicateurs écologiques sont-ils calculés ?",
+          "desc": "<p>Amphitheatre utilise la méthodologie <a target='_blank' href='https://ecologits.ai/latest/'><strong>EcoLogits</strong> (GenAI Impact)</a>, qui applique les principes de l’analyse du cycle de vie (ACV) conformément à la norme ISO 14044. Elle couvre pour l’instant deux postes : <strong>l’inférence</strong>, c’est-à-dire l’usage du modèle pour répondre, et <strong>la fabrication des cartes graphiques</strong> (extraction des matières, production, transport).</p><p>Le calcul de l’énergie part du nombre de <strong>paramètres actifs</strong> du modèle et du nombre de <strong>jetons produits</strong>. Une régression, calée sur les mesures publiques du <em>ML.ENERGY Leaderboard</em>, donne l’énergie que la carte graphique dépense par jeton. S’y ajoute la part du serveur qui héberge le modèle, puis le tout est multiplié par le <strong>PUE</strong> du centre de données, qui tient compte du refroidissement et des pertes.</p><p>Le matériel de référence est celui des centres de données : une carte NVIDIA H100 de 80 Go, un serveur de 8 cartes tirant 1,2 kW, une durée de vie de trois ans et un traitement par lots de 64 requêtes en parallèle. Le nombre de cartes retenu dépend de la mémoire qu’exige le modèle.</p><p>L’équivalent CO₂ se déduit ensuite de cette consommation électrique, en la multipliant par le facteur d’émission du mix électrique du pays où tourne le modèle.</p><p>Pour les modèles propriétaires, dont la taille n’est pas publiée, EcoLogits raisonne sur une fourchette : les chiffres affichés sont alors des estimations, signalées comme telles.</p><p>Il est important de noter que les méthodes d’évaluation de l’impact environnemental de l’IA sont encore en construction.</p>"
         },
         "2": {
-          "title": "Que veut dire la classe énergétique d’un modèle ?",
-          "desc": "<p>Chaque modèle reçoit une classe de <strong>A</strong> à <strong>F</strong>, sur le principe des étiquettes énergie de l’électroménager. Elle repose sur un seul chiffre : l’énergie qu’il faut pour produire un million de jetons.</p><ul><li><strong>A</strong> : moins de 100 Wh</li><li><strong>B</strong> : de 100 à 300 Wh</li><li><strong>C</strong> : de 300 à 1 000 Wh</li><li><strong>D</strong> : de 1 000 à 3 000 Wh</li><li><strong>E</strong> : de 3 000 à 10 000 Wh</li><li><strong>F</strong> : plus de 10 000 Wh</li></ul><p>La classe dépend surtout de la taille du modèle et de son architecture. Un modèle <em>dense</em> mobilise tous ses paramètres à chaque réponse. Un modèle à <em>mélange d’experts</em> n’en active qu’une partie : à taille totale égale, il consomme donc moins.</p><p>Cette classe est là pour aider à choisir. Pour beaucoup de tâches courantes, un modèle classé A ou B répond aussi bien qu’un modèle classé E, pour une fraction de l’énergie.</p>"
+          "title": "Que veut dire la classe énergétique d’un modèle ?",
+          "desc": "<p>Chaque modèle reçoit une classe de <strong>A</strong> à <strong>F</strong>, sur le principe des étiquettes énergie de l’électroménager. Elle repose sur un seul chiffre : l’énergie qu’il faut pour produire un million de jetons.</p><ul><li><strong>A</strong> : moins de 100 Wh</li><li><strong>B</strong> : de 100 à 300 Wh</li><li><strong>C</strong> : de 300 à 1 000 Wh</li><li><strong>D</strong> : de 1 000 à 3 000 Wh</li><li><strong>E</strong> : de 3 000 à 10 000 Wh</li><li><strong>F</strong> : plus de 10 000 Wh</li></ul><p>La classe dépend surtout de la taille du modèle et de son architecture. Un modèle <em>dense</em> mobilise tous ses paramètres à chaque réponse. Un modèle à <em>mélange d’experts</em> n’en active qu’une partie : à taille totale égale, il consomme donc moins.</p><p>Cette classe est là pour aider à choisir. Pour beaucoup de tâches courantes, un modèle classé A ou B répond aussi bien qu’un modèle classé E, pour une fraction de l’énergie.</p>"
         },
         "3": {
-          "title": "Combien de cartes graphiques faut-il pour faire tourner un modèle ?",
-          "desc": "<p>Amphitheatre affiche, pour chaque modèle, le matériel qu’il faudrait pour le faire tourner : un smartphone, un ordinateur portable, une station de travail avec une carte graphique, ou un serveur avec plusieurs cartes.</p><p>L’estimation part de la mémoire dont le modèle a besoin pour charger ses paramètres, puis la divise par 80 Go, la mémoire d’une carte NVIDIA H100, la référence des centres de données. Un modèle qui demande 320 Go tient ainsi sur quatre cartes.</p><p>C’est un ordre de grandeur, pas une configuration de production : le calcul ne compte ni la mémoire prise par le contexte, ni les copies du modèle déployées pour absorber le trafic. Il donne surtout une idée concrète de ce que « grand modèle » veut dire, et de ce qui reste utilisable sur une machine ordinaire.</p>"
+          "title": "Combien de cartes graphiques faut-il pour faire tourner un modèle ?",
+          "desc": "<p>Amphitheatre affiche, pour chaque modèle, le matériel qu’il faudrait pour le faire tourner : un smartphone, un ordinateur portable, une station de travail avec une carte graphique, ou un serveur avec plusieurs cartes.</p><p>L’estimation part de la mémoire dont le modèle a besoin pour charger ses paramètres, puis la divise par 80 Go, la mémoire d’une carte NVIDIA H100, la référence des centres de données. Un modèle qui demande 320 Go tient ainsi sur quatre cartes.</p><p>C’est un ordre de grandeur, pas une configuration de production : le calcul ne compte ni la mémoire prise par le contexte, ni les copies du modèle déployées pour absorber le trafic. Il donne surtout une idée concrète de ce que « grand modèle » veut dire, et de ce qui reste utilisable sur une machine ordinaire.</p>"
         },
         "4": {
           "title": "Les indicateurs écologiques tiennent-ils compte du mix énergétique des différents pays ?",
@@ -239,7 +239,7 @@
       "questions": {
         "1": {
           "desc": "<p>Oui, l'internationalisation d’Amphitheatre est en cours. Nous commençons par un élargissement à trois pays pilotes : la Lituanie, la Suède et le Danemark. Cette première phase permet de tester l’approche et d'adapter l’interface à différents contextes linguistiques et culturels européens. À terme, le cercle pourra s'étendre à davantage de langues européennes selon les retours d'expérience de ces pays pilotes. L'objectif est de construire progressivement un véritable commun numérique européen pour l'évaluation humaine des IA conversationelles, avec une gouvernance collaborative qui reste encore à définir entre les différents pays participants.</p>",
-          "title": "Amphitheatre s’est d’abord concentré sur le français : y a-t-il des plans pour d'autres langues européennes ?"
+          "title": "Amphitheatre s’est d’abord concentré sur le français : y a-t-il des plans pour d'autres langues européennes ?"
         },
         "2": {
           "desc": "<p>Le développement d’un plateforme européenne de comparaison des modèles d’IA conversationnelle offre plusieurs avantages concrets. Elle permet de collecter des données de préférence reflétant les besoins réels des utilisateurs européens, améliorant ainsi la pertinence des modèles pour ce public. Elle garantit ainsi une meilleure représentation des langues et cultures européennes, souvent sous-représentées dans les évaluations globales dominées par l'anglais. Elle assure aussi une conformité avec les réglementations européennes (RGPD, AI Act) et intègre des critères d'évaluation alignés sur les priorités européennes comme la durabilité environnementale et la transparence algorithmique. Enfin, elle favorise l'émergence d'un écosystème d'IA européen compétitif et autonome.</p>",
@@ -251,8 +251,8 @@
     "models": {
       "questions": {
         "1": {
-          "desc": "<p>Le classement repose sur les votes des utilisateurs, et sur rien d’autre. À chaque duel, deux modèles répondent à l’aveugle et vous désignez celui que vous préférez.</p><p>Ces duels alimentent un modèle statistique de <strong>Bradley-Terry</strong>, qui attribue à chaque modèle le niveau expliquant au mieux l’ensemble des duels observés, exprimé sous forme de score Elo comme aux échecs. Chaque score est assorti d’un <strong>intervalle de confiance</strong> : un modèle peu affronté a un rang bien plus incertain qu’un modèle jugé des milliers de fois.</p><p>Le classement s’affiche par défaut avec le <strong>contrôle de style</strong>, qui neutralise l’effet des habitudes de présentation, longueur de la réponse ou mise en forme, pour ne comparer que le fond. Vous pouvez désactiver ce contrôle et voir le classement brut.</p><p>Il mesure une préférence humaine sur des usages réels, en langue européenne. Ce n’est pas un test de connaissances : un modèle en tête ici peut être devancé sur un examen technique.</p>",
-          "title": "Comment le classement Amphitheatre est-il calculé ?"
+          "desc": "<p>Le classement repose sur les votes des utilisateurs, et sur rien d’autre. À chaque duel, deux modèles répondent à l’aveugle et vous désignez celui que vous préférez.</p><p>Ces duels alimentent un modèle statistique de <strong>Bradley-Terry</strong>, qui attribue à chaque modèle le niveau expliquant au mieux l’ensemble des duels observés, exprimé sous forme de score Elo comme aux échecs. Chaque score est assorti d’un <strong>intervalle de confiance</strong> : un modèle peu affronté a un rang bien plus incertain qu’un modèle jugé des milliers de fois.</p><p>Le classement s’affiche par défaut avec le <strong>contrôle de style</strong>, qui neutralise l’effet des habitudes de présentation, longueur de la réponse ou mise en forme, pour ne comparer que le fond. Vous pouvez désactiver ce contrôle et voir le classement brut.</p><p>Il mesure une préférence humaine sur des usages réels, en langue européenne. Ce n’est pas un test de connaissances : un modèle en tête ici peut être devancé sur un examen technique.</p>",
+          "title": "Comment le classement Amphitheatre est-il calculé ?"
         },
         "2": {
           "desc": "<p>Nous choisissons les modèles en fonction de leur popularité, de leur diversité et de la pertinence pour les utilisateurs. Nous veillons particulièrement à rendre accessibles des modèles dits <em>open weights</em> (semi-ouverts) et de taille différentes.</p>",
@@ -281,23 +281,23 @@
     "usage": {
       "questions": {
         "1": {
-          "desc": "<p>Oui, si vous activez la <strong>recherche web</strong> avant d’envoyer votre question dans l’arène. Les deux modèles reçoivent alors les mêmes extraits de pages trouvées en ligne, avec leurs adresses, et s’appuient dessus pour répondre. Les sources consultées s’affichent sous votre message.</p><p>Sans la recherche web, les modèles répondent uniquement à partir de ce qu’ils ont appris pendant leur entraînement : ils ne vérifient rien en ligne, et les faits récents ou très précis peuvent manquer.</p><p>La recherche web ajoute du texte à la requête envoyée aux modèles. Elle augmente donc le nombre de jetons traités, et avec lui l’énergie affichée dans le bilan.</p>",
-          "title": "Les modèles peuvent-ils chercher sur le web ?"
+          "desc": "<p>Oui, si vous activez la <strong>recherche web</strong> avant d’envoyer votre question dans l’arène. Les deux modèles reçoivent alors les mêmes extraits de pages trouvées en ligne, avec leurs adresses, et s’appuient dessus pour répondre. Les sources consultées s’affichent sous votre message.</p><p>Sans la recherche web, les modèles répondent uniquement à partir de ce qu’ils ont appris pendant leur entraînement : ils ne vérifient rien en ligne, et les faits récents ou très précis peuvent manquer.</p><p>La recherche web ajoute du texte à la requête envoyée aux modèles. Elle augmente donc le nombre de jetons traités, et avec lui l’énergie affichée dans le bilan.</p>",
+          "title": "Les modèles peuvent-ils chercher sur le web ?"
         },
         "2": {
-          "desc": "<p>Pas les yeux fermés. Un modèle de langage produit le texte le plus <em>vraisemblable</em>, pas le plus <em>exact</em>. Il peut affirmer une chose fausse avec le même aplomb qu’une chose vraie, inventer une date, une citation ou une référence. C’est ce qu’on appelle une <strong>hallucination</strong>, et aucun modèle n’en est exempt.</p><p>La recherche web réduit le risque sans le supprimer. Le modèle s’appuie alors sur des pages réelles, mais il peut les lire de travers, en tirer une conclusion qu’elles ne portent pas, ou tomber sur une source elle-même fausse. Les sources s’affichent précisément pour que vous puissiez vérifier.</p><p>C’est aussi ce que le comparateur rend visible : quand deux modèles répondent à la même question et se contredisent, au moins l’un des deux a tort. Cette divergence rappelle utilement qu’une réponse assurée n’est pas une réponse vérifiée.</p>",
-          "title": "Puis-je faire confiance aux réponses ?"
+          "desc": "<p>Pas les yeux fermés. Un modèle de langage produit le texte le plus <em>vraisemblable</em>, pas le plus <em>exact</em>. Il peut affirmer une chose fausse avec le même aplomb qu’une chose vraie, inventer une date, une citation ou une référence. C’est ce qu’on appelle une <strong>hallucination</strong>, et aucun modèle n’en est exempt.</p><p>La recherche web réduit le risque sans le supprimer. Le modèle s’appuie alors sur des pages réelles, mais il peut les lire de travers, en tirer une conclusion qu’elles ne portent pas, ou tomber sur une source elle-même fausse. Les sources s’affichent précisément pour que vous puissiez vérifier.</p><p>C’est aussi ce que le comparateur rend visible : quand deux modèles répondent à la même question et se contredisent, au moins l’un des deux a tort. Cette divergence rappelle utilement qu’une réponse assurée n’est pas une réponse vérifiée.</p>",
+          "title": "Puis-je faire confiance aux réponses ?"
         },
         "3": {
-          "desc": "<p><strong>Avec la recherche web activée, oui.</strong> Les modèles reçoivent alors des extraits de pages avec leurs adresses, et peuvent renvoyer vers elles. Les sources consultées s’affichent aussi sous votre message, pour que vous puissiez les vérifier vous-même.</p><p><strong>Sans la recherche web, non.</strong> Un modèle de langage seul est <strong>incapable de citer les sources</strong> qui ont servi à produire sa réponse. Il prédit le mot suivant le plus probable à partir de la distribution statistique de ses données d’entraînement. Il peut synthétiser des informations venues de milliers de textes, mais il ne garde aucune trace de leur origine. S’il vous donne malgré tout une référence, elle peut être inventée.</p><p>C’est le principe de la <strong>Génération Augmentée par Récupération (RAG)</strong>, dont la recherche web d’Amphitheatre est une forme : donner au modèle des documents extérieurs au moment de répondre, pour qu’il s’appuie dessus et puisse les citer.</p>",
-          "title": "Les modèles peuvent-ils citer leurs sources ?"
+          "desc": "<p><strong>Avec la recherche web activée, oui.</strong> Les modèles reçoivent alors des extraits de pages avec leurs adresses, et peuvent renvoyer vers elles. Les sources consultées s’affichent aussi sous votre message, pour que vous puissiez les vérifier vous-même.</p><p><strong>Sans la recherche web, non.</strong> Un modèle de langage seul est <strong>incapable de citer les sources</strong> qui ont servi à produire sa réponse. Il prédit le mot suivant le plus probable à partir de la distribution statistique de ses données d’entraînement. Il peut synthétiser des informations venues de milliers de textes, mais il ne garde aucune trace de leur origine. S’il vous donne malgré tout une référence, elle peut être inventée.</p><p>C’est le principe de la <strong>Génération Augmentée par Récupération (RAG)</strong>, dont la recherche web d’Amphitheatre est une forme : donner au modèle des documents extérieurs au moment de répondre, pour qu’il s’appuie dessus et puisse les citer.</p>",
+          "title": "Les modèles peuvent-ils citer leurs sources ?"
         },
         "4": {
-          "desc": "<p>Vous avez posé la question suivante “explique-moi la motion de censure à l'œuvre actuellement en France à l'Assemblée nationale et cite-moi tes sources” et avez été déçu·e des réponses ? C’est normal…</p><p><strong>Les modèles d'IA conversationnels “bruts” ne peuvent pas répondre aux questions sur l'actualité la plus récente.</strong> Ils sont entraînés sur des ensembles de données statiques et ne peuvent pas interagir avec le web ou ouvrir des liens. Ils n'ont pas la capacité de se mettre à jour en temps réel avec les événements qui se déroulent dans le monde. Les informations auxquelles le modèle a accès sont limitées à la date de son dernier entraînement.</p><p>Par conséquent, si vous posez une question sur un fait d’actualité récent, le modèle s'appuiera sur des informations potentiellement obsolètes, risquant de générer des réponses inexactes.</p><p>Dans le cas de Perplexity, Copilot ou ChatGPT, les modèles d’IA conversationnelle dits “bruts” sont associés à d’autres briques technologiques qui permettent de se connecter à internet pour accéder à des informations en temps réel. On parle alors “d’agents conversationnels”.</p><p>Sur Amphitheatre, activez la recherche web avant d’envoyer votre question : les modèles reçoivent alors des extraits de pages récentes et peuvent répondre sur l’actualité. Sans cette option, ils restent limités à leurs données d’entraînement.</p>",
+          "desc": "<p>Vous avez posé la question suivante “explique-moi la motion de censure à l'œuvre actuellement en France à l'Assemblée nationale et cite-moi tes sources” et avez été déçu·e des réponses ? C’est normal…</p><p><strong>Les modèles d'IA conversationnels “bruts” ne peuvent pas répondre aux questions sur l'actualité la plus récente.</strong> Ils sont entraînés sur des ensembles de données statiques et ne peuvent pas interagir avec le web ou ouvrir des liens. Ils n'ont pas la capacité de se mettre à jour en temps réel avec les événements qui se déroulent dans le monde. Les informations auxquelles le modèle a accès sont limitées à la date de son dernier entraînement.</p><p>Par conséquent, si vous posez une question sur un fait d’actualité récent, le modèle s'appuiera sur des informations potentiellement obsolètes, risquant de générer des réponses inexactes.</p><p>Dans le cas de Perplexity, Copilot ou ChatGPT, les modèles d’IA conversationnelle dits “bruts” sont associés à d’autres briques technologiques qui permettent de se connecter à internet pour accéder à des informations en temps réel. On parle alors “d’agents conversationnels”.</p><p>Sur Amphitheatre, activez la recherche web avant d’envoyer votre question : les modèles reçoivent alors des extraits de pages récentes et peuvent répondre sur l’actualité. Sans cette option, ils restent limités à leurs données d’entraînement.</p>",
           "title": "Si je pose une question sur l’actualité la plus récente, le modèle peut-il répondre ?"
         },
         "5": {
-          "desc": "<p>Si vous intégrez une URL dans une requête, le modèle conversationnel ne peut pas y accéder directement. Les modèles de langage traitent le texte de la requête mais n'ont pas la capacité d'interagir avec le web ou d'ouvrir des liens. Ils sont entraînés sur un ensemble de données textuelles fixes et leurs réponses reposent sur ces données d’entraînement. Lorsqu'une question est posées, les modèles utilisent cet entraînement pour générer une réponse mais ne peuvent pas accéder à de nouvelles informations en ligne.</p><p>Par analogie, imaginez un étudiant passant un examen sans accès à internet. Il peut utiliser ses connaissances acquises pour répondre aux questions, mais ne peut pas consulter de sites web pour obtenir des informations supplémentaires.</p><p>La recherche web change en partie la donne : activée, elle fournit aux modèles le contenu de pages trouvées en ligne. Elle n’ouvre pas pour autant l’adresse précise que vous collez, elle lance une recherche à partir de votre message.</p>",
+          "desc": "<p>Si vous intégrez une URL dans une requête, le modèle conversationnel ne peut pas y accéder directement. Les modèles de langage traitent le texte de la requête mais n'ont pas la capacité d'interagir avec le web ou d'ouvrir des liens. Ils sont entraînés sur un ensemble de données textuelles fixes et leurs réponses reposent sur ces données d’entraînement. Lorsqu'une question est posées, les modèles utilisent cet entraînement pour générer une réponse mais ne peuvent pas accéder à de nouvelles informations en ligne.</p><p>Par analogie, imaginez un étudiant passant un examen sans accès à internet. Il peut utiliser ses connaissances acquises pour répondre aux questions, mais ne peut pas consulter de sites web pour obtenir des informations supplémentaires.</p><p>La recherche web change en partie la donne : activée, elle fournit aux modèles le contenu de pages trouvées en ligne. Elle n’ouvre pas pour autant l’adresse précise que vous collez, elle lance une recherche à partir de votre message.</p>",
           "title": "Si j’intègre un lien d’URL dans une requête, le modèle peut-il y accéder ?"
         },
         "6": {
@@ -306,7 +306,7 @@
         },
         "7": {
           "desc": "<p>Le comparateur a été conçu et développé dans le cadre d’une start-up d’État portée par le ministère de la Culture et intégrée au programme <a href=\"https://beta.gouv.fr\" target=\"_blank\" rel=\"noopener external\">Beta.gouv.fr</a> de la Direction interministérielle du numérique (DINUM), qui aide les administrations publiques françaises à construire des services numériques utiles, simples et faciles à utiliser.</p><p>Il est aujourd’hui financé par le ministère de la Culture, la DINUM et l’<a href=\"https://www.alt-edic.eu\" target=\"_blank\" rel=\"noopener external\">Alliance for Language Technologies</a> (ALT-EDIC).</p>",
-          "title": "Qui est à l’origine du projet ?"
+          "title": "Qui est à l’origine du projet ?"
         }
       },
       "title": "Usage"
@@ -316,14 +316,14 @@
   "footer": {
     "backHome": "Retour à l'accueil du site - Amphitheatre",
     "dpg": "Le service est reconnu comme un bien public numérique par l’Alliance Digital Public Goods",
-    "helpUs": "Aidez-nous à améliorer ce service !",
+    "helpUs": "Aidez-nous à améliorer ce service !",
     "license": {
       "linkTitle": "Licence etalab - nouvelle fenêtre",
       "mention": "Sauf mention explicite de propriété intellectuelle détenue par des tiers, les contenus de ce site sont proposés sous <a {linkProps}>licence etalab-2.0</a>",
       "short": "Licence Etalab 2.0"
     },
     "links": {
-      "accessibility": "Accessibilité : non conforme",
+      "accessibility": "Accessibilité : non conforme",
       "legal": "Mentions légales",
       "privacy": "Politique de confidentialité",
       "rgesn": "Écoconception",
@@ -341,14 +341,14 @@
       },
       "title": "Paramètres d'affichage"
     },
-    "writeUs": "Si vous rencontrez un problème ou si vous avez un commentaire sur le comparateur, n'hésitez pas à nous écrire <a {formLinkProps}>via ce formulaire</a>, nous lisons tous vos messages.<br />Merci !",
+    "writeUs": "Si vous rencontrez un problème ou si vous avez un commentaire sur le comparateur, n'hésitez pas à nous écrire <a {formLinkProps}>via ce formulaire</a>, nous lisons tous vos messages.<br />Merci !",
     "columns": {
       "platform": "Plateforme",
       "legal": "Mentions",
       "resources": "Ressources"
     },
     "impact": "Matrice d’impact",
-    "helpText": "Si vous rencontrez un problème ou avez un retour sur l’arène, écrivez-nous via <a {formLinkProps}>ce formulaire</a> : nous lisons chaque message. Merci !",
+    "helpText": "Si vous rencontrez un problème ou avez un retour sur l’arène, écrivez-nous via <a {formLinkProps}>ce formulaire</a> : nous lisons chaque message. Merci !",
     "nav": {
       "home": "Accueil",
       "about": "À propos",
@@ -397,7 +397,7 @@
     "intro": {
       "desc": "Discutez avec deux IA à l’aveugle et évaluez leurs réponses",
       "steps": {
-        "a11yDesc": "1. Je discute avec deux IA anonymes : échangez aussi longtemps que vous le souhaitez. 2. Je donne mon avis : vous contribuez ainsi à l'amélioration des modèles d’IA. 3. Les modèles sont démasqués : apprenez-en plus sur les modèles d’IA et leurs caractéristiques.",
+        "a11yDesc": "1. Je discute avec deux IA anonymes : échangez aussi longtemps que vous le souhaitez. 2. Je donne mon avis : vous contribuez ainsi à l'amélioration des modèles d’IA. 3. Les modèles sont démasqués : apprenez-en plus sur les modèles d’IA et leurs caractéristiques.",
         "one": {
           "desc": "Échangez aussi longtemps que vous le souhaitez",
           "title": "Je discute avec deux IA anonymes"
@@ -420,15 +420,15 @@
       }
     },
     "newsletter": {
-      "desc": "Suivez les dernières actualités du projet : partenariats, intégration de nouveaux modèles d’IA, publications de jeux de données et nouvelles fonctionnalités !",
+      "desc": "Suivez les dernières actualités du projet : partenariats, intégration de nouveaux modèles d’IA, publications de jeux de données et nouvelles fonctionnalités !",
       "iframeTitle": "Infolettre Amphitheatre",
       "title": "Abonnez-vous à notre lettre d’information",
       "email": "E-mail",
       "placeholder": "Votre adresse e-mail",
       "consent": "J’accepte de recevoir la lettre d’information d’Amphitheatre par e-mail.",
       "submit": "S’abonner",
-      "privacy": "Nous utilisons Brevo pour envoyer la lettre d’information : votre adresse e-mail est transmise à Brevo selon sa <a {linkProps}>politique de confidentialité</a>. Vous pouvez vous désabonner à tout moment depuis chaque lettre.",
-      "success": "C’est fait ! Vous allez bientôt recevoir notre e-mail de bienvenue.",
+      "privacy": "Nous utilisons Brevo pour envoyer la lettre d’information : votre adresse e-mail est transmise à Brevo selon sa <a {linkProps}>politique de confidentialité</a>. Vous pouvez vous désabonner à tout moment depuis chaque lettre.",
+      "success": "C’est fait ! Vous allez bientôt recevoir notre e-mail de bienvenue.",
       "error": "Votre inscription n’a pas pu être enregistrée. Merci de réessayer.",
       "invalid": "Saisissez une adresse e-mail valide et cochez la case pour vous abonner."
     },
@@ -552,7 +552,7 @@
       "est": "est."
     },
     "who": {
-      "title": "Qui sommes-nous ?",
+      "title": "Qui sommes-nous ?",
       "origin": "L’arène a d’abord été développée au sein du ministère de la Culture par une équipe pluridisciplinaire d’experts en IA, de développeurs, de chargés de déploiement et de designers, avec l’ambition de rendre les IA conversationnelles plus transparentes et accessibles à toutes et tous.",
       "operator": "Le projet est désormais porté par l’<strong>Alliance for Language Technologies (ALT-EDIC)</strong>, une initiative européenne qui fait progresser les technologies du langage dans toutes les langues de l’UE. Forte de ses origines françaises, ALT-EDIC accompagne le développement de l’arène et son déploiement en Europe, en favorisant la coopération entre pays et en contribuant à un écosystème européen de l’IA plus ouvert, plus divers et plus transparent."
     }
@@ -563,7 +563,7 @@
       "about": {
         "event": "La journée compar:IA s’est tenue le 7 février 2025 à la Bnf François-Mitterrand. L’évènement a réuni plus de 300 participant·es en présentiel et une centaine de personnes ont suivi la journée en direct.",
         "goal": "L’objectif était d’échanger sur les enjeux éthiques, culturels et environnementaux liés à l’IA conversationnelle.",
-        "thanks": "Un grand merci à tou·tes les participant·es et aux partenaires de l’évènement !",
+        "thanks": "Un grand merci à tou·tes les participant·es et aux partenaires de l’évènement !",
         "title": "À propos de la journée compar:IA"
       },
       "coverAlt": "Conférence d’Anastasia Stasenko dans un amphithéâtre de la BNF, présentant une diapositive qui analyse le jeu de données compar:IA",
@@ -589,7 +589,7 @@
       },
       "talks": {
         "alignment": "Alignement des modèles sur les usages francophones",
-        "democracy": "Comment rendre l’IA compatible avec la démocratie ?",
+        "democracy": "Comment rendre l’IA compatible avec la démocratie ?",
         "education": "Enjeux d’éducation et de formation à l’IA générative",
         "footprint": "L’évaluation de l’impact environnemental des IA génératives",
         "future": "Vers un futur durable pour l’IA francophone",
@@ -601,8 +601,8 @@
         "badge": "Atelier",
         "battle": "La bataille de l’IA",
         "blackbox": "La boîte noire de l’IA",
-        "cafeia": "Atelier Café IA : dialogue constructif sur l’IA",
-        "consultation": "Retour sur la consultation citoyenne « Quelles sont vos idées pour mettre l’IA au service de l’intérêt général ? »",
+        "cafeia": "Atelier Café IA : dialogue constructif sur l’IA",
+        "consultation": "Retour sur la consultation citoyenne « Quelles sont vos idées pour mettre l’IA au service de l’intérêt général ? »",
         "modulix": "Les modules apprenants Modulix",
         "title": "Les ateliers"
       }
@@ -963,7 +963,7 @@
   "closeModal": "Fermer la fenêtre modale",
   "about": {
     "title": "À propos d’Amphitheatre",
-    "intro": "Amphitheatre est une arène de chatbots : chacun compare les réponses de deux modèles d’IA anonymes dans sa langue, et les votes deviennent des jeux de données ouverts.",
+    "intro": "Amphitheatre est une arène de chatbots : chacun compare les réponses de deux modèles d’IA anonymes dans sa langue, et les votes deviennent des jeux de données ouverts.",
     "tags": {
       "altedic": "Qui porte le projet",
       "partners": "Partenaires",

@@ -121,7 +121,8 @@
     {#each columns as column (column.title)}
       <nav aria-label={column.title}>
         <p class="mb-2.5 text-base font-semibold text-grey-900">{column.title}</p>
-        <ul class="gap-[9px] flex flex-col">
+        <!-- Taller rows on touch screens so each link is easy to tap -->
+        <ul class="gap-[9px] flex flex-col pointer-coarse:gap-1 pointer-coarse:[&_a]:py-1.5">
           {#each column.links as link (link.href)}
             <li>
               <!-- eslint-disable svelte/no-navigation-without-resolve -- hrefs are resolved in `columns` or external -->

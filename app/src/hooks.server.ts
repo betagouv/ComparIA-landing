@@ -1,6 +1,8 @@
 import { env } from '$env/dynamic/private'
 import { paraglideMiddleware } from '$lib/i18n/server'
+import { dev } from '$app/environment'
 import type { Handle } from '@sveltejs/kit'
+import { sequence } from '@sveltejs/kit/hooks'
 
 const MATOMO_ID = env.MATOMO_ID || ''
 const MATOMO_URL = env.MATOMO_URL || ''
@@ -29,4 +31,27 @@ const handleParaglide: Handle = ({ event, resolve }) =>
     })
   })
 
-export const handle: Handle = handleParaglide
+// adapter-node compresses files in `build/client` ahead of time, but not the pages it renders.
+// The home page is ~87 KB of HTML and ~14 KB gzipped, which is seconds on a slow connection.
+const handleCompression: Handle = async ({ event, resolve }) => {
+  const response = await resolve(event)
+  const gzipOk = /\bgzip\b/.test(event.request.headers.get('accept-encoding') ?? '')
+  const isHtml = response.headers.get('content-type')?.startsWith('text/html')
+
+  if (dev || !gzipOk || !isHtml || !response.body || response.headers.has('content-encoding')) {
+    return response
+  }
+
+  const headers = new Headers(response.headers)
+  headers.set('content-encoding', 'gzip')
+  headers.append('vary', 'Accept-Encoding')
+  headers.delete('content-length')
+
+  return new Response(response.body.pipeThrough(new CompressionStream('gzip')), {
+    status: response.status,
+    statusText: response.statusText,
+    headers
+  })
+}
+
+export const handle: Handle = sequence(handleCompression, handleParaglide)

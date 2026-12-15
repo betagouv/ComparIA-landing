@@ -38,3 +38,41 @@ footer[tabindex='-1']:focus {
 .dark .text-primary {
   color: var(--color-primary-700);
 }
+
+/* Aleo fallback. Until Aleo loads (seconds on a slow connection), titles use Georgia, which is
+   ~10% wider in bold: the hero title wraps onto an extra line, then jumps back when Aleo lands.
+   These faces scale Georgia to Aleo's width so the lines break in the same places. Ratios are
+   measured widths of the same text, Aleo ÷ Georgia, per weight and style. */
+@font-face {
+  font-family: 'Aleo fallback';
+  src: local('Georgia');
+  font-weight: 100 500;
+  font-style: normal;
+  size-adjust: 102.3%;
+}
+@font-face {
+  font-family: 'Aleo fallback';
+  src: local('Georgia Bold'), local('Georgia-Bold');
+  font-weight: 501 900;
+  font-style: normal;
+  size-adjust: 90.5%;
+}
+@font-face {
+  font-family: 'Aleo fallback';
+  src: local('Georgia Italic'), local('Georgia-Italic');
+  font-weight: 100 500;
+  font-style: italic;
+  size-adjust: 101%;
+}
+@font-face {
+  font-family: 'Aleo fallback';
+  src: local('Georgia Bold Italic'), local('Georgia-BoldItalic');
+  font-weight: 501 900;
+  font-style: italic;
+  size-adjust: 89.4%;
+}
+
+:root:root {
+  --font-serif:
+    'Aleo', 'Aleo fallback', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+}

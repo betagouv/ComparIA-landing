@@ -274,7 +274,13 @@
     >
       {@html sanitize(m['home.models.title']())}
     </p>
-    <ul class="gap-6 px-6 py-6 flex grow flex-wrap items-center justify-around">
+    <!-- Even rows: three on phones, two on tablets, one from lg, so no logo is left alone on a row -->
+    <ul
+      class="gap-x-2 gap-y-6 px-6 py-6 grid grow grid-cols-[repeat(var(--thirds),auto)] items-center justify-around sm:grid-cols-[repeat(var(--halves),auto)] lg:grid-cols-[repeat(var(--all),auto)]"
+      style:--thirds={Math.ceil(providers.length / 3)}
+      style:--halves={Math.ceil(providers.length / 2)}
+      style:--all={providers.length}
+    >
       {#each providers as provider (provider.name)}
         <li>
           {#if 'img' in provider}
@@ -413,14 +419,18 @@
       style="background: radial-gradient(60% 55% at 0% 0%, color-mix(in srgb, var(--color-orange-100) 65%, var(--color-white)), transparent), radial-gradient(60% 55% at 100% 100%, color-mix(in srgb, var(--color-orange-100) 65%, var(--color-white)), transparent), var(--color-white)"
     >
       <p class="text-[15px] font-semibold text-grey-700 uppercase">{m['home.vote.flow']()}</p>
-      <div aria-hidden="true" class="mt-[15px] gap-[100px] text-grey-700 flex justify-center">
-        {#each voteCards as c (c.title)}
-          <span class="i-lu-arrow-down size-4"></span>
+      <!-- One arrow per card, on the same columns as the cards; a single arrow once they stack -->
+      <div
+        aria-hidden="true"
+        class="mt-[15px] gap-3 text-grey-700 grid w-full max-w-[542px] grid-cols-1 justify-items-center sm:grid-cols-3"
+      >
+        {#each voteCards as c, i (c.title)}
+          <span class={['i-lu-arrow-down size-4', i > 0 && 'max-sm:hidden']}></span>
         {/each}
       </div>
       <ul class="mt-2.5 gap-3 grid w-full max-w-[542px] grid-cols-1 sm:grid-cols-3">
         {#each voteCards as c (c.title)}
-          <li class={[card, 'p-3 min-h-[157px]']}>
+          <li class={[card, 'p-3 sm:min-h-[157px]']}>
             <span
               class="size-8 bg-primary-50 text-primary flex items-center justify-center rounded-md"
             >
@@ -455,7 +465,9 @@
             <img src="/orgs/comparia.svg" alt="" width="24" height="24" class="size-6" />
             {m['header.title']()}
           </p>
-          <p class="gap-2 text-xs text-grey-700 flex items-center justify-center">
+          <p
+            class="gap-x-2 gap-y-1 px-3 text-xs text-grey-700 flex flex-wrap items-center justify-center"
+          >
             {#each useCaseLinks as link, i (link)}
               {#if i > 0}<span class="size-1 bg-grey-400 rounded-full"></span>{/if}
               {link}
