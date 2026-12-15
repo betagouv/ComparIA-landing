@@ -1,7 +1,9 @@
-import { describe, expect, it, vi } from 'vitest'
-import { isRedirect, type Handle, type RequestEvent, type ResolveOptions } from '@sveltejs/kit'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import type { Handle, RequestEvent, ResolveOptions } from '@sveltejs/kit'
 
-vi.mock('$env/dynamic/private', () => ({ env: {} }))
+// The settings of the landing, changed by the tests that need them.
+const privateEnv = vi.hoisted(() => ({}) as Record<string, string | undefined>)
+vi.mock('$env/dynamic/private', () => ({ env: privateEnv }))
 vi.mock('$env/dynamic/public', () => ({ env: {} }))
 
 // The real `sequence` reads the SvelteKit request store, which only the server
@@ -48,17 +50,8 @@ async function send(url: string, headers: Record<string, string> = {}) {
       (await opts?.transformPageChunk?.({ html: '<html lang="%lang%"></html>', done: false })) ?? ''
     return new Response(html, { headers: { 'content-type': 'text/html' } })
   }
-  try {
-    const result = await handle({ event, resolve } as Parameters<Handle>[0])
-    return { result, routed }
-  } catch (e) {
-    // `redirect()` throws; the SvelteKit server turns it into a response.
-    if (!isRedirect(e)) throw e
-    return {
-      result: new Response(null, { status: e.status, headers: { location: e.location } }),
-      routed
-    }
-  }
+  const result = await handle({ event, resolve } as Parameters<Handle>[0])
+  return { result, routed }
 }
 
 describe('the language routing of the landing', () => {
@@ -122,5 +115,47 @@ describe('the language routing of the landing', () => {
   it('routes the page addresses to the router without the language prefix', async () => {
     const { routed } = await send('https://amphitheatre.ai/lang/da/about')
     expect(routed).toEqual(['https://amphitheatre.ai/about'])
+  })
+})
+
+describe('the indexing of the landing', () => {
+  afterEach(() => {
+    delete privateEnv.NOINDEX
+  })
+
+  it('lets search engines index the landing by default', async () => {
+    const { result } = await send('https://amphitheatre.ai/lang/fr/about')
+    expect(result.headers.has('x-robots-tag')).toBe(false)
+  })
+
+  it('allows crawling everything in robots.txt by default', async () => {
+    const { result, routed } = await send('https://amphitheatre.ai/robots.txt')
+    expect(result.status).toBe(200)
+    expect(result.headers.get('content-type')).toMatch(/^text\/plain/)
+    expect(await result.text()).toBe('User-agent: *\nDisallow:\n')
+    expect(routed).toEqual([])
+  })
+
+  it('says noindex on every response while NOINDEX is set', async () => {
+    privateEnv.NOINDEX = 'true'
+    for (const url of ['/lang/fr/', '/lang/da/about', '/', '/da/about', '/robots.txt']) {
+      const { result } = await send(`https://amphitheatre.ai${url}`)
+      expect(result.headers.get('x-robots-tag'), url).toBe('noindex')
+    }
+  })
+
+  it('disallows crawling everything in robots.txt while NOINDEX is set', async () => {
+    privateEnv.NOINDEX = 'true'
+    const { result } = await send('https://amphitheatre.ai/robots.txt')
+    expect(result.status).toBe(200)
+    expect(await result.text()).toBe('User-agent: *\nDisallow: /\n')
+  })
+
+  it('takes an explicit false as not set', async () => {
+    for (const value of ['', 'false', '0']) {
+      privateEnv.NOINDEX = value
+      const { result } = await send('https://amphitheatre.ai/lang/fr/')
+      expect(result.headers.has('x-robots-tag'), value).toBe(false)
+    }
   })
 })

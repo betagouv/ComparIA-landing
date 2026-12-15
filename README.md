@@ -17,6 +17,10 @@ then the browser language, then French. Every language lives under the reserved
 of the Amphitheatre platform (`/fr`, `/da`, ...). The old `/fr/...`, `/en/...`
 and `/da/...` addresses redirect to the prefix.
 
+With the `NOINDEX` setting, meant for the time before the launch, every page
+answers `X-Robots-Tag: noindex` and `/robots.txt` disallows everything. Without
+it, `/robots.txt` allows indexing.
+
 ## Developing
 
 ```sh
