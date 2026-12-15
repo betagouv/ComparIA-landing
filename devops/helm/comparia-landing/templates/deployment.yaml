@@ -54,6 +54,10 @@ spec:
             - name: MATOMO_ID
               value: {{ .Values.config.matomoId | quote }}
             {{- end }}
+            {{- if eq (toString .Values.config.noindex) "true" }}
+            - name: NOINDEX
+              value: "true"
+            {{- end }}
             {{- if .Values.config.gitCommit }}
             - name: PUBLIC_GIT_COMMIT
               value: {{ .Values.config.gitCommit | quote }}

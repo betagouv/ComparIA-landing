@@ -1,0 +1,54 @@
+name: Build and push to the platform registry
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches:
+      - prod
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+
+    env:
+      # Host and namespace of the registry, e.g. rg.fr-par.scw.cloud/amphi-prod.
+      REGISTRY: ${{ secrets.SCW_REGISTRY_ENDPOINT }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+
+      - name: Log in to the registry
+        uses: docker/login-action@dbcb813823bdd20940b903addbd779551569679f # v4.6.0
+        with:
+          registry: ${{ secrets.SCW_REGISTRY_ENDPOINT }}
+          username: nologin
+          password: ${{ secrets.SCW_REGISTRY_SECRET_KEY }}
+
+      - name: Name the image and the chart
+        run: |
+          # One channel per branch: the platform follows the newest chart whose
+          # version ends with the channel. The image tag carries the channel and
+          # the run too, so that a tag is never moved by another build.
+          channel="${GITHUB_REF_NAME//\//-}"
+          echo "CHART_VERSION=0.1.${{ github.run_number }}-${channel}" >> "$GITHUB_ENV"
+          echo "IMAGE_TAG=${GITHUB_SHA}-${channel}-${{ github.run_number }}" >> "$GITHUB_ENV"
+
+      - name: Build and push the image
+        run: |
+          docker buildx build app \
+            --file devops/Dockerfile \
+            --tag "${REGISTRY}/comparia-landing:${IMAGE_TAG}" \
+            --push
+
+      - name: Package and push the chart
+        run: |
+          helm package devops/helm/comparia-landing \
+            --version "${CHART_VERSION}" \
+            --app-version "${IMAGE_TAG}"
+          helm push "comparia-landing-${CHART_VERSION}.tgz" "oci://${REGISTRY}"

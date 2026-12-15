@@ -1,12 +1,9 @@
 # comparia-landing Helm chart
 
 Deploys the ComparIA landing page (this repo's `app/`) as a Deployment +
-Service on a Kubernetes cluster, with an optional Ingress. The typical
-topology is a shared domain where this app owns `/` and the arena app (the
-`comparia` chart, in [betagouv/ComparIA](https://github.com/betagouv/ComparIA))
-sits at a subpath (`/arena` by default) with its own Ingress rule on the
-same host — set `ingress.enabled` here and `ingress.path: /arena` on the
-comparia chart.
+Service on a Kubernetes cluster, with an optional Ingress. On the Amphitheatre
+platform the landing answers the bare domain and the arena lives at its `fr`
+Instance path, which is what `config.arenaUrl` points at by default.
 
 ## Install
 
@@ -16,8 +13,8 @@ helm install comparia-landing devops/helm/comparia-landing
 
 Every value has a usable default; nothing is required. Point
 `config.arenaUrl` at wherever the arena app is actually reachable from the
-browser before going to production — the default (`/arena`) only works if
-both apps sit behind the same reverse proxy/Ingress on the same origin.
+browser before going to production — the default (`/fr`) assumes the
+Amphitheatre platform, where the arena is the `fr` Instance.
 
 ## Values
 
@@ -33,9 +30,10 @@ both apps sit behind the same reverse proxy/Ingress on the same origin.
 | `serviceAccount.create`    | `true`                               | Create a ServiceAccount for the release                |
 | `serviceAccount.name`      | `""`                                 | Name to use; defaults to the release fullname          |
 | `serviceAccount.annotations` | `{}`                               | Annotations on the created ServiceAccount               |
-| `config.arenaUrl`          | `/arena`                             | `PUBLIC_ARENA_URL` — a relative path if both apps share an origin, or a full URL otherwise |
+| `config.arenaUrl`          | `/fr`                              | `PUBLIC_ARENA_URL` — the `fr` Instance path, a relative path if both apps share an origin, or a full URL otherwise |
 | `config.matomoUrl`         | `""`                                 | `MATOMO_URL`. Left empty (with `matomoId`), the tracker is left out of the page |
 | `config.matomoId`          | `""`                                 | `MATOMO_ID`                                            |
+| `config.noindex`           | `false`                              | `NOINDEX`. Until the launch: `X-Robots-Tag: noindex` on every page and a `robots.txt` that disallows everything |
 | `config.gitCommit`         | `""`                                 | `PUBLIC_GIT_COMMIT`, shown in the app footer            |
 | `extraEnv`                 | `[]`                                 | Extra env vars, for anything not covered by `config.*` above, same shape as a container's `env:` list |
 | `ingress.enabled`          | `false`                              | Create an Ingress routing "/" on `ingress.host` to this release |
