@@ -18,7 +18,11 @@
   function startChat(event: SubmitEvent) {
     event.preventDefault()
     // Send the visitor and their prompt to the arena of their country
-    window.location.href = instanceUrl(prompt.trim())
+    window.location.href = instanceUrl(
+      prompt.trim(),
+      undefined,
+      new URLSearchParams(window.location.search)
+    )
   }
 
   function onPromptKeydown(event: KeyboardEvent) {

@@ -16,8 +16,20 @@ export function detectInstance(): string {
   return INSTANCE_BY_TIMEZONE[timeZone] ?? DEFAULT_INSTANCE
 }
 
-export function instanceUrl(prompt: string, instance = detectInstance()): string {
+// Kept from the landing's own address: `c` names a partner cohort (Pix sends
+// `?c=pix`), which the arena records with each conversation.
+const FORWARDED_PARAMS = ['c']
+
+export function instanceUrl(
+  prompt: string,
+  instance = detectInstance(),
+  current: URLSearchParams = new URLSearchParams()
+): string {
   const url = new URL(`${INSTANCES_URL}/${instance}`)
+  for (const name of FORWARDED_PARAMS) {
+    const value = current.get(name)
+    if (value) url.searchParams.set(name, value)
+  }
   if (prompt) url.searchParams.set('prompt', prompt)
   return url.href
 }
