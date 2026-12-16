@@ -376,7 +376,12 @@
       "news": "Actualités et ressources",
       "leaderboard": "Classement"
     },
-    "datasetRows": "{count} lignes dans le jeu de données Amphitheatre sur Hugging Face"
+    "datasetRows": "{count} lignes dans le jeu de données Amphitheatre sur Hugging Face",
+    "renameNotice": {
+      "title": "compar:IA devient Amphithéâtre :",
+      "text": "même comparateur, nouveau nom.",
+      "link": "En savoir plus"
+    }
   },
   "home": {
     "europe": {
