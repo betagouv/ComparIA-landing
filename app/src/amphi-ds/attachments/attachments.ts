@@ -1,2 +1,2 @@
 // FIXME move teleport
-export * from '../../lib/helpers/attachments'
+export * from '../../lib/attachments'

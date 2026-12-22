@@ -1,8 +1,10 @@
 <script lang="ts">
-  import { Badge, Button, CheckboxGroup, Icon, Link } from '$components/dsfr'
-  import type { BadgeProps } from '$components/dsfr/Badge.svelte'
+  import { Badge, Button, CheckboxGroup, Icon, Link } from '$ads'
+  import type { BadgeVariant } from '$ads/components/badge/badge'
+  import type { IconClass } from '$ads/components/icon/icon'
   import SeoHead from '$components/SEOHead.svelte'
   import { m } from '$lib/i18n/messages'
+  import { localHref } from '$lib/main'
   import data from '$lib/news.json'
 
   type NewsKind = (typeof NEWS_KINDS)[number]
@@ -31,8 +33,8 @@
     | 'video'
   type Sub = {
     title: string
-    variant: BadgeProps['variant']
-    icon: string
+    variant: BadgeVariant
+    icon: IconClass
     subKinds: { id: string; label: string; linkLabel?: string }[]
   }
 
@@ -45,14 +47,14 @@
   const SUBKINDS: Record<NewsKind, Sub> = {
     resource: {
       title: m['news.kinds.resource'](),
-      variant: 'light-info',
-      icon: 'i-ri-book-ai-fill',
+      variant: 'primary',
+      icon: 'i-lu-book-open',
       subKinds: [subKind('comparia'), subKind('blog'), subKind('kit')]
     },
     talk: {
       title: m['news.kinds.talk'](),
       variant: 'purple',
-      icon: 'i-ri-speak-ai-fill',
+      icon: 'i-lu-mic',
       subKinds: [
         subKind('podcast', m['news.links.podcast']()),
         subKind('webinar', m['news.links.webinar']()),
@@ -63,8 +65,8 @@
     },
     media: {
       title: m['news.kinds.media'](),
-      variant: 'green-tilleul',
-      icon: 'i-ri-megaphone-fill',
+      variant: 'green',
+      icon: 'i-lu-megaphone',
       subKinds: [
         subKind('analyze'),
         subKind('press', m['news.links.press']()),
@@ -75,7 +77,8 @@
 
   const news = (data as News[]).map((n) => ({
     ...n,
-    href: n.href ?? '#',
+    // Pages of this site keep the visitor's language
+    href: n.href?.startsWith('/') ? localHref(n.href) : (n.href ?? '#'),
     linkLabel:
       n.linkLabel ??
       SUBKINDS[n.kind].subKinds.find((sk) => sk.id === n.subKind)?.linkLabel ??
@@ -89,11 +92,12 @@
     legend: SUBKINDS[k].title,
     options: SUBKINDS[k].subKinds
       .map((k) => ({
-        value: k.id,
+        choice: k.id,
         label: k.label,
         count: news.filter((n) => n.subKind === k.id).length
       }))
       .filter((opt) => opt.count > 0)
+      .map(({ count, ...opt }) => ({ ...opt, label: `${opt.label} (${count})` }))
   }))
 
   const sortingOptions = [
@@ -106,6 +110,7 @@
     media: [],
     talk: []
   })
+  let filtersOpen = $state(false)
   let sortingMethod = $state<'date-desc' | 'kind-asc'>('date-desc')
   const allFilters = $derived(Object.values(kinds).flat())
   const filterCount = $derived(allFilters.reduce((acc, f) => acc + (f.length ? 1 : 0), 0))
@@ -143,66 +148,57 @@
 
 <SeoHead title={m['seo.titles.news']()} />
 
-<main id="content">
-  <div class="fr-container py-12">
-    <h1 class="fr-h2 mb-7!">{m['news.title']()}</h1>
+<main id="content" tabindex="-1">
+  <div class="px-4 py-12 lg:px-6 mx-auto w-full max-w-[1100px]">
+    <h1 class="mb-7 font-serif text-3xl font-bold">{m['news.title']()}</h1>
 
-    <div class="md:flex md:flex-row">
-      <aside
-        class="fr-sidemenu mb-5 md:mb-0 md:basis-1/3"
-        role="navigation"
-        aria-label={m['news.filters.show']()}
-      >
-        <div class="fr-sidemenu__inner h-full">
+    <div class="md:flex md:flex-row md:gap-8">
+      <section class="mb-5 md:mb-0 md:basis-1/3 md:shrink-0" aria-label={m['news.filters.show']()}>
+        <div class="h-full">
           <button
             id="results-count"
-            aria-expanded="false"
-            aria-controls="fr-modal-filters-section"
+            aria-expanded={filtersOpen}
+            aria-controls="news-filters-section"
             type="button"
-            class="fr-sidemenu__btn"
+            class="focusable gap-2 px-4 py-3 border-grey-300 bg-white text-sm font-medium md:hidden flex w-full items-center rounded-2xl border"
+            onclick={() => (filtersOpen = !filtersOpen)}
           >
             {m['news.filters.show']()}
             {#if filterCount}
-              <span class="fr-badge fr-badge--sm bg-primary! text-white! ms-2 rounded-full!">
+              <span class="bg-primary px-2 text-xs font-medium text-white rounded-full">
                 {filterCount}
               </span>
             {/if}
+            <Icon
+              icon="i-lu-chevron-down"
+              size="sm"
+              class={['ms-auto motion-safe:transition-transform', filtersOpen && 'rotate-180']}
+            />
           </button>
 
-          <div class="fr-collapse" id="fr-modal-filters-section">
+          <div class={['md:block', !filtersOpen && 'hidden']} id="news-filters-section">
             <form class="mt-8 md:mt-0">
               {#each filters as filter (filter.id)}
-                <CheckboxGroup
-                  {...filter}
-                  bind:value={kinds[filter.id]}
-                  legendClass="pb-2! px-0!"
-                  labelClass="flex-nowrap!"
-                  class="mb-8!"
-                >
-                  {#snippet legendSlot({ legend })}
-                    <Badge
-                      id="checkbox-{filter.id}"
-                      variant={filter.variant}
-                      size="md"
-                      noTooltip
-                      class="block w-full!"
-                    >
-                      <Icon icon={filter.icon} size="xs" class="me-1" />
-                      {legend}
-                    </Badge>
-                  {/snippet}
-                  {#snippet labelSlot({ option })}
-                    <div class="me-2">{option.label}</div>
-                    <div class="text-sm ms-auto text-[--grey-625-425]">{option.count}</div>
-                  {/snippet}
-                </CheckboxGroup>
+                <div class="mb-8">
+                  <Badge variant={filter.variant} size="md" class="mb-2 w-full" aria-hidden="true">
+                    <Icon icon={filter.icon} size="xs" class="me-1" />
+                    {filter.legend}
+                  </Badge>
+                  <CheckboxGroup
+                    id="checkbox-{filter.id}"
+                    label={filter.legend}
+                    hideLabel
+                    options={filter.options}
+                    bind:value={kinds[filter.id]}
+                  />
+                </div>
               {/each}
 
               <div class="mb-8">
                 <Button
                   text={m['news.filters.clear']()}
-                  icon="delete-line"
-                  variant="tertiary-no-outline"
+                  icon="i-lu-trash-2"
+                  variant="tertiary"
                   disabled={filterCount === 0}
                   onclick={resetFilters}
                 />
@@ -210,20 +206,20 @@
             </form>
           </div>
         </div>
-      </aside>
+      </section>
 
       <div class="basis-full">
-        <p class="fr-h6 mb-4!" role="status">
+        <p class="mb-4 text-lg font-semibold" role="status">
           {m['news.count']({ count: filteredNews.length })}
         </p>
 
-        <div class="fr-select-group">
-          <label class="fr-label" for="news-order">{m['news.sort.label']()}</label>
+        <div class="mb-6 gap-1.5 text-sm flex flex-col">
+          <label class="font-semibold" for="news-order">{m['news.sort.label']()}</label>
           <select
             id="news-order"
             bind:value={sortingMethod}
             name="news-order"
-            class="fr-select w-auto! max-w-full"
+            class="focusable px-3 py-2 border-grey-400 bg-white text-sm w-auto max-w-full self-start rounded-lg border"
           >
             {#each sortingOptions as option (option.value)}
               <option value={option.value}>{option.label}</option>
@@ -232,89 +228,87 @@
         </div>
 
         <div class="gap-6 md:grid-cols-2 xl:grid-cols-3 grid">
-          {#each filteredNews as news, i (news.title)}
-            <div class="fr-card fr-enlarge-link fr-card--no-border cg-border rounded-xl bg-none!">
-              <div class="fr-card__body">
-                <div class="fr-card__content px-5! pb-18! md:px-4! md:pt-4!">
-                  <h2 class="fr-card__title mb-0! text-lg!">
-                    {#if news.href === '#'}
-                      <span class="text-[--grey-50-1000]!">{news.title}</span>
-                    {:else}
-                      <Link href={news.href} text={news.title} class="after:content-none!">
-                        <span class="text-[--grey-50-1000]!">{news.title}</span>
-                      </Link>
+          {#each filteredNews as news (news.title)}
+            <!-- News items are only written in French -->
+            <div
+              lang="fr"
+              class="border-grey-300 bg-white shadow-xs focusable-has relative flex flex-col overflow-hidden rounded-2xl border"
+            >
+              <div class="gap-3 px-5 pt-5 pb-5 md:px-4 md:pt-4 flex grow flex-col">
+                <h2 class="text-lg font-semibold">
+                  {#if news.href === '#'}
+                    <span class="text-black">{news.title}</span>
+                  {:else}
+                    <Link
+                      href={news.href as `https://${string}`}
+                      text={news.title}
+                      hideExternalIcon
+                      class="text-black no-underline outline-none after:absolute after:inset-0 after:content-['']"
+                    />
+                  {/if}
+                </h2>
+
+                <div class="text-sm text-grey-800">
+                  {news.desc}
+                </div>
+
+                <div class="order-first">
+                  <ul class="gap-2 flex flex-wrap">
+                    {#if news.pinned}
+                      <li>
+                        <Badge variant="red" size="xs">
+                          <Icon icon="i-lu-pin" size="xs" />
+                        </Badge>
+                      </li>
                     {/if}
-                  </h2>
+                    <li>
+                      <Badge
+                        variant={SUBKINDS[news.kind].variant}
+                        size="xs"
+                        text={SUBKINDS[news.kind].title}
+                      />
+                    </li>
+                    <li>
+                      <Badge
+                        size="xs"
+                        text={!news.date ? m['news.allYear']() : news.date.toLocaleDateString()}
+                      />
+                    </li>
+                  </ul>
+                </div>
 
-                  <div class="fr-card__desc text-grey text-[14px]">
-                    {news.desc}
-                  </div>
-
-                  <div class="fr-card__start">
-                    <ul class="fr-badges-group">
-                      {#if news.pinned}
-                        <li class="m-0!">
-                          <Badge id="card-badge-pin-{i}" variant="red" size="xs" noTooltip>
-                            <Icon icon="i-ri-pushpin-fill" size="xxs" />
-                          </Badge>
-                        </li>
-                      {/if}
-                      <li>
-                        <Badge
-                          id="card-badge-kind-{i}"
-                          variant={SUBKINDS[news.kind].variant}
-                          size="xs"
-                          text={SUBKINDS[news.kind].title}
-                          noTooltip
-                        />
-                      </li>
-                      <li>
-                        <Badge
-                          id="card-badge-date-{i}"
-                          size="xs"
-                          text={!news.date ? m['news.allYear']() : news.date.toLocaleDateString()}
-                          noTooltip
-                          class="me-0!"
-                        />
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div class="fr-card__end pe-1!">
-                    <!-- The card title already links to the article, so this is a visual repeat -->
-                    <p
-                      class={[
-                        'fr-card__detail flex justify-end text-[14px]! gap-1 ms-auto',
-                        news.href !== '#' ? 'text-primary! border-b-1' : 'text-grey!'
-                      ]}
-                    >
-                      {news.linkLabel}
-                      {#if news.href.startsWith('/')}
-                        <Icon icon="i-ri-arrow-right-line" size="xs" class="mt-1" />
-                      {:else if news.href && news.href !== '#'}
-                        <Icon icon="i-ri-external-link-line" size="xs" class="mt-1" />
-                      {/if}
-                    </p>
-                  </div>
+                <div class="pt-2 pe-1 mt-auto">
+                  <!-- The card title already links to the article, so this is a visual repeat -->
+                  <p
+                    class={[
+                      'gap-1 text-sm ms-auto flex w-fit justify-end',
+                      news.href !== '#' ? 'text-primary border-b-1' : 'text-grey-800'
+                    ]}
+                  >
+                    {news.linkLabel}
+                    {#if news.href.startsWith('/')}
+                      <Icon icon="i-lu-arrow-right" size="xs" class="mt-1" />
+                    {:else if news.href && news.href !== '#'}
+                      <Icon icon="i-lu-external-link" size="xs" class="mt-1" />
+                    {/if}
+                  </p>
                 </div>
               </div>
-              <div class="fr-card__header">
-                <div class="fr-card__img">
-                  <img
-                    loading="lazy"
-                    decoding="async"
-                    class="fr-responsive-img rounded-t-xl"
-                    src="/news/{news.imgSrc}"
-                    alt=""
-                  />
-                </div>
+              <div class="order-first">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  class="aspect-video w-full object-cover"
+                  src="/news/{news.imgSrc}"
+                  alt=""
+                />
               </div>
             </div>
           {/each}
         </div>
 
         {#if filteredNews.length === 0}
-          <p class="fr-text--lead fr-mt-4w">
+          <p class="mt-8 text-lg text-grey-800">
             {m['news.empty']()}
           </p>
         {/if}

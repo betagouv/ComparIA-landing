@@ -18,7 +18,7 @@
   <ul class={c.container}>
     {#each links as link, i (i)}
       <li class="inline-flex flex-col">
-        <Link {...link} {iconOnly} aria-current={isCurrent(link)} nav>
+        <Link {...link} {iconOnly} aria-current={isCurrent(link) ? 'true' : undefined} nav>
           {#snippet text()}
             {#if content}
               {@render content(link)}
