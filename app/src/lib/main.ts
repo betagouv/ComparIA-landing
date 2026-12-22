@@ -11,7 +11,7 @@ type AnyLocale = (typeof ALL_LOCALES)[number]['code']
 
 // Every language of the landing lives under this reserved prefix, French included,
 // so no landing address can collide with the Instance paths of the platform
-// (`/fr`, `/da`, ...), and an Instance could take `/en` later on.
+// (`/fr`, `/dk`, ...), and an Instance could take `/en` later on.
 export const LANG_PREFIX = '/lang'
 
 // The arena is the `fr` Instance of the platform: same origin behind a reverse proxy

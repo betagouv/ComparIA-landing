@@ -7,8 +7,8 @@ const DEFAULT_INSTANCE = 'fr'
 // The device's time zone tells us the country without asking a third party for the visitor's IP
 const INSTANCE_BY_TIMEZONE: Record<string, string> = {
   'Europe/Paris': 'fr',
-  'Europe/Copenhagen': 'da',
-  'Atlantic/Faroe': 'da'
+  'Europe/Copenhagen': 'dk',
+  'Atlantic/Faroe': 'dk'
 }
 
 export function detectInstance(): string {

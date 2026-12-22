@@ -14,7 +14,7 @@ The landing answers the bare domain: `/` sends the visitor to the page of their
 language (`/lang/fr/`, `/lang/en/`, `/lang/da/`), chosen by the language cookie,
 then the browser language, then French. Every language lives under the reserved
 `/lang/<locale>/` prefix, so no landing address collides with the Instance paths
-of the Amphitheatre platform (`/fr`, `/da`, ...). The old `/fr/...`, `/en/...`
+of the Amphitheatre platform (`/fr`, `/dk`, ...). The old `/fr/...`, `/en/...`
 and `/da/...` addresses redirect to the prefix.
 
 With the `NOINDEX` setting, meant for the time before the launch, every page
