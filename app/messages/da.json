@@ -283,7 +283,12 @@
       "news": "Nyheder og ressourcer",
       "leaderboard": "Rangliste"
     },
-    "datasetRows": "{count} rækker i Amphitheatre-datasættet på Hugging Face"
+    "datasetRows": "{count} rækker i Amphitheatre-datasættet på Hugging Face",
+    "renameNotice": {
+      "title": "AI-Arenaen bliver til Amphitheatre:",
+      "text": "samme arena, nyt navn.",
+      "link": "Læs mere"
+    }
   },
   "home": {
     "europe": {

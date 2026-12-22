@@ -1,16 +1,19 @@
 <script lang="ts">
+  import { resolve } from '$app/paths'
+  import { page } from '$app/state'
   import { Footer, Header } from '$components'
   import { Icon } from '$ads'
-  import { page } from '$app/state'
   import { m } from '$lib/i18n/messages'
   import { deLocalizeUrl, getLocale } from '$lib/i18n/runtime'
-  import { ALL_LOCALES, LANG_PREFIX } from '$lib/main'
+  import { ALL_LOCALES, LANG_PREFIX, localHref } from '$lib/main'
   import 'uno.css'
   import '../css/app.css'
 
   let { children } = $props()
 
   const isFr = $derived(getLocale() === 'fr')
+  // compar:IA (France) and AI-Arenaen (Denmark) are taking the Amphitheatre name
+  const showRenameNotice = $derived(['fr', 'da'].includes(getLocale()))
 
   // Every page declares the address of each of its languages, so search engines
   // index them on their own. The default is `/`, which sends the visitor to their
@@ -63,6 +66,17 @@
 </nav>
 
 <Header />
+
+{#if showRenameNotice}
+  <p class="px-4 py-2.5 bg-primary-100 text-sm text-center text-grey-900">
+    <Icon icon="i-lu-megaphone" class="me-1 text-primary align-[-0.2em]" />
+    <strong class="font-semibold">{m['header.renameNotice.title']()}</strong>
+    {m['header.renameNotice.text']()}
+    <a class="ms-1 ads-link text-primary" href={localHref(resolve('/about'))}>
+      {m['header.renameNotice.link']()}
+    </a>
+  </p>
+{/if}
 
 {@render children()}
 
