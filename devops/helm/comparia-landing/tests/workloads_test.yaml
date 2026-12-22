@@ -28,14 +28,14 @@ tests:
           path: spec.template.spec.serviceAccountName
           value: RELEASE-NAME-comparia-landing
 
-  - it: defaults PUBLIC_ARENA_URL to /arena and leaves Matomo/git commit unset
+  - it: defaults PUBLIC_ARENA_URL to /fr and leaves Matomo/git commit unset
     template: deployment.yaml
     asserts:
       - contains:
           path: spec.template.spec.containers[0].env
           content:
             name: PUBLIC_ARENA_URL
-            value: /arena
+            value: /fr
       - notContains:
           path: spec.template.spec.containers[0].env
           content:
@@ -77,6 +77,37 @@ tests:
           content:
             name: PUBLIC_GIT_COMMIT
             value: abc1234
+
+  - it: leaves NOINDEX unset by default
+    template: deployment.yaml
+    asserts:
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: NOINDEX
+          any: true
+
+  - it: leaves NOINDEX unset when config.noindex is the string "false"
+    template: deployment.yaml
+    set:
+      config.noindex: "false"
+    asserts:
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: NOINDEX
+          any: true
+
+  - it: sets NOINDEX when config.noindex is on
+    template: deployment.yaml
+    set:
+      config.noindex: true
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: NOINDEX
+            value: "true"
 
   - it: uses distinct chart and app image tags
     template: deployment.yaml
