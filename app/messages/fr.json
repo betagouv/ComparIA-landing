@@ -378,7 +378,7 @@
     },
     "datasetRows": "{count} lignes dans le jeu de données Amphitheatre sur Hugging Face",
     "renameNotice": {
-      "title": "compar:IA devient Amphithéâtre :",
+      "title": "compar:IA devient Amphitheatre :",
       "text": "même comparateur, nouveau nom.",
       "link": "En savoir plus"
     }
