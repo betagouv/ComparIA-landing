@@ -16,8 +16,16 @@ describe('instanceUrl', () => {
   })
 
   it('adds nothing when the landing address has no cohort', () => {
-    expect(instanceUrl('Hej', 'da', new URLSearchParams('c='))).toBe(
-      'https://amphitheatre.ai/da?prompt=Hej'
+    expect(instanceUrl('Hej', 'dk', new URLSearchParams('c='))).toBe(
+      'https://amphitheatre.ai/dk?prompt=Hej'
     )
+  })
+
+  it('sends Danish time zones to the dk arena', () => {
+    vi.spyOn(Intl.DateTimeFormat.prototype, 'resolvedOptions').mockReturnValue({
+      timeZone: 'Europe/Copenhagen'
+    } as Intl.ResolvedDateTimeFormatOptions)
+    expect(instanceUrl('Hej')).toBe('https://amphitheatre.ai/dk?prompt=Hej')
+    vi.restoreAllMocks()
   })
 })
